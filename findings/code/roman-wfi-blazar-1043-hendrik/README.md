@@ -25,7 +25,10 @@ Rebuilds from `raw_results/`:
 `footprints.py` -> `diffpipe.py` (all 648 slots, plus injection run) -> `nf_group.py` -> `nf_lc.py` -> `nf_summ.py` / `nf_vet.py` -> `nf_limits.py` -> `tns_check.py`, `skydex_match.py` -> `nf_png.py`, `nf_fundseite.py` -> `make_result.py`.
 Cal files are read by HTTP range request (first ~76 MB of each `*_cal.asdf`, kept in RAM only).
 
+## 1043 nuclear-variability search (`tools_blackholes/`)
+See `tools_blackholes/README.md` for order and inputs: `agn/` (fetch, var, stats/comb incl. shuffled-epoch control, post/npt, inj, stamp, two_ep/nbcorr, ps/ps2, xm, final/final2, lc42467, lc42467_csv), `fundseite/` (stamps), `ergebnis/build_result.py`. Paths inside the scripts are absolute (original scratch directory) and must be adapted.
+`lc_1043_42467.csv`: all 89 points in 8 filters, nuclear-aperture (r = 0.4″) flux in µJy ± σ and Δmag ± σ (σ = max(scatter/√n, catalogue error), typically 0.006–0.016 mag; ~1 % zero-point systematic not included).
+
 ## Not included
-- The scripts of the 1043 nuclear-variability search (catalogue column extraction, swapped-epoch control, injection) were not preserved as standalone files; the method, funnel counts and control results are recorded in `raw_results/blackholes_result.json` (`hinweise.teil2_agn`). The light curve shown can be rebuilt from that file, but the search itself cannot yet be rerun from this folder.
 - Raw images, catalogue caches and cutout arrays (size).
 - Cutouts on the page are crops of our stamp PNGs (North up, East left; before | after | difference).

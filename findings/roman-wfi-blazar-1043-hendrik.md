@@ -243,7 +243,7 @@ Judgment calls, not computed probabilities. **1043_42467:** variability real: hi
 - Optical survey light curves (ZTF/Rubin) of 1043_42467 before 2026-10, if any cover it.
 
 ## Reproduce
-`findings/code/roman-wfi-blazar-1043-hendrik/README.md` lists files and pipeline order. `build_tables.py` rebuilds the light-curve table, the plot points, the catalogue and the lead's catalogue lookups offline from `raw_results/` (original result files, German notes). The 1042 difference-imaging pipeline (`tools_new_fields/`) reads the public cal files by HTTPS range request from `stpubdata.s3.amazonaws.com`. The scripts of the 1043 nuclear-variability search were not kept as standalone files; its method, counts, control and injection are recorded in `raw_results/blackholes_result.json`.
+`findings/code/roman-wfi-blazar-1043-hendrik/README.md` lists files and pipeline order. `build_tables.py` rebuilds the light-curve table, the plot points, the catalogue and the lead's catalogue lookups offline from `raw_results/` (original result files, German notes). The 1042 difference-imaging pipeline (`tools_new_fields/`) reads the public cal files by HTTPS range request from `stpubdata.s3.amazonaws.com`. The 1043 nuclear-variability search is in `tools_blackholes/` (see its README); `lc_1043_42467.csv` has the full light curve with per-point errors.
 
 ## Corrections
 - 2026-12-11: first posting.
