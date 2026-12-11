@@ -2,7 +2,7 @@
 import os, re, struct, subprocess, hashlib, numpy as np, asdf, warnings, lz4.block, time
 warnings.filterwarnings('ignore')
 URL = 'https://stpubdata.s3.amazonaws.com/'
-CACHE = '/tmp/claude-0/s/987899415851/scratchpad/vn/work/hdrcache'; os.makedirs(CACHE, exist_ok=True)
+CACHE = './work/vn/work/hdrcache'; os.makedirs(CACHE, exist_ok=True)
 
 def rget(key, a, b=None):
     rng = f'{a}-{"" if b is None else b}' if a >= 0 else str(a)

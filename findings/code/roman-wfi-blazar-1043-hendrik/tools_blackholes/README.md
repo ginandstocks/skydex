@@ -1,6 +1,6 @@
 # Skripte: variable Galaxienkerne / AGN (Teil 2)
 
-Skripte, mit denen die Zahlen und Bilder von Teil 2 in `../result.json` und `../STATUS.md` erzeugt wurden. Sie sind so abgelegt, wie sie gelaufen sind. Die absoluten Pfade (Scratchpad `/tmp/claude-0/...`, Repo `/home/user/claude_temp`) müssen beim Nachrechnen angepasst werden. Die Zwischendateien (`cats_*`, `det_*`, `comb*`, `ps*` …, insgesamt mehrere GB) sind nicht im Repo.
+Skripte, mit denen die Zahlen und Bilder von Teil 2 in `../result.json` und `../STATUS.md` erzeugt wurden. Sie sind so abgelegt, wie sie gelaufen sind. Die absoluten Pfade (Scratchpad `./work Repo `.`) müssen beim Nachrechnen angepasst werden. Die Zwischendateien (`cats_*`, `det_*`, `comb*`, `ps*` …, insgesamt mehrere GB) sind nicht im Repo.
 
 Voraussetzungen:
 - Python 3 mit pandas, pyarrow, numpy, scipy, fsspec/aiohttp, asdf, Pillow und matplotlib.

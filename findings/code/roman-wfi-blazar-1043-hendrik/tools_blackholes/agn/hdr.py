@@ -1,7 +1,7 @@
 import gzip,re,sys,subprocess,json,os
 from concurrent.futures import ThreadPoolExecutor
 prog=sys.argv[1]
-keys=[l.strip() for l in gzip.open('/home/user/claude_temp/roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and '_cat.parquet' in l]
+keys=[l.strip() for l in gzip.open('./roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and '_cat.parquet' in l]
 ve={}
 for k in keys:
     m=re.search(r'/r(\d{19})_(\d{4})_wfi(\d\d)_(\w+?)_cat',k)

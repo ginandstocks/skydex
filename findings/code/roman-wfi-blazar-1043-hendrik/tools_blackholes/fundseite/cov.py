@@ -4,7 +4,7 @@ src=open('coverage.py').read().split("jobs=[")[0]
 src=src.replace("R=json.load(open('pointings.json')); EX=json.load(open('exps.json'))","R=[];EX={}")
 src=src.replace("C={'F'","C={'AGN':(294.79814,46.38084),'F'")
 exec(src)
-H=json.load(open('/tmp/claude-0/s/987899415851/scratchpad/agn/hdr_1043.json'))
+H=json.load(open('./work/agn/hdr_1043.json'))
 H=[h for h in H if h['filt']=='f062' and sep(h['target_ra'],h['target_dec'],294.79814,46.38084)<0.8]
 print(len(H),flush=True)
 def one(h):

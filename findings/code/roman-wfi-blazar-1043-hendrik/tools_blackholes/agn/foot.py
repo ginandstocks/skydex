@@ -1,7 +1,7 @@
 import pyarrow.parquet as pq, fsspec, gzip, re, sys, json, time
 from concurrent.futures import ThreadPoolExecutor
 prog=sys.argv[1]
-keys=[l.strip() for l in gzip.open('/home/user/claude_temp/roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and l.strip().endswith('_cat.parquet') and '_wfi' in l]
+keys=[l.strip() for l in gzip.open('./roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and l.strip().endswith('_cat.parquet') and '_wfi' in l]
 fs=fsspec.filesystem('https', client_kwargs={'trust_env':True})
 def one(k):
     for i in range(3):

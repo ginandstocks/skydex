@@ -14,5 +14,5 @@ for f in F:
     out[f]={str(pd.Timestamp('1858-11-17')+pd.Timedelta(days=t))[:16]:round(float(m),3) for t,m in zip(g.t,g.m)}
 ax.invert_yaxis(); ax.set_xlabel('MJD - 61300 (Okt.-Dez. 2026)'); ax.set_ylabel('Δmag Kernapertur (r=0,4") rel. Median')
 ax.set_title('Roman 1043: Kandidat AGN/Blazar RA 294.79814 Dec +46.38084'); ax.legend(ncol=4,fontsize=8); ax.grid(alpha=.3)
-fig.tight_layout(); fig.savefig('/home/user/claude_temp/roman-scan/time/results/blackholes/png/agn_1043_42467_lc.png',dpi=110)
+fig.tight_layout(); fig.savefig('./roman-scan/time/results/blackholes/png/agn_1043_42467_lc.png',dpi=110)
 json.dump(out,open('lc42467.json','w'),indent=0); print(json.dumps(out)[:1500])

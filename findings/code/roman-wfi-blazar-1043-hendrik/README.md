@@ -26,7 +26,7 @@ Rebuilds from `raw_results/`:
 Cal files are read by HTTP range request (first ~76 MB of each `*_cal.asdf`, kept in RAM only).
 
 ## 1043 nuclear-variability search (`tools_blackholes/`)
-See `tools_blackholes/README.md` for order and inputs: `agn/` (fetch, var, stats/comb incl. shuffled-epoch control, post/npt, inj, stamp, two_ep/nbcorr, ps/ps2, xm, final/final2, lc42467, lc42467_csv), `fundseite/` (stamps), `ergebnis/build_result.py`. Paths inside the scripts are absolute (original scratch directory) and must be adapted.
+See `tools_blackholes/README.md` for order and inputs: `agn/` (fetch, var, stats/comb incl. shuffled-epoch control, post/npt, inj, stamp, two_ep/nbcorr, ps/ps2, xm, final/final2, lc42467, lc42467_csv), `fundseite/` (stamps), `ergebnis/build_result.py`. Paths inside the scripts are relative: `./work` stands for the original scratch directory, `./roman-scan/...` for the layout of the original search repository.
 `lc_1043_42467.csv`: all 89 points in 8 filters, nuclear-aperture (r = 0.4″) flux in µJy ± σ and Δmag ± σ (σ = max(scatter/√n, catalogue error), typically 0.006–0.016 mag; ~1 % zero-point systematic not included).
 
 ## Not included

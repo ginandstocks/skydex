@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw, ImageFont
 warnings.filterwarnings('ignore')
 CID = sys.argv[1]
 OID = os.environ.get('OUTID') or CID
-OUT = os.environ.get('OUTDIR') or '/home/user/ai-control/roman-scan/time/results/gifs'; os.makedirs(OUT, exist_ok=True)
-WORK = '/tmp/claude-0/s/987899415851/scratchpad/vn/work'; CUT = WORK + '/cuts'; os.makedirs(CUT, exist_ok=True)
+OUT = os.environ.get('OUTDIR') or './roman-scan/time/results/gifs'; os.makedirs(OUT, exist_ok=True)
+WORK = './work/vn/work'; CUT = WORK + '/cuts'; os.makedirs(CUT, exist_ok=True)
 C = {'AGN':(294.79814,46.38084),'F':(268.43777,64.89494),'G':(267.90123,64.85345),'D':(263.03982,73.05540),'E':(263.74868,72.99875),
      'C':(140.68692,27.09360),'A':(58.33089,-49.66409),'B':(58.92129,-49.44007)}
 RA0, DE0 = C[CID]

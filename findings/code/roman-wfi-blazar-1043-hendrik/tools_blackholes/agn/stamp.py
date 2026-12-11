@@ -6,8 +6,8 @@ from PIL import Image, ImageDraw
 warnings.filterwarnings('ignore')
 name,ra,dec,prog,filt,kA,kB=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),*sys.argv[4:8]
 zA=float(sys.argv[8]) if len(sys.argv)>8 else 1; zB=float(sys.argv[9]) if len(sys.argv)>9 else 1
-OUT='/home/user/claude_temp/roman-scan/time/results/blackholes/png'
-TMP='/tmp/claude-0/s/987899415851/scratchpad/agn/tmpcal'; os.makedirs(TMP,exist_ok=True)
+OUT='./roman-scan/time/results/blackholes/png'
+TMP='./work/agn/tmpcal'; os.makedirs(TMP,exist_ok=True)
 N=81; s=0.11/3600
 def get(k):
     fn=TMP+'/'+k.split('/')[-1]

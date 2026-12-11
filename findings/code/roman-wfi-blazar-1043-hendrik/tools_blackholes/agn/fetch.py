@@ -2,7 +2,7 @@
 import pyarrow.parquet as pq, fsspec, gzip, re, sys, os, pandas as pd, numpy as np, time
 from concurrent.futures import ThreadPoolExecutor
 prog,filt=sys.argv[1],sys.argv[2]
-keys=[l.strip() for l in gzip.open('/home/user/claude_temp/roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and l.strip().endswith(f'_{filt}_cat.parquet') and '_wfi' in l]
+keys=[l.strip() for l in gzip.open('./roman-scan/time/meta/catkeys.txt.gz','rt') if l.startswith(f'roman/public/{prog}/L4/r0') and l.strip().endswith(f'_{filt}_cat.parquet') and '_wfi' in l]
 if len(sys.argv)>3 and sys.argv[3].startswith('@'): ks=set(open(sys.argv[3][1:]).read().split()); keys=[k for k in keys if k in ks]
 elif len(sys.argv)>3: keys=[k for k in keys if re.search(sys.argv[3],k)]
 BOX=[float(x) for x in sys.argv[4].split(',')] if len(sys.argv)>4 else None

@@ -1,7 +1,7 @@
 # Builds results/blackholes/result.json from the pipeline outputs (all numbers from files, none typed by hand)
 import json, os, glob, numpy as np, pandas as pd
-W = '/tmp/claude-0/s/987899415851/scratchpad/ml/'
-OUT = '/home/user/claude_temp/roman-scan/time/results/blackholes/'
+W = './work/ml/'
+OUT = './roman-scan/time/results/blackholes/'
 real = json.load(open(W + 'real_stats.json')); r62 = json.load(open(W + 'r62_stats.json')); fake = json.load(open(W + 'fake_eval.json'))
 gx = json.load(open(W + 'gaia_xm.json')); xm = json.load(open(W + 'xm_final.json'))
 I = pd.read_parquet(W + 'catidx.parquet')
@@ -84,7 +84,7 @@ hin = dict(
     abfragen=dict(ogle_ews='ok', kmtnet='ok', moa='fehlgeschlagen (Server nicht erreichbar)', ogle_ocvs='ok (OGLE-III LPV, OGLE-IV ECL/RRLyr/Cep/T2Cep/DSct)', gaia_dr3='ok (ESA TAP)', simbad_vizier='fehlgeschlagen (CDS "Page unavailable" am 2026-12-10)', tns='teilweise: SN 2011fe-Test einmal ok, Wiederholung wegen Ratenbegrenzung fehlgeschlagen; Einzelabfragen mit gueltigem Kopf als "0 Treffer" gewertet, sonst als fehlgeschlagen vermerkt'),
     reproduktion='Skripte (Scratchpad, nicht im Repo): dl.py, bbox.py, tile.py, select.py, select62.py, check.py, apnoise.py, render.py, gaia.py, fakeeval.py, build_result.py')
 R = dict(kandidaten=kand, verworfen=verw, hinweise=hin)
-agn = '/tmp/claude-0/s/987899415851/scratchpad/agn/agn_part.json'
+agn = './work/agn/agn_part.json'
 if os.path.exists(agn):
     a = json.load(open(agn)); R['kandidaten'] += a.get('kandidaten', []); R['verworfen'] += a.get('verworfen', []); R['hinweise']['teil2_agn'] = a.get('hinweise')
 
@@ -100,7 +100,7 @@ if os.path.exists(agn):
                 datum_maximum=mx + '2026', dauer_heller_erste_bis_letzte_tage=rec['zeitraum_tage'], dauer_zusammenhaengend='27.10.-06.11.2026 (3 Aufnahmetage, ~10 d)',
                 beobachtungszeitraum_tage=rec['beobachtet_tage'], vn_png='png/vn_1043_42467.png', lichtkurve_csv='lc_1043_42467.csv (alle 8 Filter, Fluss uJy und dmag mit Fehlern, Skript tools/agn/lc42467_csv.py)', zeitraffer_gif='png/zr_1043_42467.gif',
                 methode='wie results/gifs/best (tools/build.py): Tagesmedian aller F062-Belichtungen, 145x145 px a 0,055 Zoll, Nord oben/Ost links; S/N der Differenz zur Referenz in r=3 Originalpixel, Rauschen aus Hintergrundaperturen; heller = S/N>=5.')
-agn2 = '/tmp/claude-0/s/987899415851/scratchpad/agn/agn_part2.json'
+agn2 = './work/agn/agn_part2.json'
 if os.path.exists(agn2):
     a2 = json.load(open(agn2)); R['kandidaten'] += a2.get('kandidaten', []); R['verworfen'] += a2.get('verworfen', []); R['hinweise']['teil2b_kern_1087_1018_und_punktquellen'] = a2.get('hinweise')
 json.dump(R, open(OUT + 'result.json', 'w'), indent=1, ensure_ascii=False, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
