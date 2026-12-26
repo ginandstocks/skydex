@@ -1028,7 +1028,7 @@ known_check:
   date: '2026-12-26'
   sources:
   - Skydex main and pull requests
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - OpenAlex by Gaia number
   - DESI white dwarf papers
   - web search
