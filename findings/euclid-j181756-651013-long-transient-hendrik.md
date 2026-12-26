@@ -166,7 +166,7 @@ known_check:
   - Rochester supernova list
   - Gaia alerts
   - ASAS-SN
-  - VSX (IDIA mirror)
+  - AAVSO VSX (mirror copy, not up to date)
   - arXiv, OpenAlex and web search
   result: Nothing found at this position. TNS and SIMBAD could not be queried, so a report there is possible.
 reported_to: not yet
