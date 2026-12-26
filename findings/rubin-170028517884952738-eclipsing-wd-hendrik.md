@@ -238,7 +238,7 @@ known_check:
   date: '2026-12-26'
   sources:
   - Skydex main, by position
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - OpenAlex and arXiv
   - web search
   result: Nothing found. TNS and SIMBAD could not be queried directly.
