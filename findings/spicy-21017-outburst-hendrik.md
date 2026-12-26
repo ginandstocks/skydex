@@ -250,7 +250,7 @@ known_check:
   date: '2026-12-26'
   sources:
   - Skydex main, by position
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - VVV high-amplitude variables (Contreras Pena et al. 2017)
   - Gaia Alerts
   - OpenAlex, by designation
