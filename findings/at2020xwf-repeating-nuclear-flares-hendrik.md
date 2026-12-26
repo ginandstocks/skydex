@@ -1,0 +1,1121 @@
+---
+id: at2020xwf-repeating-nuclear-flares-hendrik
+name: 'AT 2020xwf: galaxy nucleus with three outbursts and a new rise since late 2025'
+short_description: Quiet until 2020, then outbursts in 2020, 2022/23 and 2023/24, brightening again since late 2025
+claim: AT 2020xwf, reported in late 2020, was the first of three outbursts of the same galaxy nucleus. ZTF shows a second one in December 2022 to January 2023 and a third in December 2023 to January 2024. After a quiet winter 2024/25 the nucleus has been brightening again since late 2025. NEOWISE shows a delayed infrared response of up to 65 percent. The spacing of about two, one and two years is not periodic.
+claim_type: new analysis of a known object
+status: candidate
+kind: transient-candidate
+uat:
+- Transient sources
+- Active galactic nuclei
+- Tidal disruption
+moving: false
+discoverer: Hendrik (@Ginandstocks)
+discovered_date: '2026-12-26'
+viewer: data-plot
+images:
+  cutout: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/host.webp
+  cutouts:
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/host.webp
+    label: Legacy Survey color image, 25 arcsec wide, north up, east left. The host galaxy is at the center
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/quiet.webp
+    label: ZTF median difference image, g and r combined, 2018 to 2020, before the first outburst, 41 arcsec wide
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/flare1.webp
+    label: ZTF median difference image, g and r combined, late 2020, first outburst, 41 arcsec wide
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/flare2.webp
+    label: ZTF median difference image, g and r combined, early 2023, second outburst, 41 arcsec wide
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/flare3.webp
+    label: ZTF median difference image, g and r combined, early 2024, third outburst, 41 arcsec wide
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/quiet2.webp
+    label: ZTF median difference image, g and r combined, winter 2024/25, quiet again, 41 arcsec wide
+  - src: findings/assets/at2020xwf-repeating-nuclear-flares-hendrik/rise2026.webp
+    label: ZTF median difference image, g and r combined, January 2026, new rise, 41 arcsec wide
+  cutout_label: Legacy Survey color image, 25 arcsec wide, north up, east left. The host galaxy is at the center
+  crosshair: false
+  fov_arcsec: 25
+  survey: auto
+coords:
+  ra_deg: 157.884083
+  dec_deg: 46.522397
+  epoch_mjd: 59160.0
+identifiers:
+- AT 2020xwf
+- ZTF20aclngyr
+summary_rows:
+- label: Outbursts
+  value: 2020, 2022/23, 2023/24
+  dim: g and r, ZTF
+- label: Latest
+  value: rising since late 2025
+  dim: last image early 2026
+- label: Infrared
+  value: up to 65% brighter
+  dim: 4.6 micron, 2023
+- label: Distance
+  value: z about 0.23
+  dim: photometric only
+viewer_data:
+  export_pill: ZTF difference flux
+  plot:
+    mode: timeseries
+    x_label: MJD
+    y_label: Flux (microjansky)
+    series:
+    - label: r
+      color: '#c8432b'
+      style: points
+      points:
+      - - 58222.25
+        - 2.6
+      - - 58229.18
+        - -4.7
+      - - 58231.18
+        - -1.2
+      - - 58242.15
+        - -3.9
+      - - 58245.19
+        - 0.6
+      - - 58257.23
+        - 1.9
+      - - 58260.18
+        - 1.4
+      - - 58266.24
+        - -5.6
+      - - 58271.18
+        - -2.0
+      - - 58279.18
+        - 0.6
+      - - 58284.18
+        - -5.1
+      - - 58289.22
+        - 3.5
+      - - 58292.24
+        - -3.4
+      - - 58397.52
+        - 2.5
+      - - 58423.53
+        - -4.4
+      - - 58425.49
+        - 0.3
+      - - 58429.53
+        - 6.6
+      - - 58437.53
+        - 6.3
+      - - 58441.53
+        - -6.0
+      - - 58447.47
+        - -2.6
+      - - 58449.51
+        - -3.1
+      - - 58455.47
+        - -2.1
+      - - 58461.53
+        - -3.3
+      - - 58471.54
+        - -3.4
+      - - 58480.45
+        - 1.9
+      - - 58486.46
+        - 2.7
+      - - 58493.52
+        - 3.2
+      - - 58508.39
+        - 4.5
+      - - 58513.44
+        - 5.0
+      - - 58567.22
+        - 3.6
+      - - 58572.23
+        - 2.6
+      - - 58575.22
+        - 5.9
+      - - 58580.22
+        - 1.0
+      - - 58592.24
+        - -2.1
+      - - 58599.16
+        - 5.8
+      - - 58608.22
+        - 6.3
+      - - 58612.2
+        - 4.8
+      - - 58616.17
+        - 8.1
+      - - 58634.18
+        - 0.6
+      - - 58637.17
+        - -0.1
+      - - 58643.25
+        - 12.8
+      - - 58646.22
+        - 11.3
+      - - 58654.18
+        - 1.4
+      - - 58662.18
+        - -6.8
+      - - 58672.2
+        - 6.3
+      - - 58758.53
+        - 5.4
+      - - 58764.49
+        - 6.3
+      - - 58776.51
+        - 13.7
+      - - 58788.53
+        - 5.3
+      - - 58791.51
+        - 6.6
+      - - 58799.5
+        - 3.1
+      - - 58803.43
+        - 9.2
+      - - 58806.55
+        - -1.6
+      - - 58828.43
+        - 2.7
+      - - 58833.44
+        - 1.6
+      - - 58846.47
+        - 4.9
+      - - 58851.47
+        - -3.3
+      - - 58859.43
+        - 7.5
+      - - 58862.37
+        - 3.3
+      - - 58867.37
+        - -3.1
+      - - 58874.29
+        - 3.4
+      - - 58875.29
+        - -1.7
+      - - 58881.35
+        - -0.7
+      - - 58886.3
+        - 9.4
+      - - 58899.34
+        - -0.3
+      - - 58900.26
+        - 3.3
+      - - 58906.24
+        - 7.0
+      - - 58912.4
+        - -3.0
+      - - 58915.39
+        - 3.8
+      - - 58939.21
+        - -1.4
+      - - 58944.17
+        - 6.6
+      - - 58954.24
+        - 0.6
+      - - 58956.26
+        - -0.6
+      - - 58962.26
+        - 4.3
+      - - 58966.2
+        - 3.2
+      - - 58972.2
+        - 4.8
+      - - 58981.24
+        - 1.9
+      - - 58986.24
+        - 10.1
+      - - 58991.21
+        - 1.1
+      - - 58996.24
+        - 4.1
+      - - 59004.25
+        - 11.3
+      - - 59011.24
+        - 10.3
+      - - 59024.23
+        - 0.2
+      - - 59027.18
+        - 11.1
+      - - 59038.17
+        - 4.5
+      - - 59042.18
+        - 11.9
+      - - 59126.53
+        - 24.5
+      - - 59137.49
+        - 31.8
+      - - 59142.53
+        - 33.0
+      - - 59144.54
+        - 22.9
+      - - 59152.47
+        - 49.3
+      - - 59155.48
+        - 30.8
+      - - 59165.43
+        - 37.8
+      - - 59173.52
+        - 39.0
+      - - 59177.5
+        - 43.1
+      - - 59182.49
+        - 34.4
+      - - 59189.48
+        - 34.7
+      - - 59193.41
+        - 34.4
+      - - 59198.47
+        - 32.5
+      - - 59200.51
+        - 36.4
+      - - 59210.43
+        - 28.0
+      - - 59228.49
+        - 13.8
+      - - 59232.41
+        - 16.7
+      - - 59251.45
+        - 12.2
+      - - 59264.3
+        - 17.4
+      - - 59268.32
+        - 18.3
+      - - 59271.28
+        - 19.0
+      - - 59276.3
+        - 11.2
+      - - 59281.26
+        - 13.6
+      - - 59291.25
+        - 13.0
+      - - 59296.34
+        - 23.6
+      - - 59302.23
+        - 6.9
+      - - 59307.22
+        - 16.1
+      - - 59310.31
+        - 11.5
+      - - 59316.29
+        - 10.5
+      - - 59324.22
+        - 9.3
+      - - 59329.24
+        - 20.7
+      - - 59334.28
+        - 17.3
+      - - 59335.2
+        - 11.2
+      - - 59341.2
+        - 12.4
+      - - 59346.29
+        - 19.5
+      - - 59354.23
+        - 19.6
+      - - 59356.24
+        - 22.8
+      - - 59364.31
+        - 16.9
+      - - 59367.2
+        - 12.3
+      - - 59401.19
+        - 11.5
+      - - 59498.5
+        - 11.1
+      - - 59509.47
+        - 13.0
+      - - 59512.51
+        - 6.4
+      - - 59524.47
+        - 11.9
+      - - 59526.52
+        - 4.9
+      - - 59531.43
+        - 10.9
+      - - 59536.49
+        - 6.8
+      - - 59550.41
+        - 7.0
+      - - 59600.3
+        - 14.1
+      - - 59623.38
+        - 8.3
+      - - 59629.51
+        - 13.3
+      - - 59637.33
+        - 7.5
+      - - 59640.38
+        - 6.9
+      - - 59671.34
+        - 11.3
+      - - 59678.24
+        - 13.7
+      - - 59683.36
+        - 3.3
+      - - 59685.24
+        - 15.4
+      - - 59690.24
+        - 11.2
+      - - 59699.27
+        - 15.1
+      - - 59708.2
+        - 1.7
+      - - 59710.24
+        - 9.0
+      - - 59717.23
+        - 7.8
+      - - 59724.24
+        - 9.6
+      - - 59766.19
+        - 5.2
+      - - 59864.49
+        - 20.4
+      - - 59866.51
+        - 9.1
+      - - 59870.47
+        - 6.2
+      - - 59874.51
+        - 12.3
+      - - 59881.49
+        - 14.5
+      - - 59893.52
+        - 27.7
+      - - 59895.4
+        - 22.8
+      - - 59903.47
+        - 20.0
+      - - 59908.43
+        - 24.3
+      - - 59910.48
+        - 25.2
+      - - 59923.36
+        - 36.7
+      - - 59928.49
+        - 30.5
+      - - 59933.48
+        - 27.6
+      - - 59935.47
+        - 42.0
+      - - 59957.51
+        - 34.7
+      - - 59965.4
+        - 40.7
+      - - 59972.47
+        - 37.8
+      - - 59984.3
+        - 24.4
+      - - 59987.32
+        - 28.6
+      - - 59994.25
+        - 25.1
+      - - 60031.32
+        - 19.5
+      - - 60036.26
+        - 15.3
+      - - 60043.2
+        - 14.0
+      - - 60049.22
+        - 12.5
+      - - 60051.26
+        - 18.1
+      - - 60059.21
+        - 7.8
+      - - 60063.24
+        - 26.1
+      - - 60065.2
+        - 15.3
+      - - 60073.33
+        - 14.3
+      - - 60079.31
+        - 16.3
+      - - 60081.24
+        - 11.0
+      - - 60092.27
+        - 17.2
+      - - 60099.24
+        - 13.0
+      - - 60113.24
+        - 18.7
+      - - 60117.23
+        - 18.9
+      - - 60123.23
+        - 4.6
+      - - 60144.17
+        - 16.5
+      - - 60233.5
+        - 12.4
+      - - 60239.51
+        - 15.9
+      - - 60253.52
+        - 15.5
+      - - 60258.46
+        - 12.8
+      - - 60289.47
+        - 34.6
+      - - 60291.39
+        - 28.8
+      - - 60311.3
+        - 35.3
+      - - 60315.39
+        - 31.3
+      - - 60324.45
+        - 17.1
+      - - 60325.36
+        - 25.8
+      - - 60341.3
+        - 30.3
+      - - 60353.3
+        - 21.5
+      - - 60357.34
+        - 20.6
+      - - 60368.27
+        - 20.6
+      - - 60374.39
+        - 15.2
+      - - 60378.22
+        - 7.6
+      - - 60388.24
+        - 18.5
+      - - 60390.32
+        - 20.4
+      - - 60398.39
+        - 11.4
+      - - 60408.25
+        - 16.1
+      - - 60416.21
+        - -0.7
+      - - 60422.26
+        - 7.4
+      - - 60431.35
+        - 3.2
+      - - 60438.22
+        - 13.8
+      - - 60442.25
+        - 5.9
+      - - 60448.26
+        - 4.9
+      - - 60452.18
+        - -4.8
+      - - 60456.31
+        - 5.1
+      - - 60462.19
+        - 3.1
+      - - 60497.18
+        - 14.1
+      - - 60501.18
+        - 2.7
+      - - 60604.45
+        - 12.0
+      - - 60606.47
+        - 2.0
+      - - 60610.47
+        - -4.9
+      - - 60615.47
+        - 5.6
+      - - 60644.49
+        - 5.5
+      - - 60647.54
+        - -2.9
+      - - 60659.51
+        - 5.2
+      - - 60676.26
+        - 3.6
+      - - 60684.32
+        - 10.5
+      - - 60691.49
+        - -1.7
+      - - 60695.38
+        - 3.3
+      - - 60707.49
+        - 2.1
+      - - 60725.24
+        - 7.1
+      - - 60810.31
+        - -2.7
+      - - 60816.24
+        - 5.8
+      - - 60961.48
+        - 7.1
+      - - 60968.49
+        - 7.4
+      - - 60973.44
+        - 16.2
+      - - 60978.49
+        - 12.4
+      - - 60982.43
+        - 12.9
+      - - 60989.48
+        - 16.2
+      - - 60991.53
+        - 12.0
+      - - 61005.47
+        - 7.2
+      - - 61011.45
+        - 18.1
+      - - 61022.47
+        - 16.7
+      - - 61025.45
+        - 13.6
+      - - 61031.43
+        - 18.5
+      - - 61054.36
+        - 29.6
+      - - 61056.3
+        - 23.5
+      - - 61060.3
+        - 22.5
+      - - 61065.35
+        - 24.2
+      - - 61076.43
+        - 23.9
+    - label: g
+      color: '#3f8f5a'
+      style: points
+      points:
+      - - 58202.28
+        - 3.2
+      - - 58227.19
+        - -0.4
+      - - 58233.22
+        - -2.1
+      - - 58236.2
+        - -14.3
+      - - 58243.2
+        - -16.2
+      - - 58245.22
+        - 6.2
+      - - 58263.24
+        - 7.0
+      - - 58272.21
+        - -1.2
+      - - 58279.2
+        - 0.5
+      - - 58284.22
+        - -6.4
+      - - 58289.18
+        - -4.5
+      - - 58292.2
+        - 2.7
+      - - 58295.18
+        - -4.2
+      - - 58429.5
+        - 0.6
+      - - 58432.47
+        - -2.0
+      - - 58438.49
+        - -2.1
+      - - 58450.49
+        - -3.9
+      - - 58461.47
+        - -6.1
+      - - 58472.51
+        - -0.1
+      - - 58475.54
+        - 1.6
+      - - 58480.5
+        - 1.4
+      - - 58486.53
+        - 5.6
+      - - 58493.54
+        - 0.0
+      - - 58502.44
+        - -12.7
+      - - 58522.42
+        - 0.3
+      - - 58538.28
+        - -9.8
+      - - 58541.26
+        - 0.6
+      - - 58547.28
+        - -0.5
+      - - 58575.26
+        - -0.2
+      - - 58580.2
+        - -1.0
+      - - 58586.16
+        - -12.0
+      - - 58592.16
+        - 3.5
+      - - 58596.21
+        - -3.7
+      - - 58605.22
+        - -0.5
+      - - 58612.19
+        - 1.7
+      - - 58634.2
+        - -0.9
+      - - 58637.22
+        - -1.3
+      - - 58640.18
+        - -3.4
+      - - 58662.21
+        - 5.1
+      - - 58672.18
+        - -3.6
+      - - 58758.51
+        - 3.0
+      - - 58764.52
+        - 0.0
+      - - 58776.53
+        - 5.2
+      - - 58779.51
+        - -4.2
+      - - 58788.52
+        - -3.6
+      - - 58806.47
+        - 9.3
+      - - 58831.55
+        - 12.9
+      - - 58846.51
+        - -2.3
+      - - 58849.52
+        - -3.4
+      - - 58855.5
+        - 3.1
+      - - 58867.41
+        - -3.2
+      - - 58873.37
+        - 0.4
+      - - 58876.36
+        - -5.6
+      - - 58880.43
+        - -4.5
+      - - 58894.3
+        - 0.8
+      - - 58899.36
+        - -7.0
+      - - 58900.32
+        - -7.4
+      - - 58906.3
+        - -0.1
+      - - 58915.22
+        - -0.5
+      - - 58936.26
+        - -7.2
+      - - 58941.26
+        - -8.0
+      - - 58954.28
+        - -3.4
+      - - 58956.22
+        - -6.6
+      - - 58964.2
+        - 2.5
+      - - 58965.23
+        - -0.4
+      - - 58970.23
+        - 1.4
+      - - 58975.23
+        - -0.8
+      - - 58980.18
+        - -6.7
+      - - 58985.18
+        - -0.8
+      - - 58992.18
+        - -3.6
+      - - 58995.18
+        - 4.9
+      - - 59001.19
+        - 1.9
+      - - 59014.21
+        - 1.7
+      - - 59024.21
+        - 0.1
+      - - 59027.2
+        - -2.5
+      - - 59135.47
+        - 38.1
+      - - 59142.49
+        - 31.7
+      - - 59144.51
+        - 24.2
+      - - 59152.53
+        - 40.4
+      - - 59155.52
+        - 48.2
+      - - 59159.51
+        - 41.6
+      - - 59168.5
+        - 41.0
+      - - 59173.47
+        - 50.5
+      - - 59175.53
+        - 61.9
+      - - 59182.55
+        - 41.9
+      - - 59189.5
+        - 41.3
+      - - 59198.41
+        - 38.1
+      - - 59200.47
+        - 33.7
+      - - 59205.43
+        - 33.0
+      - - 59216.45
+        - 36.1
+      - - 59226.46
+        - 13.9
+      - - 59232.43
+        - 14.0
+      - - 59253.36
+        - 6.1
+      - - 59255.36
+        - 7.5
+      - - 59264.4
+        - 4.9
+      - - 59268.17
+        - 10.3
+      - - 59276.24
+        - 14.0
+      - - 59280.22
+        - 9.2
+      - - 59291.28
+        - 5.8
+      - - 59296.33
+        - 15.8
+      - - 59304.22
+        - 9.4
+      - - 59308.34
+        - 10.6
+      - - 59310.24
+        - 3.7
+      - - 59319.27
+        - 7.3
+      - - 59322.19
+        - 12.1
+      - - 59334.18
+        - 15.9
+      - - 59343.24
+        - 24.3
+      - - 59346.35
+        - 20.1
+      - - 59354.18
+        - 21.9
+      - - 59359.26
+        - 16.8
+      - - 59361.25
+        - 34.4
+      - - 59367.26
+        - 13.2
+      - - 59503.49
+        - 3.4
+      - - 59512.49
+        - 8.2
+      - - 59522.52
+        - -0.2
+      - - 59524.51
+        - -2.1
+      - - 59531.49
+        - 1.1
+      - - 59550.45
+        - 0.1
+      - - 59600.46
+        - 7.4
+      - - 59622.35
+        - 5.5
+      - - 59630.42
+        - 1.2
+      - - 59639.29
+        - 2.0
+      - - 59640.36
+        - 5.2
+      - - 59671.42
+        - 6.6
+      - - 59678.32
+        - 13.4
+      - - 59690.26
+        - 5.9
+      - - 59699.22
+        - 11.4
+      - - 59703.27
+        - 8.7
+      - - 59712.24
+        - 18.6
+      - - 59724.2
+        - -3.2
+      - - 59726.24
+        - 6.0
+      - - 59768.19
+        - 9.7
+      - - 59872.48
+        - 12.4
+      - - 59878.45
+        - 2.4
+      - - 59881.46
+        - 9.0
+      - - 59897.49
+        - 21.9
+      - - 59903.51
+        - 19.1
+      - - 59909.47
+        - 23.9
+      - - 59910.51
+        - 18.4
+      - - 59930.44
+        - 37.9
+      - - 59936.52
+        - 29.3
+      - - 59957.49
+        - 39.9
+      - - 59966.32
+        - 43.5
+      - - 59972.43
+        - 35.5
+      - - 59979.34
+        - 40.4
+      - - 59984.41
+        - 30.7
+      - - 59985.44
+        - 33.7
+      - - 59993.24
+        - 23.6
+      - - 60013.29
+        - 51.3
+      - - 60017.22
+        - 31.1
+      - - 60031.22
+        - 17.9
+      - - 60036.3
+        - 9.3
+      - - 60043.33
+        - 19.7
+      - - 60045.32
+        - 15.8
+      - - 60051.22
+        - 13.3
+      - - 60063.17
+        - 13.5
+      - - 60077.26
+        - 9.3
+      - - 60081.23
+        - 6.1
+      - - 60085.22
+        - 0.8
+      - - 60092.25
+        - 15.7
+      - - 60111.26
+        - 7.3
+      - - 60115.24
+        - 7.7
+      - - 60122.17
+        - 4.2
+      - - 60233.51
+        - 15.1
+      - - 60244.52
+        - 10.1
+      - - 60255.52
+        - 10.2
+      - - 60288.45
+        - 31.2
+      - - 60289.53
+        - 27.1
+      - - 60296.48
+        - 29.4
+      - - 60311.43
+        - 26.0
+      - - 60315.43
+        - 21.9
+      - - 60324.41
+        - 20.8
+      - - 60326.37
+        - 24.0
+      - - 60341.35
+        - 29.6
+      - - 60354.45
+        - 23.6
+      - - 60357.41
+        - 16.3
+      - - 60369.45
+        - 16.3
+      - - 60374.25
+        - 5.1
+      - - 60379.34
+        - 6.5
+      - - 60388.41
+        - 14.3
+      - - 60390.21
+        - -0.9
+      - - 60398.22
+        - 2.3
+      - - 60408.29
+        - 2.5
+      - - 60422.2
+        - 4.2
+      - - 60429.18
+        - 1.9
+      - - 60433.22
+        - 1.9
+      - - 60438.21
+        - -0.0
+      - - 60442.18
+        - -0.9
+      - - 60446.2
+        - 4.8
+      - - 60462.24
+        - 2.3
+      - - 60604.48
+        - 6.2
+      - - 60608.49
+        - -2.1
+      - - 60609.51
+        - 4.3
+      - - 60615.51
+        - -5.1
+      - - 60623.47
+        - -5.9
+      - - 60625.4
+        - -7.1
+      - - 60639.44
+        - -3.5
+      - - 60640.47
+        - -0.5
+      - - 60646.49
+        - -2.5
+      - - 60650.53
+        - -2.2
+      - - 60663.43
+        - 4.5
+      - - 60665.53
+        - 0.9
+      - - 60677.35
+        - 1.4
+      - - 60681.41
+        - -3.2
+      - - 60693.43
+        - -3.4
+      - - 60699.42
+        - -7.5
+      - - 60707.52
+        - -9.4
+      - - 60716.38
+        - -5.5
+      - - 60724.43
+        - 0.7
+      - - 60729.28
+        - -3.8
+      - - 60730.31
+        - -5.2
+      - - 60739.3
+        - -1.2
+      - - 60754.28
+        - -1.1
+      - - 60758.26
+        - -1.5
+      - - 60776.28
+        - 6.3
+      - - 60786.31
+        - -1.4
+      - - 60795.3
+        - -6.5
+      - - 60806.18
+        - 7.6
+      - - 60810.26
+        - -2.8
+      - - 60816.18
+        - 0.6
+      - - 60822.31
+        - -14.8
+      - - 60966.52
+        - 7.5
+      - - 60978.53
+        - 4.2
+      - - 60982.52
+        - 3.3
+      - - 60985.53
+        - 0.4
+      - - 60989.55
+        - -1.2
+      - - 61002.55
+        - 1.2
+      - - 61005.41
+        - 3.4
+      - - 61020.38
+        - 6.4
+      - - 61060.39
+        - 20.9
+      - - 61068.31
+        - 21.9
+reproduce:
+  command: python3 findings/code/at2020xwf-repeating-nuclear-flares-hendrik/analyze.py
+  files:
+  - path: findings/code/at2020xwf-repeating-nuclear-flares-hendrik/analyze.py
+    label: Mean fluxes per period and infrared change (needs numpy)
+  - path: findings/code/at2020xwf-repeating-nuclear-flares-hendrik/ztf_lightcurve.csv
+    label: ZTF light curve in g and r
+  - path: findings/code/at2020xwf-repeating-nuclear-flares-hendrik/neowise.csv
+    label: NEOWISE flux per visit
+  - path: findings/code/at2020xwf-repeating-nuclear-flares-hendrik/README.md
+    label: What each file contains
+  repo: null
+  data_inputs: ZTF difference images from IRSA, ZTF alerts from ALeRCE, NEOWISE single exposures from IRSA.
+credit:
+  observed_by: Zwicky Transient Facility, NEOWISE
+  measured_by: Hendrik (@Ginandstocks) with Claude, from public archival data
+  found_by: ZTF (first outburst); repetition noted by Hendrik (@Ginandstocks) with Claude
+data:
+  survey: ZTF, NEOWISE
+  release: IRSA public archives, ALeRCE alerts
+  usage_rules: public archive data; derived measurements and small cutouts only
+known_check:
+  date: '2026-12-26'
+  sources:
+  - Skydex main, by position
+  - OpenAlex full text
+  result: The first outburst is reported as AT 2020xwf. No publication on it or on the later outbursts was found. TNS and SIMBAD could not be queried, so a later classification there is possible.
+reported_to: not yet
+---
+
+## Plain-language summary
+In late 2020 the center of a distant galaxy brightened. It did so again two years later, and once more the year after that. Then it was quiet for more than a year. Since late 2025 it has been getting brighter again. Before 2020 it had been calm in every survey we checked. Something around the black hole there is releasing energy in bursts.
+
+## Evidence
+- **Two bands.** All three outbursts and the new rise appear in both g and r.
+- **Infrared.** NEOWISE measured nearly constant light from 2010 to early 2020 and a clear rise after the first outburst and again after the second. That fits dust heated by the outbursts.
+- **Alerts.** The ZTF alert stream contains the first two outbursts, independently of our photometry. The third one and the new rise come from our own measurement of the difference images only.
+
+## Measured
+From `analyze.py`:
+- r band, quiet, 2018 to June 2020: 2.3 ± 0.4 microjansky (96 images)
+- r band, first outburst, October to December 2020: 34.6 ± 1.8 microjansky (12 images)
+- r band, late 2021 to mid 2022: 9.8 ± 0.7 microjansky (25 images)
+- r band, second outburst, December 2022 to January 2023: 38.2 ± 1.6 microjansky (9 images)
+- r band, spring 2023: 15.0 ± 1.1 microjansky (13 images)
+- r band, third outburst, December 2023 to January 2024: 24.5 ± 2.4 microjansky (9 images)
+- r band, winter 2024/25: 4.2 ± 1.0 microjansky (24 images)
+- r band, October to November 2025: 11.2 ± 1.3 microjansky (9 images)
+- r band, January 2026: 24.8 ± 1.3 microjansky (6 images)
+- g band, quiet, 2018 to June 2020: -1.4 ± 0.4 microjansky (91 images)
+- g band, first outburst, October to December 2020: 37.9 ± 2.8 microjansky (12 images)
+- g band, late 2021 to mid 2022: 3.4 ± 1.0 microjansky (25 images)
+- g band, second outburst, December 2022 to January 2023: 34.2 ± 1.9 microjansky (9 images)
+- g band, spring 2023: 12.4 ± 1.5 microjansky (12 images)
+- g band, third outburst, December 2023 to January 2024: 25.1 ± 1.4 microjansky (9 images)
+- g band, winter 2024/25: -2.2 ± 0.6 microjansky (34 images)
+- g band, October to November 2025: 3.5 ± 1.2 microjansky (8 images)
+- g band, January 2026: 20.2 ± 2.3 microjansky (3 images)
+- W1: 599 microjansky until mid 2020 (scatter 25), highest 870 ± 16 in 2023.3, factor 1.45
+- W2: 505 microjansky until mid 2020 (scatter 16), highest 834 ± 16 in 2023.3, factor 1.65
+
+The ZTF fluxes come from 580 difference images, at most one per band every five days. One damaged image was left out. The simple fit misses part of the light, so the fluxes were multiplied by 1.26 in r and 1.31 in g. Those factors come from another object, AT 2023nqt. For 21 alerts of this nucleus the scaled fluxes are 6 percent above the alert photometry.
+
+## Inferred
+- **Uneven feeding of the black hole**, an active nucleus switching on in bursts, fits best.
+- **A star on a bound orbit, stripped at each passage,** is less likely, because the spacing is irregular. An outburst during a seasonal gap could have been missed.
+
+## Limits
+- There is no spectrum. The redshift is photometric.
+- The infrared color before 2020 (W1-W2 = 0.46 mag) leaves room for a weak active nucleus.
+- Our last ZTF image is from early 2026. What happened since is not known to us.
+- NEOWISE data end in 2024.
+
+## Confidence
+Judgment calls, not computed probabilities.
+- **Three separate outbursts of the same nucleus:** very high.
+- **New rise since late 2025:** high.
+
+## Open questions
+- **Is the fourth outburst real and how bright did it get?** More recent images would settle it.
+- **What does a spectrum show?** Broad lines or strong helium would separate the two explanations.
+
+## Reproduce
+- `python3 findings/code/at2020xwf-repeating-nuclear-flares-hendrik/analyze.py` prints the mean fluxes and the infrared change.
+
+## Corrections
+- None yet.
