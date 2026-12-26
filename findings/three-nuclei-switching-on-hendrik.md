@@ -194,7 +194,7 @@ known_check:
   - arXiv
   - web search
   - Rochester transient list
-  result: AT 2024wyz is a reported transient without a type. J0035-0049 is a known active galaxy, and a brightening in 2026 was reported as AT 2026ojr. The changes described here were not found in the literature. TNS, SIMBAD and NED could not be queried.
+  result: AT 2024wyz is a reported transient without a type. J0035-0049 is a known active galaxy, and a brightening in 2026 was reported as AT 2026ojr. The changes described here were not found in the literature. TNS and SIMBAD could not be queried. NED could only be queried for AT 2024wyz and lists it as an infrared source.
 reported_to: not yet
 ---
 
