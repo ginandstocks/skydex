@@ -188,7 +188,7 @@ known_check:
   - Skydex main and pull requests
   - Rochester supernova list
   - NED
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - ALeRCE (ZTF alerts)
   - web search
   result: No report of either star vanishing was found. NED lists a Spitzer source, SSTSL2 J094714.74+675638.7, within an arcsecond of NGC2976-V1. TNS and SIMBAD could not be reached.
