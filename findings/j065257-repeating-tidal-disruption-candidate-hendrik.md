@@ -53,7 +53,7 @@ summary_rows:
   dim: 0.90 to 1.08 from 2014 to early 2019
 - label: redshift
   value: '0.1515'
-  dim: DESI DR1, light travelled 1.9 billion years
+  dim: DESI DR1, light travelled 2.0 billion years
 - label: next flare
   value: roughly mid to end of 2027
   dim: only if the spacing holds
