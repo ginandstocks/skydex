@@ -233,7 +233,7 @@ known_check:
   sources:
   - Skydex main and pull requests, by position
   - Gaia DR4 binary lists
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - OpenAlex by Gaia number
   - Rebassa-Mansergas 2013
   - Chen 2020
