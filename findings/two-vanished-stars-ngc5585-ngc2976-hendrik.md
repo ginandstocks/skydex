@@ -3,7 +3,7 @@ id: two-vanished-stars-ngc5585-ngc2976-hendrik
 name: 'Two stars that nearly vanished in visible light: NGC 5585 and NGC 2976'
 batch_count: 2
 short_description: A luminous star in NGC 5585 left only a red trace, and a star in NGC 2976 faded to an eighth in red light
-claim: Two stars in nearby galaxies have nearly disappeared. NGC5585-V1 (RA 215.00873, Dec +56.75290) was present in u, g, r, i and z from 2003 to 2008; by 2010-2014 it was gone in g, and in 2017 about one sixth of its r light was left. NGC2976-V1 (RA 146.81153, Dec +67.94436) was present from 2005 to December 2022 and had only about 10 to 16% of its r light left in February 2025. Euclid images from October 2024 already show the drop, but a red source shines at the same place in the near infrared, so this star may be hidden by dust, or a red neighbour was there all along. No bright outburst was seen in either case. For NGC 5585 collapse to a black hole, new dust and the end of a long bright phase all remain possible.
+claim: Two stars in nearby galaxies have nearly disappeared. NGC5585-V1 (RA 215.00873, Dec +56.75290) was present in u, g, r, i and z from 2003 to 2008; by 2010-2014 it was gone in g, and in 2017 about one sixth of its r light was left. NGC2976-V1 (RA 146.81117, Dec +67.94429) was present from 2005 to December 2022 and had only about 10 to 16% of its r light left in February 2025. Euclid images from October 2024 already show the drop, but a red source shines at the same place in the near infrared, so this star may be hidden by dust, or a red neighbour was there all along. No bright outburst was seen in either case. For NGC 5585 collapse to a black hole, new dust and the end of a long bright phase all remain possible.
 claim_type: new discovery
 status: candidate
 kind: disappearing-star-candidate
@@ -191,7 +191,7 @@ known_check:
   - AAVSO VSX
   - ALeRCE (ZTF alerts)
   - web search
-  result: No report of either star vanishing was found. NED lists a Spitzer source, SSTSL2 J094714.74+675638.7, 0.8 arcsec from NGC2976-V1. TNS and SIMBAD could not be reached.
+  result: No report of either star vanishing was found. NED lists a Spitzer source, SSTSL2 J094714.74+675638.7, within an arcsecond of NGC2976-V1. TNS and SIMBAD could not be reached.
 reported_to: not yet
 ---
 
@@ -221,7 +221,7 @@ Massive stars usually end in a bright supernova. Some may collapse to a black ho
 - **NGC2976-V1** has the colours of a yellow supergiant if it belongs to the galaxy. The drop is strongest in blue and red light and the infrared source remains, which fits new dust, but also a red neighbour that outlived the star.
 
 ## Limits
-- The red source at NGC2976-V1 could also be an unrelated neighbour that was always there: NED lists a Spitzer source 0.8 arcsec away. No sharp infrared image from before the drop was compared. The late r measurement comes from one month. Two more frames from that month were left out because a chip gap falls on or near the star. It could also be a foreground star.
+- The red source at NGC2976-V1 could also be an unrelated neighbour that was always there: NED lists a Spitzer source within an arcsecond. No sharp infrared image from before the drop was compared. The late r measurement comes from one month. Two more frames from that month were left out because a chip gap falls on or near the star. It could also be a foreground star.
 - NGC5585-V1 may be a luminous blue variable whose long bright phase ended. No good images exist from 2009, so a short outburst then would have been missed.
 - The g flux of NGC5585-V1 in June 2008 is uncertain: one method finds half the earlier value, the other 76 to 85%.
 - In a reversed search, new stars are as common as vanished ones. The number of cases alone proves nothing.
