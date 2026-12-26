@@ -342,7 +342,7 @@ known_check:
   - Skydex main
   - TOI and CTOI lists
   - TESS eclipsing binary catalogue
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - NASA Exoplanet Archive
   - OpenAlex and web search
   result: No entry found. The Gaia DR4 orbit is public, but no report of eclipses was found. The catalogue of 1291 M-dwarf pairs by Oddo et al. was not checked. SIMBAD could not be reached.
