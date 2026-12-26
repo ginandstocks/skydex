@@ -1,9 +1,9 @@
 ---
 id: two-vanished-stars-ngc5585-ngc2976-hendrik
-name: 'Two stars that vanished: NGC 5585 and NGC 2976'
+name: 'Two stars that nearly vanished in visible light: NGC 5585 and NGC 2976'
 batch_count: 2
-short_description: A luminous star in NGC 5585 left only a red trace, and a star in NGC 2976 went missing between 2022 and 2025
-claim: Two stars in nearby galaxies have nearly disappeared. NGC5585-V1 (RA 215.00873, Dec +56.75290) was present in u, g, r, i and z from 2003 to 2008; by 2010-2014 it was gone in g, and in 2017 about one sixth of its r light was left. NGC2976-V1 (RA 146.81153, Dec +67.94436) was present from 2005 to December 2022 and had only about 10 to 16% of its r light left in February 2025. No bright outburst was seen in either case. Collapse to a black hole, new dust and the end of a long bright phase all remain possible.
+short_description: A luminous star in NGC 5585 left only a red trace, and a star in NGC 2976 faded to an eighth in red light
+claim: Two stars in nearby galaxies have nearly disappeared. NGC5585-V1 (RA 215.00873, Dec +56.75290) was present in u, g, r, i and z from 2003 to 2008; by 2010-2014 it was gone in g, and in 2017 about one sixth of its r light was left. NGC2976-V1 (RA 146.81153, Dec +67.94436) was present from 2005 to December 2022 and had only about 10 to 16% of its r light left in February 2025. Euclid images from October 2024 already show the drop, but a red source shines at the same place in the near infrared, so this star may be hidden by dust, or a red neighbour was there all along. No bright outburst was seen in either case. For NGC 5585 collapse to a black hole, new dust and the end of a long bright phase all remain possible.
 claim_type: new discovery
 status: candidate
 kind: disappearing-star-candidate
@@ -26,6 +26,10 @@ images:
     label: NGC 2976 star, r, 2014, CFHT, 15 arcsec wide, star at the centre (N up, E left)
   - src: findings/assets/two-vanished-stars-ngc5585-ngc2976-hendrik/ngc2976_r_2025_2.webp
     label: NGC 2976 star, r, February 2025, CFHT, 15 arcsec wide, star at the centre (N up, E left)
+  - src: findings/assets/two-vanished-stars-ngc5585-ngc2976-hendrik/ngc2976_euclid_vis.webp
+    label: NGC 2976 star, Euclid visible light, October 2024, 15 arcsec wide, star position at the centre (N up, E left)
+  - src: findings/assets/two-vanished-stars-ngc5585-ngc2976-hendrik/ngc2976_euclid_rh.webp
+    label: NGC 2976 star, Euclid near infrared (H), October 2024, 15 arcsec wide, star position at the centre (N up, E left)
   cutout_label: NGC 5585 star, r, 2008, CFHT, 15 arcsec wide, star at the centre (N up, E left)
   crosshair: false
   fov_arcsec: 15
@@ -50,11 +54,14 @@ summary_rows:
 - label: NGC 2976, r
   value: 8.5 ± 0.7 to 0.8 ± 0.6 µJy
   dim: 2014 to February 2025, two frames from two nights
+- label: NGC 2976, Euclid October 2024
+  value: visible 0.30, Y 0.81, H 2.1
+  dim: brightness relative to the star 2.3 arcsec north; before the drop 0.86 to 0.88 in r and 0.92 to 0.99 in i
 - label: NGC 2976, before
   value: about 20,000 to 35,000 suns
   dim: if it belongs to the galaxy
 - label: not done
-  value: no Hubble or Webb image of either position
+  value: no Hubble or Webb image of either position was used
   dim: no image of NGC2976-V1 after February 2025 that is deep enough
 viewer_data:
   export_pill: 2 vanished stars
@@ -163,15 +170,17 @@ reproduce:
     label: List of the frames
   - path: findings/code/two-vanished-stars-ngc5585-ngc2976-hendrik/pipeline/cfht_relative.csv
     label: Output of cfht_check.py
+  - path: findings/code/two-vanished-stars-ngc5585-ngc2976-hendrik/pipeline/ngc2976_vs_neighbour.csv
+    label: NGC 2976 star relative to its neighbour, CFHT and Euclid
   repo: null
-  data_inputs: CFHT MegaCam (CADC), SDSS, Pan-STARRS and Legacy Surveys images.
+  data_inputs: CFHT MegaCam (CADC), Euclid DR1, SDSS, Pan-STARRS and Legacy Surveys images.
 credit:
-  observed_by: CFHT, SDSS, Pan-STARRS and Legacy Surveys teams
+  observed_by: CFHT, Euclid, SDSS, Pan-STARRS and Legacy Surveys teams
   measured_by: Hendrik (@Ginandstocks) with Claude, from public archival images
   found_by: Hendrik (@Ginandstocks) with Claude
 data:
-  survey: CFHT MegaCam; SDSS; Pan-STARRS; Legacy Surveys
-  release: public archives, December 2026
+  survey: CFHT MegaCam; Euclid; SDSS; Pan-STARRS; Legacy Surveys
+  release: Euclid DR1; other public archives, December 2026
   usage_rules: public archive data; derived measurements and small cutouts only
 known_check:
   date: '2026-12-26'
@@ -187,11 +196,12 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Massive stars usually end in a bright supernova. Some may collapse to a black hole without one, and the star is then simply gone. We compared old and new images of 28 nearby galaxies, about 262,000 sources in all, and found two stars that were there for years and then disappeared. One left a faint red trace. The other went missing between December 2022 and February 2025 and could still come back.
+Massive stars usually end in a bright supernova. Some may collapse to a black hole without one, and the star is then simply gone. We compared old and new images of 28 nearby galaxies, about 262,000 sources in all, and found two stars that were there for years and then disappeared. One left a faint red trace. The other dropped between December 2022 and October 2024. The Euclid telescope still sees a bright source there in the infrared, so it may be hidden behind dust, or the infrared source is a neighbour.
 
 ## Evidence
 - **NGC5585-V1.** SDSS and CFHT show it from 2003 to 2008. Pan-STARRS, the Legacy Surveys and CFHT 2017 show it missing or much fainter. Neighbouring stars and the gas nebula 5.5 arcsec away do not change.
 - **NGC2976-V1.** CFHT shows it in 2005, 2014 and 2022. In February 2025 it is missing in two frames from 26 and 28 February, while the stars just north and south of it are still there. Artificial stars of its old brightness were recovered there in 97 to 100% of the tests.
+- **NGC2976-V1 in Euclid.** After aligning all images on the field stars, the old position falls on a red source to about 0.1 arcsec. Relative to the star 2.3 arcsec north, it had 0.86 to 0.88 of the light in r and 0.92 to 0.99 in i until 2022. In October 2024 it had 0.30 in the wide visible filter, 0.81 in Y and 2.1 in H.
 - **Second measurement.** A separate script on the CFHT frames gives 0.17 of the 2005 r flux for NGC5585-V1 in 2017. NGC2976-V1 drops from 1.39 (2014 and 2022) to 0.23, relative to 2005. Similar stars do not fade.
 
 ## Measured
@@ -208,10 +218,10 @@ Massive stars usually end in a bright supernova. Some may collapse to a black ho
 
 ## Inferred
 - **NGC5585-V1** was probably a luminous blue or white star. The red remnant may be the cooled star, dust or a red companion.
-- **NGC2976-V1** has the colours of a yellow supergiant if it belongs to the galaxy. It is rather faint for a star that collapses.
+- **NGC2976-V1** has the colours of a yellow supergiant if it belongs to the galaxy. The drop is strongest in blue and red light and the infrared source remains, which fits new dust, but also a red neighbour that outlived the star.
 
 ## Limits
-- NGC2976-V1 has one late epoch, in r only. Two more frames from that month were left out because a chip gap falls on or near the star. A temporary dimming by dust is possible. It could also be a foreground star.
+- The red source at NGC2976-V1 could also be an unrelated neighbour that was always there: NED lists a Spitzer source 0.8 arcsec away. No sharp infrared image from before the drop was compared. The late r measurement comes from one month. Two more frames from that month were left out because a chip gap falls on or near the star. It could also be a foreground star.
 - NGC5585-V1 may be a luminous blue variable whose long bright phase ended. No good images exist from 2009, so a short outburst then would have been missed.
 - The g flux of NGC5585-V1 in June 2008 is uncertain: one method finds half the earlier value, the other 76 to 85%.
 - In a reversed search, new stars are as common as vanished ones. The number of cases alone proves nothing.
@@ -219,11 +229,12 @@ Massive stars usually end in a bright supernova. Some may collapse to a black ho
 ## Confidence
 Judgment calls, not computed probabilities.
 - **NGC5585-V1 faded strongly and stayed faint:** very high.
-- **NGC2976-V1 was missing in February 2025:** high.
+- **NGC2976-V1 dropped strongly in visible light:** very high.
+- **The infrared source is the same star behind dust:** open.
 - **Either star collapsed to a black hole:** open.
 
 ## Open questions
-- **NGC 2976:** one new r or i image shows whether the star is still missing.
+- **NGC 2976:** a new infrared image shows whether the red source changes, a new r image whether the star returns.
 - **NGC 5585:** Hubble or Webb could show what the red remnant is.
 
 ## Reproduce
