@@ -1,0 +1,447 @@
+object,year,band,value,err,limit,unit,source
+J0127-2436,2014.6262,G,0.9934,0.0064,0,flux relative to median,Gaia DR4
+J0127-2436,2014.6266,G,1.0046,0.0082,0,flux relative to median,Gaia DR4
+J0127-2436,2014.6268,G,1.0059,0.0109,0,flux relative to median,Gaia DR4
+J0127-2436,2014.6273,G,0.9992,0.0067,0,flux relative to median,Gaia DR4
+J0127-2436,2014.6275,G,0.9925,0.0168,0,flux relative to median,Gaia DR4
+J0127-2436,2014.9606,G,1.0008,0.0086,0,flux relative to median,Gaia DR4
+J0127-2436,2015.0481,G,0.9928,0.0077,0,flux relative to median,Gaia DR4
+J0127-2436,2015.3612,G,1.0138,0.0121,0,flux relative to median,Gaia DR4
+J0127-2436,2015.3617,G,1.0145,0.0189,0,flux relative to median,Gaia DR4
+J0127-2436,2015.3982,G,1.0121,0.0219,0,flux relative to median,Gaia DR4
+J0127-2436,2015.5033,G,1.0232,0.0128,0,flux relative to median,Gaia DR4
+J0127-2436,2015.608,G,1.0324,0.0125,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6082,G,1.0053,0.0123,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6087,G,1.0029,0.0098,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6089,G,1.0116,0.0067,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6493,G,1.0086,0.0078,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6498,G,1.0087,0.0073,0,flux relative to median,Gaia DR4
+J0127-2436,2015.65,G,0.9803,0.0105,0,flux relative to median,Gaia DR4
+J0127-2436,2015.6505,G,1.0035,0.0156,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8517,G,0.9793,0.0074,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8519,G,1.0011,0.0116,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8524,G,0.98,0.0108,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8526,G,0.9851,0.0053,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8867,G,0.9723,0.0139,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8869,G,0.9744,0.009,0,flux relative to median,Gaia DR4
+J0127-2436,2015.8874,G,0.9643,0.0123,0,flux relative to median,Gaia DR4
+J0127-2436,2015.9893,G,0.9329,0.0078,0,flux relative to median,Gaia DR4
+J0127-2436,2015.9895,G,0.9442,0.0121,0,flux relative to median,Gaia DR4
+J0127-2436,2016.0859,G,0.9265,0.0083,0,flux relative to median,Gaia DR4
+J0127-2436,2016.0864,G,0.9183,0.0073,0,flux relative to median,Gaia DR4
+J0127-2436,2016.1233,G,0.9327,0.0067,0,flux relative to median,Gaia DR4
+J0127-2436,2016.1235,G,0.8924,0.0476,0,flux relative to median,Gaia DR4
+J0127-2436,2016.3867,G,0.9721,0.0113,0,flux relative to median,Gaia DR4
+J0127-2436,2016.3872,G,0.9756,0.0159,0,flux relative to median,Gaia DR4
+J0127-2436,2016.4387,G,0.9768,0.0117,0,flux relative to median,Gaia DR4
+J0127-2436,2016.5338,G,0.988,0.0054,0,flux relative to median,Gaia DR4
+J0127-2436,2016.5343,G,0.9798,0.0177,0,flux relative to median,Gaia DR4
+J0127-2436,2016.8758,G,0.9787,0.0084,0,flux relative to median,Gaia DR4
+J0127-2436,2016.876,G,0.9645,0.0396,0,flux relative to median,Gaia DR4
+J0127-2436,2016.932,G,0.9977,0.0106,0,flux relative to median,Gaia DR4
+J0127-2436,2016.9322,G,0.9908,0.0199,0,flux relative to median,Gaia DR4
+J0127-2436,2017.0175,G,0.9914,0.0106,0,flux relative to median,Gaia DR4
+J0127-2436,2017.0177,G,0.9767,0.016,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1259,G,0.9971,0.0103,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1263,G,0.9808,0.0131,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1265,G,0.9698,0.0182,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1448,G,1.0016,0.0125,0,flux relative to median,Gaia DR4
+J0127-2436,2017.145,G,0.9839,0.0141,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1455,G,0.9825,0.0113,0,flux relative to median,Gaia DR4
+J0127-2436,2017.1457,G,0.9703,0.0116,0,flux relative to median,Gaia DR4
+J0127-2436,2017.4143,G,0.9995,0.0077,0,flux relative to median,Gaia DR4
+J0127-2436,2017.4792,G,0.9881,0.0131,0,flux relative to median,Gaia DR4
+J0127-2436,2017.4794,G,1.0011,0.0085,0,flux relative to median,Gaia DR4
+J0127-2436,2017.5647,G,1.0119,0.0113,0,flux relative to median,Gaia DR4
+J0127-2436,2017.5649,G,0.9933,0.0118,0,flux relative to median,Gaia DR4
+J0127-2436,2017.903,G,1.0131,0.0141,0,flux relative to median,Gaia DR4
+J0127-2436,2017.9719,G,1.0853,0.1,0,flux relative to median,Gaia DR4
+J0127-2436,2017.9721,G,1.0117,0.0094,0,flux relative to median,Gaia DR4
+J0127-2436,2018.0458,G,1.0104,0.0072,0,flux relative to median,Gaia DR4
+J0127-2436,2018.4432,G,0.9972,0.0064,0,flux relative to median,Gaia DR4
+J0127-2436,2018.5949,G,1.0275,0.0088,0,flux relative to median,Gaia DR4
+J0127-2436,2018.5951,G,0.9985,0.0102,0,flux relative to median,Gaia DR4
+J0127-2436,2018.9317,G,0.9961,0.0099,0,flux relative to median,Gaia DR4
+J0127-2436,2018.9319,G,1.0105,0.0081,0,flux relative to median,Gaia DR4
+J0127-2436,2019.0104,G,1.0241,0.0073,0,flux relative to median,Gaia DR4
+J0127-2436,2019.0106,G,1.0109,0.0111,0,flux relative to median,Gaia DR4
+J0127-2436,2019.0728,G,1.0132,0.0136,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3401,G,1.0154,0.0101,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3408,G,1.0,0.0063,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3412,G,1.0279,0.0158,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3549,G,1.5281,1.1415,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3556,G,1.007,0.0084,0,flux relative to median,Gaia DR4
+J0127-2436,2019.3558,G,1.0218,0.0071,0,flux relative to median,Gaia DR4
+J0127-2436,2019.4728,G,1.0077,0.0068,0,flux relative to median,Gaia DR4
+J0127-2436,2019.4733,G,1.0272,0.0187,0,flux relative to median,Gaia DR4
+J0127-2436,2019.5791,G,1.0091,0.0067,0,flux relative to median,Gaia DR4
+J0127-2436,2019.5796,G,0.9627,0.0197,0,flux relative to median,Gaia DR4
+J0127-2436,2019.85,G,1.0242,0.0135,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8502,G,1.1397,0.1374,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8507,G,0.9913,0.0117,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8509,G,1.0178,0.0099,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8666,G,1.011,0.0065,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8671,G,1.0066,0.0106,0,flux relative to median,Gaia DR4
+J0127-2436,2019.8673,G,1.022,0.0087,0,flux relative to median,Gaia DR4
+J0127-2436,2019.9771,G,1.0178,0.0131,0,flux relative to median,Gaia DR4
+J1655+2533,2014.7105,G,1.0045,0.0065,0,flux relative to median,Gaia DR4
+J1655+2533,2014.7107,G,1.0176,0.006,0,flux relative to median,Gaia DR4
+J1655+2533,2014.8142,G,0.996,0.0041,0,flux relative to median,Gaia DR4
+J1655+2533,2014.8144,G,1.0115,0.0042,0,flux relative to median,Gaia DR4
+J1655+2533,2014.9608,G,1.0137,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2014.9613,G,1.0166,0.0062,0,flux relative to median,Gaia DR4
+J1655+2533,2015.0113,G,0.9998,0.0045,0,flux relative to median,Gaia DR4
+J1655+2533,2015.0115,G,1.0018,0.0061,0,flux relative to median,Gaia DR4
+J1655+2533,2015.012,G,1.004,0.0029,0,flux relative to median,Gaia DR4
+J1655+2533,2015.0122,G,1.0242,0.0233,0,flux relative to median,Gaia DR4
+J1655+2533,2015.1174,G,1.0061,0.0046,0,flux relative to median,Gaia DR4
+J1655+2533,2015.2085,G,0.9972,0.0067,0,flux relative to median,Gaia DR4
+J1655+2533,2015.2647,G,1.017,0.003,0,flux relative to median,Gaia DR4
+J1655+2533,2015.2651,G,1.0083,0.0049,0,flux relative to median,Gaia DR4
+J1655+2533,2015.3889,G,1.0076,0.0045,0,flux relative to median,Gaia DR4
+J1655+2533,2015.3891,G,1.0446,0.0239,0,flux relative to median,Gaia DR4
+J1655+2533,2015.3896,G,1.011,0.0036,0,flux relative to median,Gaia DR4
+J1655+2533,2015.3898,G,1.0106,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2015.4074,G,1.0121,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2015.4076,G,1.0096,0.0051,0,flux relative to median,Gaia DR4
+J1655+2533,2015.408,G,0.9967,0.0115,0,flux relative to median,Gaia DR4
+J1655+2533,2015.5359,G,1.0043,0.0042,0,flux relative to median,Gaia DR4
+J1655+2533,2015.5361,G,1.0035,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2015.5888,G,0.9996,0.0029,0,flux relative to median,Gaia DR4
+J1655+2533,2015.6877,G,1.0047,0.0053,0,flux relative to median,Gaia DR4
+J1655+2533,2015.6879,G,1.0119,0.0043,0,flux relative to median,Gaia DR4
+J1655+2533,2015.7885,G,1.0073,0.0038,0,flux relative to median,Gaia DR4
+J1655+2533,2015.789,G,1.0125,0.0036,0,flux relative to median,Gaia DR4
+J1655+2533,2015.7892,G,1.01,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2015.9931,G,1.0104,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2015.9936,G,1.0086,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2015.9938,G,1.0098,0.0041,0,flux relative to median,Gaia DR4
+J1655+2533,2016.0546,G,1.0066,0.0036,0,flux relative to median,Gaia DR4
+J1655+2533,2016.0548,G,1.0098,0.0049,0,flux relative to median,Gaia DR4
+J1655+2533,2016.1471,G,1.0049,0.0047,0,flux relative to median,Gaia DR4
+J1655+2533,2016.1476,G,0.9989,0.007,0,flux relative to median,Gaia DR4
+J1655+2533,2016.2454,G,1.0146,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2016.2456,G,1.0164,0.003,0,flux relative to median,Gaia DR4
+J1655+2533,2016.2933,G,1.0073,0.0049,0,flux relative to median,Gaia DR4
+J1655+2533,2016.4205,G,1.0067,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2016.4207,G,1.0078,0.0047,0,flux relative to median,Gaia DR4
+J1655+2533,2016.4403,G,1.0114,0.0066,0,flux relative to median,Gaia DR4
+J1655+2533,2016.4405,G,1.0115,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2016.441,G,1.0148,0.0031,0,flux relative to median,Gaia DR4
+J1655+2533,2016.5654,G,1.0198,0.0026,0,flux relative to median,Gaia DR4
+J1655+2533,2016.6272,G,1.0044,0.0029,0,flux relative to median,Gaia DR4
+J1655+2533,2016.7194,G,1.0059,0.0034,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8343,G,1.002,0.0055,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8345,G,1.0028,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2016.835,G,0.9949,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8802,G,1.0013,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8804,G,1.0022,0.0058,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8809,G,1.0085,0.0034,0,flux relative to median,Gaia DR4
+J1655+2533,2016.8811,G,0.9994,0.0064,0,flux relative to median,Gaia DR4
+J1655+2533,2017.0248,G,0.9972,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2017.0252,G,1.0016,0.0056,0,flux relative to median,Gaia DR4
+J1655+2533,2017.0951,G,1.0073,0.0181,0,flux relative to median,Gaia DR4
+J1655+2533,2017.0953,G,0.9996,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2017.1773,G,0.9884,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2017.2826,G,0.994,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2017.3212,G,0.9946,0.0032,0,flux relative to median,Gaia DR4
+J1655+2533,2017.3217,G,0.9964,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4495,G,0.9769,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4497,G,0.9832,0.0028,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4502,G,0.9808,0.0046,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4504,G,0.9872,0.0022,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4762,G,0.9527,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2017.4764,G,0.9628,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2017.5951,G,0.9181,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2017.5953,G,0.9264,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2017.6663,G,0.9445,0.0035,0,flux relative to median,Gaia DR4
+J1655+2533,2017.882,G,0.9752,0.0031,0,flux relative to median,Gaia DR4
+J1655+2533,2017.8825,G,0.9711,0.0023,0,flux relative to median,Gaia DR4
+J1655+2533,2017.8827,G,0.9698,0.0058,0,flux relative to median,Gaia DR4
+J1655+2533,2017.8832,G,0.9732,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2017.8839,G,0.9717,0.0026,0,flux relative to median,Gaia DR4
+J1655+2533,2017.9174,G,0.9746,0.0032,0,flux relative to median,Gaia DR4
+J1655+2533,2017.9181,G,0.9831,0.0041,0,flux relative to median,Gaia DR4
+J1655+2533,2017.9183,G,0.9741,0.0028,0,flux relative to median,Gaia DR4
+J1655+2533,2017.9188,G,0.9729,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2017.919,G,0.9828,0.004,0,flux relative to median,Gaia DR4
+J1655+2533,2017.9197,G,0.971,0.0035,0,flux relative to median,Gaia DR4
+J1655+2533,2018.0559,G,0.9858,0.0029,0,flux relative to median,Gaia DR4
+J1655+2533,2018.0563,G,0.9857,0.0036,0,flux relative to median,Gaia DR4
+J1655+2533,2018.2069,G,0.9924,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2018.3192,G,0.9931,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2018.3491,G,0.9946,0.006,0,flux relative to median,Gaia DR4
+J1655+2533,2018.3493,G,0.9872,0.0042,0,flux relative to median,Gaia DR4
+J1655+2533,2018.3498,G,0.9811,0.0043,0,flux relative to median,Gaia DR4
+J1655+2533,2018.4783,G,0.9927,0.0029,0,flux relative to median,Gaia DR4
+J1655+2533,2018.4785,G,0.9902,0.0043,0,flux relative to median,Gaia DR4
+J1655+2533,2018.5132,G,0.9941,0.0043,0,flux relative to median,Gaia DR4
+J1655+2533,2018.5134,G,0.995,0.0052,0,flux relative to median,Gaia DR4
+J1655+2533,2018.7056,G,1.0008,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2018.7061,G,0.9923,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2018.7827,G,1.0006,0.0015,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9253,G,1.0064,0.0042,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9258,G,1.0065,0.0033,0,flux relative to median,Gaia DR4
+J1655+2533,2018.926,G,0.9942,0.0031,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9264,G,0.9953,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9266,G,1.0078,0.0038,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9271,G,0.997,0.005,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9641,G,1.0043,0.0027,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9643,G,0.9555,0.0545,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9648,G,0.9994,0.005,0,flux relative to median,Gaia DR4
+J1655+2533,2018.965,G,1.0116,0.0061,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9655,G,0.9965,0.0023,0,flux relative to median,Gaia DR4
+J1655+2533,2018.9657,G,1.0026,0.002,0,flux relative to median,Gaia DR4
+J1655+2533,2019.0868,G,1.0048,0.0028,0,flux relative to median,Gaia DR4
+J1655+2533,2019.1716,G,0.9971,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2019.236,G,0.996,0.0063,0,flux relative to median,Gaia DR4
+J1655+2533,2019.3547,G,0.9974,0.0024,0,flux relative to median,Gaia DR4
+J1655+2533,2019.3549,G,1.0071,0.0038,0,flux relative to median,Gaia DR4
+J1655+2533,2019.3775,G,1.0029,0.0035,0,flux relative to median,Gaia DR4
+J1655+2533,2019.378,G,0.996,0.0042,0,flux relative to median,Gaia DR4
+J1655+2533,2019.5072,G,0.9967,0.0046,0,flux relative to median,Gaia DR4
+J1655+2533,2019.5944,G,0.9985,0.0032,0,flux relative to median,Gaia DR4
+J1655+2533,2019.5946,G,0.999,0.0025,0,flux relative to median,Gaia DR4
+J1655+2533,2019.6835,G,0.9939,0.0044,0,flux relative to median,Gaia DR4
+J1655+2533,2019.7486,G,1.0002,0.0034,0,flux relative to median,Gaia DR4
+J1655+2533,2019.7488,G,0.9994,0.0038,0,flux relative to median,Gaia DR4
+J1655+2533,2019.8655,G,1.003,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2019.866,G,1.0075,0.0046,0,flux relative to median,Gaia DR4
+J1655+2533,2019.8872,G,1.0,0.0038,0,flux relative to median,Gaia DR4
+J1655+2533,2019.8874,G,1.0003,0.0037,0,flux relative to median,Gaia DR4
+J1655+2533,2020.0087,G,1.0015,0.0039,0,flux relative to median,Gaia DR4
+J1655+2533,2020.0089,G,0.9959,0.0202,0,flux relative to median,Gaia DR4
+J1655+2533,2020.0505,G,0.9987,0.0035,0,flux relative to median,Gaia DR4
+J1655+2533,2020.0507,G,0.9986,0.002,0,flux relative to median,Gaia DR4
+J1808+3855,2014.9346,G,1.0384,0.0249,0,flux relative to median,Gaia DR4
+J1808+3855,2014.9348,G,0.9953,0.0295,0,flux relative to median,Gaia DR4
+J1808+3855,2015.0044,G,0.9888,0.0069,0,flux relative to median,Gaia DR4
+J1808+3855,2015.0046,G,0.9787,0.0212,0,flux relative to median,Gaia DR4
+J1808+3855,2015.1114,G,1.008,0.0209,0,flux relative to median,Gaia DR4
+J1808+3855,2015.1118,G,1.0316,0.0241,0,flux relative to median,Gaia DR4
+J1808+3855,2015.1953,G,1.008,0.0141,0,flux relative to median,Gaia DR4
+J1808+3855,2015.2708,G,0.952,0.0238,0,flux relative to median,Gaia DR4
+J1808+3855,2015.2713,G,0.9354,0.0314,0,flux relative to median,Gaia DR4
+J1808+3855,2015.5441,G,0.9916,0.0101,0,flux relative to median,Gaia DR4
+J1808+3855,2015.5961,G,1.0311,0.0215,0,flux relative to median,Gaia DR4
+J1808+3855,2015.7014,G,0.9792,0.0173,0,flux relative to median,Gaia DR4
+J1808+3855,2015.7016,G,0.9927,0.0184,0,flux relative to median,Gaia DR4
+J1808+3855,2015.7803,G,0.9826,0.0161,0,flux relative to median,Gaia DR4
+J1808+3855,2015.8629,G,0.9522,0.0466,0,flux relative to median,Gaia DR4
+J1808+3855,2015.8631,G,0.9004,0.0242,0,flux relative to median,Gaia DR4
+J1808+3855,2015.9724,G,0.8686,0.0191,0,flux relative to median,Gaia DR4
+J1808+3855,2015.9726,G,0.8543,0.0148,0,flux relative to median,Gaia DR4
+J1808+3855,2016.0422,G,0.712,0.019,0,flux relative to median,Gaia DR4
+J1808+3855,2016.0424,G,0.7532,0.0351,0,flux relative to median,Gaia DR4
+J1808+3855,2016.1441,G,0.7609,0.0177,0,flux relative to median,Gaia DR4
+J1808+3855,2016.1443,G,0.7705,0.0214,0,flux relative to median,Gaia DR4
+J1808+3855,2016.2324,G,0.8898,0.0126,0,flux relative to median,Gaia DR4
+J1808+3855,2016.2326,G,0.8735,0.0161,0,flux relative to median,Gaia DR4
+J1808+3855,2016.3022,G,1.0098,0.0195,0,flux relative to median,Gaia DR4
+J1808+3855,2016.3024,G,1.0022,0.0431,0,flux relative to median,Gaia DR4
+J1808+3855,2016.4118,G,1.0001,0.0243,0,flux relative to median,Gaia DR4
+J1808+3855,2016.4595,G,1.009,0.0215,0,flux relative to median,Gaia DR4
+J1808+3855,2016.4597,G,1.0174,0.0215,0,flux relative to median,Gaia DR4
+J1808+3855,2016.5757,G,1.0134,0.0165,0,flux relative to median,Gaia DR4
+J1808+3855,2016.5759,G,0.9884,0.0191,0,flux relative to median,Gaia DR4
+J1808+3855,2016.6318,G,0.9911,0.032,0,flux relative to median,Gaia DR4
+J1808+3855,2016.632,G,1.0237,0.0192,0,flux relative to median,Gaia DR4
+J1808+3855,2016.7333,G,1.0161,0.021,0,flux relative to median,Gaia DR4
+J1808+3855,2016.8186,G,0.9861,0.034,0,flux relative to median,Gaia DR4
+J1808+3855,2016.8966,G,1.008,0.0272,0,flux relative to median,Gaia DR4
+J1808+3855,2016.8968,G,1.006,0.0227,0,flux relative to median,Gaia DR4
+J1808+3855,2017.009,G,0.9911,0.0142,0,flux relative to median,Gaia DR4
+J1808+3855,2017.0095,G,1.016,0.0153,0,flux relative to median,Gaia DR4
+J1808+3855,2017.0813,G,1.0033,0.0124,0,flux relative to median,Gaia DR4
+J1808+3855,2017.1761,G,1.0136,0.0171,0,flux relative to median,Gaia DR4
+J1808+3855,2017.2689,G,0.9997,0.0112,0,flux relative to median,Gaia DR4
+J1808+3855,2017.2691,G,1.0105,0.018,0,flux relative to median,Gaia DR4
+J1808+3855,2017.3333,G,0.992,0.0164,0,flux relative to median,Gaia DR4
+J1808+3855,2017.3335,G,1.0225,0.0143,0,flux relative to median,Gaia DR4
+J1808+3855,2017.4461,G,0.9798,0.0228,0,flux relative to median,Gaia DR4
+J1808+3855,2017.4463,G,1.0069,0.0156,0,flux relative to median,Gaia DR4
+J1808+3855,2017.4921,G,0.9788,0.0157,0,flux relative to median,Gaia DR4
+J1808+3855,2017.4926,G,1.0122,0.0187,0,flux relative to median,Gaia DR4
+J1808+3855,2017.607,G,1.0379,0.019,0,flux relative to median,Gaia DR4
+J1808+3855,2017.6684,G,1.0047,0.0185,0,flux relative to median,Gaia DR4
+J1808+3855,2017.6686,G,0.9964,0.0242,0,flux relative to median,Gaia DR4
+J1808+3855,2017.7655,G,1.0026,0.0106,0,flux relative to median,Gaia DR4
+J1808+3855,2017.8572,G,0.9948,0.0189,0,flux relative to median,Gaia DR4
+J1808+3855,2017.9311,G,0.9741,0.022,0,flux relative to median,Gaia DR4
+J1808+3855,2017.9313,G,0.9867,0.0249,0,flux relative to median,Gaia DR4
+J1808+3855,2018.0442,G,0.9701,0.0123,0,flux relative to median,Gaia DR4
+J1808+3855,2018.0447,G,0.9885,0.0238,0,flux relative to median,Gaia DR4
+J1808+3855,2018.1195,G,1.0326,0.0278,0,flux relative to median,Gaia DR4
+J1808+3855,2018.2082,G,1.0318,0.0215,0,flux relative to median,Gaia DR4
+J1808+3855,2018.3055,G,0.9693,0.0234,0,flux relative to median,Gaia DR4
+J1808+3855,2018.3644,G,0.977,0.011,0,flux relative to median,Gaia DR4
+J1808+3855,2018.3649,G,1.0081,0.0161,0,flux relative to median,Gaia DR4
+J1808+3855,2018.4792,G,1.0115,0.0198,0,flux relative to median,Gaia DR4
+J1808+3855,2018.5263,G,1.0364,0.0224,0,flux relative to median,Gaia DR4
+J1808+3855,2018.6384,G,1.019,0.0256,0,flux relative to median,Gaia DR4
+J1808+3855,2018.6386,G,0.9822,0.0182,0,flux relative to median,Gaia DR4
+J1808+3855,2018.7055,G,0.997,0.0284,0,flux relative to median,Gaia DR4
+J1808+3855,2018.7978,G,0.9895,0.0111,0,flux relative to median,Gaia DR4
+J1808+3855,2018.8958,G,1.0059,0.0224,0,flux relative to median,Gaia DR4
+J1808+3855,2018.9668,G,0.9814,0.0179,0,flux relative to median,Gaia DR4
+J1808+3855,2018.967,G,1.0075,0.0331,0,flux relative to median,Gaia DR4
+J1808+3855,2018.9675,G,1.0242,0.1063,0,flux relative to median,Gaia DR4
+J1808+3855,2019.0785,G,1.0073,0.0194,0,flux relative to median,Gaia DR4
+J1808+3855,2019.1577,G,1.0153,0.0102,0,flux relative to median,Gaia DR4
+J1808+3855,2019.1579,G,1.0151,0.0144,0,flux relative to median,Gaia DR4
+J1808+3855,2019.2398,G,1.0108,0.026,0,flux relative to median,Gaia DR4
+J1808+3855,2019.3417,G,0.9817,0.0107,0,flux relative to median,Gaia DR4
+J1808+3855,2019.3958,G,1.017,0.0169,0,flux relative to median,Gaia DR4
+J1808+3855,2019.396,G,0.9586,0.0281,0,flux relative to median,Gaia DR4
+J1808+3855,2019.512,G,0.997,0.0221,0,flux relative to median,Gaia DR4
+J1808+3855,2019.5122,G,1.0,0.0166,0,flux relative to median,Gaia DR4
+J1808+3855,2019.5855,G,1.0023,0.0168,0,flux relative to median,Gaia DR4
+J1808+3855,2019.5857,G,1.0042,0.0099,0,flux relative to median,Gaia DR4
+J1808+3855,2019.6691,G,0.9885,0.0104,0,flux relative to median,Gaia DR4
+J1808+3855,2019.6693,G,0.9724,0.0153,0,flux relative to median,Gaia DR4
+J1808+3855,2019.8529,G,1.0123,0.0164,0,flux relative to median,Gaia DR4
+J1808+3855,2019.8531,G,1.0077,0.0277,0,flux relative to median,Gaia DR4
+J1808+3855,2019.9045,G,1.0061,0.0292,0,flux relative to median,Gaia DR4
+J1808+3855,2020.0137,G,1.0054,0.0185,0,flux relative to median,Gaia DR4
+J1808+3855,2020.0142,G,0.9907,0.0171,0,flux relative to median,Gaia DR4
+J1910+0120,2014.7159,G,0.9732,0.0183,0,flux relative to median,Gaia DR4
+J1910+0120,2014.7161,G,0.9729,0.0114,0,flux relative to median,Gaia DR4
+J1910+0120,2014.81,G,0.9571,0.0089,0,flux relative to median,Gaia DR4
+J1910+0120,2014.8102,G,0.9797,0.0142,0,flux relative to median,Gaia DR4
+J1910+0120,2015.1504,G,0.9767,0.0187,0,flux relative to median,Gaia DR4
+J1910+0120,2015.1509,G,0.9643,0.0268,0,flux relative to median,Gaia DR4
+J1910+0120,2015.2031,G,0.966,0.0219,0,flux relative to median,Gaia DR4
+J1910+0120,2015.6959,G,0.9806,0.0141,0,flux relative to median,Gaia DR4
+J1910+0120,2015.6961,G,0.9795,0.0137,0,flux relative to median,Gaia DR4
+J1910+0120,2015.8389,G,0.9736,0.0137,0,flux relative to median,Gaia DR4
+J1910+0120,2015.8391,G,0.9792,0.0097,0,flux relative to median,Gaia DR4
+J1910+0120,2016.1765,G,1.0,0.0089,0,flux relative to median,Gaia DR4
+J1910+0120,2016.177,G,0.9715,0.0138,0,flux relative to median,Gaia DR4
+J1910+0120,2016.2448,G,0.9706,0.013,0,flux relative to median,Gaia DR4
+J1910+0120,2016.7236,G,0.9824,0.0104,0,flux relative to median,Gaia DR4
+J1910+0120,2016.8671,G,1.0149,0.0461,0,flux relative to median,Gaia DR4
+J1910+0120,2016.8673,G,0.9901,0.0072,0,flux relative to median,Gaia DR4
+J1910+0120,2017.2047,G,1.0058,0.0097,0,flux relative to median,Gaia DR4
+J1910+0120,2017.2049,G,0.9831,0.016,0,flux relative to median,Gaia DR4
+J1910+0120,2017.2848,G,0.9933,0.0127,0,flux relative to median,Gaia DR4
+J1910+0120,2017.285,G,0.9925,0.0091,0,flux relative to median,Gaia DR4
+J1910+0120,2017.8379,G,0.9719,0.0143,0,flux relative to median,Gaia DR4
+J1910+0120,2017.8934,G,0.997,0.0171,0,flux relative to median,Gaia DR4
+J1910+0120,2017.8936,G,1.0025,0.0121,0,flux relative to median,Gaia DR4
+J1910+0120,2018.2336,G,1.0159,0.0087,0,flux relative to median,Gaia DR4
+J1910+0120,2018.2338,G,1.0045,0.0115,0,flux relative to median,Gaia DR4
+J1910+0120,2018.3246,G,1.0152,0.0102,0,flux relative to median,Gaia DR4
+J1910+0120,2018.3248,G,1.0196,0.0131,0,flux relative to median,Gaia DR4
+J1910+0120,2018.3754,G,1.0096,0.014,0,flux relative to median,Gaia DR4
+J1910+0120,2018.3759,G,1.0261,0.0141,0,flux relative to median,Gaia DR4
+J1910+0120,2018.6468,G,1.0433,0.0101,0,flux relative to median,Gaia DR4
+J1910+0120,2018.676,G,1.0211,0.0089,0,flux relative to median,Gaia DR4
+J1910+0120,2018.6762,G,1.0201,0.0148,0,flux relative to median,Gaia DR4
+J1910+0120,2018.7813,G,1.0003,0.0082,0,flux relative to median,Gaia DR4
+J1910+0120,2018.8821,G,1.0048,0.0138,0,flux relative to median,Gaia DR4
+J1910+0120,2018.8825,G,1.0113,0.0095,0,flux relative to median,Gaia DR4
+J1910+0120,2018.8827,G,1.0249,0.0125,0,flux relative to median,Gaia DR4
+J1910+0120,2018.9147,G,1.0097,0.0143,0,flux relative to median,Gaia DR4
+J1910+0120,2018.9149,G,1.1184,0.1204,0,flux relative to median,Gaia DR4
+J1910+0120,2018.9154,G,1.0066,0.0117,0,flux relative to median,Gaia DR4
+J1910+0120,2018.9156,G,1.0112,0.0079,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1306,G,1.0143,0.0118,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1311,G,1.0057,0.0105,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1313,G,1.0296,0.01,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1318,G,1.0186,0.0128,0,flux relative to median,Gaia DR4
+J1910+0120,2019.132,G,1.013,0.0146,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1557,G,1.0216,0.0158,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1559,G,1.0187,0.0172,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1564,G,1.0185,0.0101,0,flux relative to median,Gaia DR4
+J1910+0120,2019.1566,G,1.0024,0.0128,0,flux relative to median,Gaia DR4
+J1910+0120,2019.2631,G,1.0139,0.0105,0,flux relative to median,Gaia DR4
+J1910+0120,2019.3657,G,1.0033,0.0106,0,flux relative to median,Gaia DR4
+J1910+0120,2019.3659,G,1.0704,0.0848,0,flux relative to median,Gaia DR4
+J1910+0120,2019.3995,G,1.021,0.0095,0,flux relative to median,Gaia DR4
+J1910+0120,2019.4,G,0.9912,0.0155,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6391,G,0.9086,0.0155,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6398,G,0.8719,0.0105,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6403,G,0.9054,0.0078,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6405,G,0.8956,0.0097,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6686,G,0.8852,0.0073,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6691,G,0.8985,0.0098,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6693,G,0.8589,0.0095,0,flux relative to median,Gaia DR4
+J1910+0120,2019.6698,G,0.8799,0.0092,0,flux relative to median,Gaia DR4
+J1910+0120,2019.7753,G,0.9376,0.0286,0,flux relative to median,Gaia DR4
+J1910+0120,2019.8771,G,0.9264,0.0097,0,flux relative to median,Gaia DR4
+J1910+0120,2019.9077,G,0.9451,0.0101,0,flux relative to median,Gaia DR4
+J1910+0120,2019.9079,G,0.939,0.0111,0,flux relative to median,Gaia DR4
+J0127-2436,2014.745,g,0.9989,0.0094,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2014.745,i,0.9876,0.0095,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2014.972,i,1.0253,0.0108,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2014.983,r,1.0081,0.0096,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.794,r,0.9848,0.0077,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.805,i,0.996,0.0117,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.805,r,0.9993,0.0088,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.852,g,0.9763,0.0091,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.852,r,0.9898,0.0091,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.868,g,0.9799,0.0101,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2015.961,i,0.9728,0.0118,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2016.004,r,0.9642,0.0079,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2016.032,g,0.9106,0.0103,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2016.76,g,1.0014,0.0089,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2016.76,i,0.9868,0.0101,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2016.76,r,0.9948,0.0075,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.894,g,1.0044,0.0102,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.894,i,1.0025,0.0102,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.894,r,1.0109,0.0086,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.932,g,1.0018,0.0087,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.932,i,1.0056,0.0096,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2017.932,r,1.0231,0.0079,0,flux relative to quiet level,DECam (NSC DR2)
+J0127-2436,2018.748,i,1.0,0.011,0,flux relative to quiet level,DECam (NSC DR2)
+J1910+0120,2018.289,zg,0.977,0.0243,0,flux relative to level after 2022,ZTF
+J1910+0120,2018.492,zg,0.9928,0.0134,0,flux relative to level after 2022,ZTF
+J1910+0120,2018.723,zg,0.9999,0.01,0,flux relative to level after 2022,ZTF
+J1910+0120,2019.489,zg,0.9903,0.0121,0,flux relative to level after 2022,ZTF
+J1910+0120,2019.747,zg,0.9001,0.0131,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.332,zg,0.9446,0.0124,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.509,zg,0.9364,0.0097,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.724,zg,0.9573,0.0222,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.292,zg,0.9639,0.0277,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.506,zg,0.9517,0.0114,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.729,zg,0.9504,0.0138,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.295,zg,1.0224,0.053,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.512,zg,1.0,0.0162,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.729,zg,0.978,0.0159,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.31,zg,1.0383,0.0314,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.507,zg,0.9842,0.0147,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.74,zg,0.98,0.0255,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.292,zg,1.0036,0.0219,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.509,zg,0.9716,0.0133,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.728,zg,0.9955,0.0165,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.29,zg,1.012,0.0484,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.501,zg,1.0064,0.016,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.674,zg,1.0196,0.0214,0,flux relative to level after 2022,ZTF
+J1910+0120,2018.594,zr,1.0406,0.0054,0,flux relative to level after 2022,ZTF
+J1910+0120,2018.691,zr,1.0213,0.0111,0,flux relative to level after 2022,ZTF
+J1910+0120,2019.313,zr,0.9952,0.0426,0,flux relative to level after 2022,ZTF
+J1910+0120,2019.533,zr,0.9506,0.0105,0,flux relative to level after 2022,ZTF
+J1910+0120,2019.778,zr,0.9603,0.0283,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.117,zr,0.9168,0.0315,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.355,zr,0.9333,0.0395,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.51,zr,0.9484,0.0126,0,flux relative to level after 2022,ZTF
+J1910+0120,2020.708,zr,0.9575,0.0165,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.009,zr,0.9475,0.0226,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.211,zr,0.9678,0.0159,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.523,zr,0.9642,0.0108,0,flux relative to level after 2022,ZTF
+J1910+0120,2021.699,zr,0.9676,0.0117,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.023,zr,1.0033,0.049,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.228,zr,0.97,0.0436,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.488,zr,1.0,0.0103,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.738,zr,0.9987,0.0137,0,flux relative to level after 2022,ZTF
+J1910+0120,2022.908,zr,0.9826,0.024,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.289,zr,0.9913,0.0138,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.517,zr,0.9913,0.0118,0,flux relative to level after 2022,ZTF
+J1910+0120,2023.756,zr,1.0121,0.0171,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.013,zr,1.0209,0.0332,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.239,zr,1.02,0.0279,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.524,zr,1.0332,0.013,0,flux relative to level after 2022,ZTF
+J1910+0120,2024.732,zr,0.9867,0.0159,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.218,zr,1.0155,0.025,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.49,zr,1.0026,0.0107,0,flux relative to level after 2022,ZTF
+J1910+0120,2025.681,zr,1.0119,0.0242,0,flux relative to level after 2022,ZTF

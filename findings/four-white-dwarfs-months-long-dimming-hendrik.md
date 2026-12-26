@@ -1,0 +1,1290 @@
+---
+id: four-white-dwarfs-months-long-dimming-hendrik
+name: Four white dwarfs that dimmed once for months
+batch_count: 4
+short_description: Two of the heaviest white dwarfs and two lighter ones each lost 8 to 29% of their light once, for months
+claim: 'Four white dwarfs that are otherwise constant each dimmed once in Gaia DR4 for months or longer: J0127-2436 (8 to 9%, winter 2015/16), J1655+2533 = WD 1653+256 (8%, mid-2017), J1808+3855 (up to 29%, winter 2015/16) and J1910+0120 (11 to 14%, from August 2019, recovery until about 2022). DECam independently shows the dimming of J0127-2436 and ZTF that of J1910+0120. J0127-2436 and J1655+2533 have catalogue masses of 1.31 and 1.29 solar masses. Passing dust is the likely but unproven cause for the first three.'
+claim_type: new discovery
+status: candidate
+kind: white-dwarf-dimming
+uat:
+- White dwarf stars
+- Transits
+- Debris disks
+moving: false
+discoverer: Hendrik (@Ginandstocks)
+discovered_date: '2026-12-26'
+viewer: data-plot
+images:
+  cutout: findings/assets/four-white-dwarfs-months-long-dimming-hendrik/j0127m2436.webp
+  cutouts:
+  - src: findings/assets/four-white-dwarfs-months-long-dimming-hendrik/j0127m2436.webp
+    label: WD J0127-2436 (centre), 60 arcsec wide (N up, E left)
+  - src: findings/assets/four-white-dwarfs-months-long-dimming-hendrik/j1655p2533.webp
+    label: WD J1655+2533 (centre), 60 arcsec wide (N up, E left)
+  - src: findings/assets/four-white-dwarfs-months-long-dimming-hendrik/j1808p3855.webp
+    label: WD J1808+3855 (centre), 60 arcsec wide (N up, E left)
+  - src: findings/assets/four-white-dwarfs-months-long-dimming-hendrik/j1910p0120.webp
+    label: WD J1910+0120 (centre), 60 arcsec wide (N up, E left)
+  cutout_label: WD J0127-2436 (centre), 60 arcsec wide (N up, E left)
+  crosshair: false
+  fov_arcsec: 60
+  survey: auto
+coords:
+  ra_deg: 21.89413
+  dec_deg: -24.60559
+  epoch_mjd: 57432.0
+identifiers:
+- Gaia DR4 5040290528701395456
+- Gaia DR4 1306197930941817984
+- Gaia DR4 4610250434200244224
+- Gaia DR4 4267410446591918592
+- WDJ012734.59-243620.14
+- WDJ165538.91+253346.61
+- WD 1653+256
+- WDJ180821.24+385532.37
+- WDJ191033.33+012023.15
+summary_rows:
+- label: J0127-2436
+  value: 8 to 9% fainter, Nov 2015 to late 2016
+  dim: '1.31 Msun, 81 pc; also in DECam: g +0.10 mag at 8 sigma'
+- label: J1655+2533
+  value: 8% fainter at minimum, Aug 2017
+  dim: 1.29 Msun, 36 pc; minimum seen by Gaia only
+- label: J1808+3855
+  value: up to 29% fainter, Nov 2015 to Mar 2016
+  dim: G = 19.5; seen by Gaia only
+- label: J1910+0120
+  value: 11 to 14% fainter from Aug 2019
+  dim: '34,500 K; also in ZTF: g +0.11 mag at 7 sigma'
+- label: search
+  value: 208,399 white dwarfs, G < 20
+  dim: Gaia DR4 epoch photometry
+- label: not done
+  value: no spectra of J0127 and J1910
+  dim: no dust or metals detected in any of the four
+viewer_data:
+  export_pill: 4 white dwarfs · single dimmings
+  plot:
+    mode: timeseries
+    x_label: Year
+    y_label: Flux relative to median
+    series:
+    - label: J0127-2436 (Gaia G)
+      color: '#2f8f5b'
+      style: points
+      points:
+      - - 2014.6262
+        - 0.993
+        - 0.006
+      - - 2014.6266
+        - 1.005
+        - 0.008
+      - - 2014.6268
+        - 1.006
+        - 0.011
+      - - 2014.6273
+        - 0.999
+        - 0.007
+      - - 2014.6275
+        - 0.993
+        - 0.017
+      - - 2014.9606
+        - 1.001
+        - 0.009
+      - - 2015.0481
+        - 0.993
+        - 0.008
+      - - 2015.3612
+        - 1.014
+        - 0.012
+      - - 2015.3617
+        - 1.014
+        - 0.019
+      - - 2015.3982
+        - 1.012
+        - 0.022
+      - - 2015.5033
+        - 1.023
+        - 0.013
+      - - 2015.608
+        - 1.032
+        - 0.013
+      - - 2015.6082
+        - 1.005
+        - 0.012
+      - - 2015.6087
+        - 1.003
+        - 0.01
+      - - 2015.6089
+        - 1.012
+        - 0.007
+      - - 2015.6493
+        - 1.009
+        - 0.008
+      - - 2015.6498
+        - 1.009
+        - 0.007
+      - - 2015.65
+        - 0.98
+        - 0.011
+      - - 2015.6505
+        - 1.004
+        - 0.016
+      - - 2015.8517
+        - 0.979
+        - 0.007
+      - - 2015.8519
+        - 1.001
+        - 0.012
+      - - 2015.8524
+        - 0.98
+        - 0.011
+      - - 2015.8526
+        - 0.985
+        - 0.005
+      - - 2015.8867
+        - 0.972
+        - 0.014
+      - - 2015.8869
+        - 0.974
+        - 0.009
+      - - 2015.8874
+        - 0.964
+        - 0.012
+      - - 2015.9893
+        - 0.933
+        - 0.008
+      - - 2015.9895
+        - 0.944
+        - 0.012
+      - - 2016.0859
+        - 0.926
+        - 0.008
+      - - 2016.0864
+        - 0.918
+        - 0.007
+      - - 2016.1233
+        - 0.933
+        - 0.007
+      - - 2016.1235
+        - 0.892
+        - 0.048
+      - - 2016.3867
+        - 0.972
+        - 0.011
+      - - 2016.3872
+        - 0.976
+        - 0.016
+      - - 2016.4387
+        - 0.977
+        - 0.012
+      - - 2016.5338
+        - 0.988
+        - 0.005
+      - - 2016.5343
+        - 0.98
+        - 0.018
+      - - 2016.8758
+        - 0.979
+        - 0.008
+      - - 2016.876
+        - 0.965
+        - 0.04
+      - - 2016.932
+        - 0.998
+        - 0.011
+      - - 2016.9322
+        - 0.991
+        - 0.02
+      - - 2017.0175
+        - 0.991
+        - 0.011
+      - - 2017.0177
+        - 0.977
+        - 0.016
+      - - 2017.1259
+        - 0.997
+        - 0.01
+      - - 2017.1263
+        - 0.981
+        - 0.013
+      - - 2017.1265
+        - 0.97
+        - 0.018
+      - - 2017.1448
+        - 1.002
+        - 0.013
+      - - 2017.145
+        - 0.984
+        - 0.014
+      - - 2017.1455
+        - 0.983
+        - 0.011
+      - - 2017.1457
+        - 0.97
+        - 0.012
+      - - 2017.4143
+        - 1.0
+        - 0.008
+      - - 2017.4792
+        - 0.988
+        - 0.013
+      - - 2017.4794
+        - 1.001
+        - 0.009
+      - - 2017.5647
+        - 1.012
+        - 0.011
+      - - 2017.5649
+        - 0.993
+        - 0.012
+      - - 2017.903
+        - 1.013
+        - 0.014
+      - - 2017.9719
+        - 1.085
+        - 0.1
+      - - 2017.9721
+        - 1.012
+        - 0.009
+      - - 2018.0458
+        - 1.01
+        - 0.007
+      - - 2018.4432
+        - 0.997
+        - 0.006
+      - - 2018.5949
+        - 1.028
+        - 0.009
+      - - 2018.5951
+        - 0.999
+        - 0.01
+      - - 2018.9317
+        - 0.996
+        - 0.01
+      - - 2018.9319
+        - 1.01
+        - 0.008
+      - - 2019.0104
+        - 1.024
+        - 0.007
+      - - 2019.0106
+        - 1.011
+        - 0.011
+      - - 2019.0728
+        - 1.013
+        - 0.014
+      - - 2019.3401
+        - 1.015
+        - 0.01
+      - - 2019.3408
+        - 1.0
+        - 0.006
+      - - 2019.3412
+        - 1.028
+        - 0.016
+      - - 2019.3556
+        - 1.007
+        - 0.008
+      - - 2019.3558
+        - 1.022
+        - 0.007
+      - - 2019.4728
+        - 1.008
+        - 0.007
+      - - 2019.4733
+        - 1.027
+        - 0.019
+      - - 2019.5791
+        - 1.009
+        - 0.007
+      - - 2019.5796
+        - 0.963
+        - 0.02
+      - - 2019.85
+        - 1.024
+        - 0.013
+      - - 2019.8502
+        - 1.14
+        - 0.137
+      - - 2019.8507
+        - 0.991
+        - 0.012
+      - - 2019.8509
+        - 1.018
+        - 0.01
+      - - 2019.8666
+        - 1.011
+        - 0.006
+      - - 2019.8671
+        - 1.007
+        - 0.011
+      - - 2019.8673
+        - 1.022
+        - 0.009
+      - - 2019.9771
+        - 1.018
+        - 0.013
+    - label: J1655+2533 (Gaia G)
+      color: '#c8432b'
+      style: points
+      points:
+      - - 2014.7105
+        - 1.004
+        - 0.006
+      - - 2014.7107
+        - 1.018
+        - 0.006
+      - - 2014.8142
+        - 0.996
+        - 0.004
+      - - 2014.8144
+        - 1.012
+        - 0.004
+      - - 2014.9608
+        - 1.014
+        - 0.004
+      - - 2014.9613
+        - 1.017
+        - 0.006
+      - - 2015.0113
+        - 1.0
+        - 0.004
+      - - 2015.0115
+        - 1.002
+        - 0.006
+      - - 2015.012
+        - 1.004
+        - 0.003
+      - - 2015.0122
+        - 1.024
+        - 0.023
+      - - 2015.1174
+        - 1.006
+        - 0.005
+      - - 2015.2085
+        - 0.997
+        - 0.007
+      - - 2015.2647
+        - 1.017
+        - 0.003
+      - - 2015.2651
+        - 1.008
+        - 0.005
+      - - 2015.3889
+        - 1.008
+        - 0.004
+      - - 2015.3891
+        - 1.045
+        - 0.024
+      - - 2015.3896
+        - 1.011
+        - 0.004
+      - - 2015.3898
+        - 1.011
+        - 0.003
+      - - 2015.4074
+        - 1.012
+        - 0.004
+      - - 2015.4076
+        - 1.01
+        - 0.005
+      - - 2015.408
+        - 0.997
+        - 0.011
+      - - 2015.5359
+        - 1.004
+        - 0.004
+      - - 2015.5361
+        - 1.004
+        - 0.004
+      - - 2015.5888
+        - 1.0
+        - 0.003
+      - - 2015.6877
+        - 1.005
+        - 0.005
+      - - 2015.6879
+        - 1.012
+        - 0.004
+      - - 2015.7885
+        - 1.007
+        - 0.004
+      - - 2015.789
+        - 1.012
+        - 0.004
+      - - 2015.7892
+        - 1.01
+        - 0.004
+      - - 2015.9931
+        - 1.01
+        - 0.004
+      - - 2015.9936
+        - 1.009
+        - 0.004
+      - - 2015.9938
+        - 1.01
+        - 0.004
+      - - 2016.0546
+        - 1.007
+        - 0.004
+      - - 2016.0548
+        - 1.01
+        - 0.005
+      - - 2016.1471
+        - 1.005
+        - 0.005
+      - - 2016.1476
+        - 0.999
+        - 0.007
+      - - 2016.2454
+        - 1.015
+        - 0.003
+      - - 2016.2456
+        - 1.016
+        - 0.003
+      - - 2016.2933
+        - 1.007
+        - 0.005
+      - - 2016.4205
+        - 1.007
+        - 0.004
+      - - 2016.4207
+        - 1.008
+        - 0.005
+      - - 2016.4403
+        - 1.011
+        - 0.007
+      - - 2016.4405
+        - 1.012
+        - 0.004
+      - - 2016.441
+        - 1.015
+        - 0.003
+      - - 2016.5654
+        - 1.02
+        - 0.003
+      - - 2016.6272
+        - 1.004
+        - 0.003
+      - - 2016.7194
+        - 1.006
+        - 0.003
+      - - 2016.8343
+        - 1.002
+        - 0.005
+      - - 2016.8345
+        - 1.003
+        - 0.003
+      - - 2016.835
+        - 0.995
+        - 0.004
+      - - 2016.8802
+        - 1.001
+        - 0.003
+      - - 2016.8804
+        - 1.002
+        - 0.006
+      - - 2016.8809
+        - 1.008
+        - 0.003
+      - - 2016.8811
+        - 0.999
+        - 0.006
+      - - 2017.0248
+        - 0.997
+        - 0.004
+      - - 2017.0252
+        - 1.002
+        - 0.006
+      - - 2017.0951
+        - 1.007
+        - 0.018
+      - - 2017.0953
+        - 1.0
+        - 0.004
+      - - 2017.1773
+        - 0.988
+        - 0.004
+      - - 2017.2826
+        - 0.994
+        - 0.004
+      - - 2017.3212
+        - 0.995
+        - 0.003
+      - - 2017.3217
+        - 0.996
+        - 0.004
+      - - 2017.4495
+        - 0.977
+        - 0.004
+      - - 2017.4497
+        - 0.983
+        - 0.003
+      - - 2017.4502
+        - 0.981
+        - 0.005
+      - - 2017.4504
+        - 0.987
+        - 0.002
+      - - 2017.4762
+        - 0.953
+        - 0.004
+      - - 2017.4764
+        - 0.963
+        - 0.004
+      - - 2017.5951
+        - 0.918
+        - 0.003
+      - - 2017.5953
+        - 0.926
+        - 0.003
+      - - 2017.6663
+        - 0.945
+        - 0.004
+      - - 2017.882
+        - 0.975
+        - 0.003
+      - - 2017.8825
+        - 0.971
+        - 0.002
+      - - 2017.8827
+        - 0.97
+        - 0.006
+      - - 2017.8832
+        - 0.973
+        - 0.004
+      - - 2017.8839
+        - 0.972
+        - 0.003
+      - - 2017.9174
+        - 0.975
+        - 0.003
+      - - 2017.9181
+        - 0.983
+        - 0.004
+      - - 2017.9183
+        - 0.974
+        - 0.003
+      - - 2017.9188
+        - 0.973
+        - 0.004
+      - - 2017.919
+        - 0.983
+        - 0.004
+      - - 2017.9197
+        - 0.971
+        - 0.004
+      - - 2018.0559
+        - 0.986
+        - 0.003
+      - - 2018.0563
+        - 0.986
+        - 0.004
+      - - 2018.2069
+        - 0.992
+        - 0.004
+      - - 2018.3192
+        - 0.993
+        - 0.004
+      - - 2018.3491
+        - 0.995
+        - 0.006
+      - - 2018.3493
+        - 0.987
+        - 0.004
+      - - 2018.3498
+        - 0.981
+        - 0.004
+      - - 2018.4783
+        - 0.993
+        - 0.003
+      - - 2018.4785
+        - 0.99
+        - 0.004
+      - - 2018.5132
+        - 0.994
+        - 0.004
+      - - 2018.5134
+        - 0.995
+        - 0.005
+      - - 2018.7056
+        - 1.001
+        - 0.003
+      - - 2018.7061
+        - 0.992
+        - 0.003
+      - - 2018.7827
+        - 1.001
+        - 0.002
+      - - 2018.9253
+        - 1.006
+        - 0.004
+      - - 2018.9258
+        - 1.006
+        - 0.003
+      - - 2018.926
+        - 0.994
+        - 0.003
+      - - 2018.9264
+        - 0.995
+        - 0.004
+      - - 2018.9266
+        - 1.008
+        - 0.004
+      - - 2018.9271
+        - 0.997
+        - 0.005
+      - - 2018.9641
+        - 1.004
+        - 0.003
+      - - 2018.9643
+        - 0.956
+        - 0.054
+      - - 2018.9648
+        - 0.999
+        - 0.005
+      - - 2018.965
+        - 1.012
+        - 0.006
+      - - 2018.9655
+        - 0.997
+        - 0.002
+      - - 2018.9657
+        - 1.003
+        - 0.002
+      - - 2019.0868
+        - 1.005
+        - 0.003
+      - - 2019.1716
+        - 0.997
+        - 0.004
+      - - 2019.236
+        - 0.996
+        - 0.006
+      - - 2019.3547
+        - 0.997
+        - 0.002
+      - - 2019.3549
+        - 1.007
+        - 0.004
+      - - 2019.3775
+        - 1.003
+        - 0.004
+      - - 2019.378
+        - 0.996
+        - 0.004
+      - - 2019.5072
+        - 0.997
+        - 0.005
+      - - 2019.5944
+        - 0.999
+        - 0.003
+      - - 2019.5946
+        - 0.999
+        - 0.003
+      - - 2019.6835
+        - 0.994
+        - 0.004
+      - - 2019.7486
+        - 1.0
+        - 0.003
+      - - 2019.7488
+        - 0.999
+        - 0.004
+      - - 2019.8655
+        - 1.003
+        - 0.004
+      - - 2019.866
+        - 1.008
+        - 0.005
+      - - 2019.8872
+        - 1.0
+        - 0.004
+      - - 2019.8874
+        - 1.0
+        - 0.004
+      - - 2020.0087
+        - 1.002
+        - 0.004
+      - - 2020.0089
+        - 0.996
+        - 0.02
+      - - 2020.0505
+        - 0.999
+        - 0.004
+      - - 2020.0507
+        - 0.999
+        - 0.002
+    - label: J1808+3855 (Gaia G)
+      color: '#b7791f'
+      style: points
+      points:
+      - - 2014.9346
+        - 1.038
+        - 0.025
+      - - 2014.9348
+        - 0.995
+        - 0.029
+      - - 2015.0044
+        - 0.989
+        - 0.007
+      - - 2015.0046
+        - 0.979
+        - 0.021
+      - - 2015.1114
+        - 1.008
+        - 0.021
+      - - 2015.1118
+        - 1.032
+        - 0.024
+      - - 2015.1953
+        - 1.008
+        - 0.014
+      - - 2015.2708
+        - 0.952
+        - 0.024
+      - - 2015.2713
+        - 0.935
+        - 0.031
+      - - 2015.5441
+        - 0.992
+        - 0.01
+      - - 2015.5961
+        - 1.031
+        - 0.021
+      - - 2015.7014
+        - 0.979
+        - 0.017
+      - - 2015.7016
+        - 0.993
+        - 0.018
+      - - 2015.7803
+        - 0.983
+        - 0.016
+      - - 2015.8629
+        - 0.952
+        - 0.047
+      - - 2015.8631
+        - 0.9
+        - 0.024
+      - - 2015.9724
+        - 0.869
+        - 0.019
+      - - 2015.9726
+        - 0.854
+        - 0.015
+      - - 2016.0422
+        - 0.712
+        - 0.019
+      - - 2016.0424
+        - 0.753
+        - 0.035
+      - - 2016.1441
+        - 0.761
+        - 0.018
+      - - 2016.1443
+        - 0.77
+        - 0.021
+      - - 2016.2324
+        - 0.89
+        - 0.013
+      - - 2016.2326
+        - 0.874
+        - 0.016
+      - - 2016.3022
+        - 1.01
+        - 0.019
+      - - 2016.3024
+        - 1.002
+        - 0.043
+      - - 2016.4118
+        - 1.0
+        - 0.024
+      - - 2016.4595
+        - 1.009
+        - 0.021
+      - - 2016.4597
+        - 1.017
+        - 0.021
+      - - 2016.5757
+        - 1.013
+        - 0.017
+      - - 2016.5759
+        - 0.988
+        - 0.019
+      - - 2016.6318
+        - 0.991
+        - 0.032
+      - - 2016.632
+        - 1.024
+        - 0.019
+      - - 2016.7333
+        - 1.016
+        - 0.021
+      - - 2016.8186
+        - 0.986
+        - 0.034
+      - - 2016.8966
+        - 1.008
+        - 0.027
+      - - 2016.8968
+        - 1.006
+        - 0.023
+      - - 2017.009
+        - 0.991
+        - 0.014
+      - - 2017.0095
+        - 1.016
+        - 0.015
+      - - 2017.0813
+        - 1.003
+        - 0.012
+      - - 2017.1761
+        - 1.014
+        - 0.017
+      - - 2017.2689
+        - 1.0
+        - 0.011
+      - - 2017.2691
+        - 1.01
+        - 0.018
+      - - 2017.3333
+        - 0.992
+        - 0.016
+      - - 2017.3335
+        - 1.022
+        - 0.014
+      - - 2017.4461
+        - 0.98
+        - 0.023
+      - - 2017.4463
+        - 1.007
+        - 0.016
+      - - 2017.4921
+        - 0.979
+        - 0.016
+      - - 2017.4926
+        - 1.012
+        - 0.019
+      - - 2017.607
+        - 1.038
+        - 0.019
+      - - 2017.6684
+        - 1.005
+        - 0.018
+      - - 2017.6686
+        - 0.996
+        - 0.024
+      - - 2017.7655
+        - 1.003
+        - 0.011
+      - - 2017.8572
+        - 0.995
+        - 0.019
+      - - 2017.9311
+        - 0.974
+        - 0.022
+      - - 2017.9313
+        - 0.987
+        - 0.025
+      - - 2018.0442
+        - 0.97
+        - 0.012
+      - - 2018.0447
+        - 0.989
+        - 0.024
+      - - 2018.1195
+        - 1.033
+        - 0.028
+      - - 2018.2082
+        - 1.032
+        - 0.021
+      - - 2018.3055
+        - 0.969
+        - 0.023
+      - - 2018.3644
+        - 0.977
+        - 0.011
+      - - 2018.3649
+        - 1.008
+        - 0.016
+      - - 2018.4792
+        - 1.012
+        - 0.02
+      - - 2018.5263
+        - 1.036
+        - 0.022
+      - - 2018.6384
+        - 1.019
+        - 0.026
+      - - 2018.6386
+        - 0.982
+        - 0.018
+      - - 2018.7055
+        - 0.997
+        - 0.028
+      - - 2018.7978
+        - 0.99
+        - 0.011
+      - - 2018.8958
+        - 1.006
+        - 0.022
+      - - 2018.9668
+        - 0.981
+        - 0.018
+      - - 2018.967
+        - 1.008
+        - 0.033
+      - - 2018.9675
+        - 1.024
+        - 0.106
+      - - 2019.0785
+        - 1.007
+        - 0.019
+      - - 2019.1577
+        - 1.015
+        - 0.01
+      - - 2019.1579
+        - 1.015
+        - 0.014
+      - - 2019.2398
+        - 1.011
+        - 0.026
+      - - 2019.3417
+        - 0.982
+        - 0.011
+      - - 2019.3958
+        - 1.017
+        - 0.017
+      - - 2019.396
+        - 0.959
+        - 0.028
+      - - 2019.512
+        - 0.997
+        - 0.022
+      - - 2019.5122
+        - 1.0
+        - 0.017
+      - - 2019.5855
+        - 1.002
+        - 0.017
+      - - 2019.5857
+        - 1.004
+        - 0.01
+      - - 2019.6691
+        - 0.989
+        - 0.01
+      - - 2019.6693
+        - 0.972
+        - 0.015
+      - - 2019.8529
+        - 1.012
+        - 0.016
+      - - 2019.8531
+        - 1.008
+        - 0.028
+      - - 2019.9045
+        - 1.006
+        - 0.029
+      - - 2020.0137
+        - 1.005
+        - 0.018
+      - - 2020.0142
+        - 0.991
+        - 0.017
+    - label: J1910+0120 (Gaia G)
+      color: '#7a5fc0'
+      style: points
+      points:
+      - - 2014.7159
+        - 0.973
+        - 0.018
+      - - 2014.7161
+        - 0.973
+        - 0.011
+      - - 2014.81
+        - 0.957
+        - 0.009
+      - - 2014.8102
+        - 0.98
+        - 0.014
+      - - 2015.1504
+        - 0.977
+        - 0.019
+      - - 2015.1509
+        - 0.964
+        - 0.027
+      - - 2015.2031
+        - 0.966
+        - 0.022
+      - - 2015.6959
+        - 0.981
+        - 0.014
+      - - 2015.6961
+        - 0.98
+        - 0.014
+      - - 2015.8389
+        - 0.974
+        - 0.014
+      - - 2015.8391
+        - 0.979
+        - 0.01
+      - - 2016.1765
+        - 1.0
+        - 0.009
+      - - 2016.177
+        - 0.972
+        - 0.014
+      - - 2016.2448
+        - 0.971
+        - 0.013
+      - - 2016.7236
+        - 0.982
+        - 0.01
+      - - 2016.8671
+        - 1.015
+        - 0.046
+      - - 2016.8673
+        - 0.99
+        - 0.007
+      - - 2017.2047
+        - 1.006
+        - 0.01
+      - - 2017.2049
+        - 0.983
+        - 0.016
+      - - 2017.2848
+        - 0.993
+        - 0.013
+      - - 2017.285
+        - 0.993
+        - 0.009
+      - - 2017.8379
+        - 0.972
+        - 0.014
+      - - 2017.8934
+        - 0.997
+        - 0.017
+      - - 2017.8936
+        - 1.002
+        - 0.012
+      - - 2018.2336
+        - 1.016
+        - 0.009
+      - - 2018.2338
+        - 1.004
+        - 0.011
+      - - 2018.3246
+        - 1.015
+        - 0.01
+      - - 2018.3248
+        - 1.02
+        - 0.013
+      - - 2018.3754
+        - 1.01
+        - 0.014
+      - - 2018.3759
+        - 1.026
+        - 0.014
+      - - 2018.6468
+        - 1.043
+        - 0.01
+      - - 2018.676
+        - 1.021
+        - 0.009
+      - - 2018.6762
+        - 1.02
+        - 0.015
+      - - 2018.7813
+        - 1.0
+        - 0.008
+      - - 2018.8821
+        - 1.005
+        - 0.014
+      - - 2018.8825
+        - 1.011
+        - 0.009
+      - - 2018.8827
+        - 1.025
+        - 0.013
+      - - 2018.9147
+        - 1.01
+        - 0.014
+      - - 2018.9149
+        - 1.118
+        - 0.12
+      - - 2018.9154
+        - 1.007
+        - 0.012
+      - - 2018.9156
+        - 1.011
+        - 0.008
+      - - 2019.1306
+        - 1.014
+        - 0.012
+      - - 2019.1311
+        - 1.006
+        - 0.011
+      - - 2019.1313
+        - 1.03
+        - 0.01
+      - - 2019.1318
+        - 1.019
+        - 0.013
+      - - 2019.132
+        - 1.013
+        - 0.015
+      - - 2019.1557
+        - 1.022
+        - 0.016
+      - - 2019.1559
+        - 1.019
+        - 0.017
+      - - 2019.1564
+        - 1.018
+        - 0.01
+      - - 2019.1566
+        - 1.002
+        - 0.013
+      - - 2019.2631
+        - 1.014
+        - 0.011
+      - - 2019.3657
+        - 1.003
+        - 0.011
+      - - 2019.3659
+        - 1.07
+        - 0.085
+      - - 2019.3995
+        - 1.021
+        - 0.009
+      - - 2019.4
+        - 0.991
+        - 0.015
+      - - 2019.6391
+        - 0.909
+        - 0.015
+      - - 2019.6398
+        - 0.872
+        - 0.011
+      - - 2019.6403
+        - 0.905
+        - 0.008
+      - - 2019.6405
+        - 0.896
+        - 0.01
+      - - 2019.6686
+        - 0.885
+        - 0.007
+      - - 2019.6691
+        - 0.898
+        - 0.01
+      - - 2019.6693
+        - 0.859
+        - 0.009
+      - - 2019.6698
+        - 0.88
+        - 0.009
+      - - 2019.7753
+        - 0.938
+        - 0.029
+      - - 2019.8771
+        - 0.926
+        - 0.01
+      - - 2019.9077
+        - 0.945
+        - 0.01
+      - - 2019.9079
+        - 0.939
+        - 0.011
+reproduce:
+  command: python3 findings/code/four-white-dwarfs-months-long-dimming-hendrik/analyze.py
+  files:
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/analyze.py
+    label: Prints depths and independent checks
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/photometry.csv
+    label: All light-curve points used
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/catalog.csv
+    label: The four stars
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/README.md
+    label: What each file contains
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/pipeline/gaia_g.csv
+    label: Gaia DR4 transits with comparison stars
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/pipeline/decam_check.py
+    label: DECam check of J0127-2436
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/pipeline/decam.csv
+    label: Output of decam_check.py
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/pipeline/ztf_check.py
+    label: ZTF check of J1910+0120
+  - path: findings/code/four-white-dwarfs-months-long-dimming-hendrik/pipeline/ztf.csv
+    label: Output of ztf_check.py
+  repo: null
+  data_inputs: Gaia DR4 epoch photometry (ESA CDN), NOIRLab Source Catalog DR2, ZTF light curves (IRSA), DESI DR1 spectra.
+credit:
+  observed_by: ESA Gaia/DPAC, DECam and ZTF teams
+  measured_by: Hendrik (@Ginandstocks) with Claude, from public archival data
+  found_by: Hendrik (@Ginandstocks) with Claude
+data:
+  survey: Gaia; DECam; ZTF; DESI
+  release: Gaia DR4; NSC DR2; ZTF public light curves; DESI DR1
+  usage_rules: public archive data; derived measurements and small cutouts only
+known_check:
+  date: '2026-12-26'
+  sources:
+  - Skydex main (Gaia ids, names, positions) and pull requests
+  - C. Vander Galien, Zenodo 10.5281/zenodo.24878053
+  - AAVSO VSX
+  - web search by name and Gaia id
+  result: 'J0127-2436, J1655+2533 and J1808+3855: no earlier report of a dimming found. J1910+0120 is in the candidate table of Vander Galien (rank 143), rejected there as a possible blend. SIMBAD could not be reached.'
+reported_to: not yet
+---
+
+## Plain-language summary
+White dwarfs are burnt-out stars that normally shine steadily for years. These four became fainter once and then recovered. A passing dust cloud, for example from a ground-up asteroid, could explain three of them. Two of the four are among the heaviest white dwarfs known, and one of those is only 117 light years away.
+
+## Evidence
+- **J0127-2436.** Gaia falls from November 2015 to about 0.92 in early 2016. DECam shows the same with other images and other comparison stars: g +0.102 ± 0.012 mag on 13 January 2016, r +0.040 ± 0.009 mag ten days earlier.
+- **J1655+2533.** Several Gaia visits trace a smooth fall to 0.92 in August 2017 and a recovery over about a year. ZTF starts in spring 2018 and shows it back near normal.
+- **J1808+3855.** Ten Gaia transits on five dates fall to 0.71-0.76 and rise again.
+- **J1910+0120.** Gaia drops suddenly to about 0.88 in August 2019. ZTF g is 0.114 ± 0.016 mag fainter in late 2019 and returns by 2022.
+- **Comparison stars.** Stars of similar brightness in the same Gaia files stay within 0.6% during all four events.
+
+## Measured
+| Star | Quiet G | Mean of the dip (Gaia) | Lowest | Comparison stars used |
+|---|---|---|---|---|
+| J0127-2436 | 18.70 | 0.929 | 0.89 | 18 |
+| J1655+2533 | 16.99 | 0.963 | 0.918 | 31 |
+| J1808+3855 | 19.46 | 0.837 | 0.71 | 98 |
+| J1910+0120 | 18.73 | 0.899 | 0.86 | 105 |
+
+## Inferred
+- **Dust** fits single, smooth, months-long dimmings of stars that are constant otherwise. It is not proven for any of the four.
+- **J1910+0120 is different.** Close to such a hot star dust would evaporate. The sudden drop and slow return may have another cause.
+- **Heavy stars.** Two of the four exceed 1.29 solar masses, although such stars are rare. This was noticed after the search and is a hint, not a result.
+
+## Limits
+- The minima of J1655+2533 and J1808+3855 were seen by Gaia only.
+- DESI spectra of J1655+2533 and J1808+3855 show hydrogen lines and no metals. The spectrum of J1808+3855 is too weak to be decisive.
+- J1910+0120 lies in a crowded field with a G = 20.5 star 3.2 arcsec away. The catalogued neighbours show no matching change in Gaia.
+- The same selection rules also find brightenings (90 against 35 dimmings), so the selection alone proves nothing. Each case rests on its own checks.
+
+## Confidence
+Judgment calls, not computed probabilities.
+- **The dimmings are real:** very high for J0127-2436 and J1910+0120, high for the other two.
+- **Dust is the cause:** open.
+
+## Open questions
+- **Spectra** of J0127-2436 and J1655+2533 deep enough to show weak metal lines.
+- **Long-term monitoring:** does any of the four dim again?
+
+## Related
+- `sdss-j123646-434917-white-dwarf-dimmed-15pct`, `gaia-dr4-5266565932888683904` and `gaia-dr4-6497287883844626688-southern-wd-dimmers` report similar single dimmings of other white dwarfs.
+
+## Reproduce
+- `python3 findings/code/four-white-dwarfs-months-long-dimming-hendrik/analyze.py` prints the depths and the independent checks.
+- `pipeline/decam_check.py` and `pipeline/ztf_check.py` rebuild the ground-based light curves.
+
+## Corrections
+- None yet.
