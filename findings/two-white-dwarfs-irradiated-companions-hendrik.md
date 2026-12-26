@@ -1,0 +1,1078 @@
+---
+id: two-white-dwarfs-irradiated-companions-hendrik
+name: Two white dwarfs that heat a close companion
+short_description: Two white dwarfs with a close, cool companion whose heated side glows in calcium and hydrogen
+claim: Two white dwarfs show narrow Ca II triplet and H-alpha emission from the heated side of a close, cool companion. WD J0825+7411 varies with 2.3687 hours in ZTF, almost three times stronger in r than in g. Its Ca II lines are strong in a DESI spectrum near maximum light and weak in one taken five days earlier with the heated side turned away. In WD J0700+6054 the lines move by about 160 km/s within 40 minutes.
+claim_type: new discovery
+status: candidate
+kind: white-dwarf-candidate
+uat:
+- White dwarf stars
+- Close binary stars
+- Emission line stars
+moving: false
+discoverer: Hendrik (@Ginandstocks)
+discovered_date: '2026-12-26'
+viewer: data-plot
+images:
+  cutout: findings/assets/two-white-dwarfs-irradiated-companions-hendrik/j0825.webp
+  cutouts:
+  - src: findings/assets/two-white-dwarfs-irradiated-companions-hendrik/j0825.webp
+    label: WD J0825+7411 at the centre, optical colour image, north up
+  - src: findings/assets/two-white-dwarfs-irradiated-companions-hendrik/j0700.webp
+    label: WD J0700+6054 at the centre, optical colour image, north up
+  cutout_label: WD J0825+7411 at the centre, optical colour image, north up
+  crosshair: false
+  fov_arcsec: 60
+  survey: auto
+coords:
+  ra_deg: 126.32934
+  dec_deg: 74.18603
+  epoch_mjd: null
+identifiers:
+- Gaia DR3 1123527439924409600
+- Gaia DR3 1003061024679407872
+summary_rows:
+- label: WD J0825+7411
+  value: period 2.3687 hours
+  dim: G 18.23, 395 pc
+- label: half range
+  value: 18 mmag in r, 7 mmag in g
+  dim: ZTF
+- label: strong lines
+  value: phase 0.88, heated side towards us
+  dim: DESI 2021-10-28
+- label: weak lines
+  value: phase 0.67, heated side turned away
+  dim: DESI 2021-10-23
+- label: WD J0700+6054
+  value: lines move by about 160 km/s in 40 minutes
+  dim: G 18.94, 419 pc; period between 2 and 11 hours
+viewer_data:
+  export_pill: Ca II lines of two heated companions
+  plot:
+    mode: spectrum
+    x_label: Wavelength (Angstrom)
+    y_label: Flux relative to the continuum (shifted)
+    series:
+    - label: WD J0825+7411, heated side (2021-10-28)
+      color: '#c8432b'
+      style: line
+      points:
+      - - 8452.8
+        - 1.849
+      - - 8454.4
+        - 1.791
+      - - 8456.0
+        - 1.756
+      - - 8457.6
+        - 1.762
+      - - 8459.2
+        - 1.782
+      - - 8460.8
+        - 1.779
+      - - 8462.4
+        - 1.787
+      - - 8464.0
+        - 1.775
+      - - 8465.6
+        - 1.74
+      - - 8467.2
+        - 1.81
+      - - 8468.8
+        - 1.849
+      - - 8470.4
+        - 1.901
+      - - 8472.0
+        - 1.823
+      - - 8473.6
+        - 1.814
+      - - 8475.2
+        - 1.813
+      - - 8476.8
+        - 1.807
+      - - 8478.4
+        - 1.79
+      - - 8480.0
+        - 1.78
+      - - 8481.6
+        - 1.775
+      - - 8483.2
+        - 1.798
+      - - 8484.8
+        - 1.785
+      - - 8486.4
+        - 1.787
+      - - 8488.0
+        - 1.783
+      - - 8489.6
+        - 1.803
+      - - 8491.2
+        - 1.803
+      - - 8492.8
+        - 1.81
+      - - 8494.4
+        - 1.78
+      - - 8496.0
+        - 1.785
+      - - 8497.6
+        - 1.836
+      - - 8499.2
+        - 1.861
+      - - 8500.8
+        - 2.03
+      - - 8502.4
+        - 2.103
+      - - 8504.0
+        - 1.973
+      - - 8505.6
+        - 1.772
+      - - 8507.2
+        - 1.723
+      - - 8508.8
+        - 1.699
+      - - 8510.4
+        - 1.767
+      - - 8512.0
+        - 1.792
+      - - 8513.6
+        - 1.761
+      - - 8515.2
+        - 1.783
+      - - 8516.8
+        - 1.808
+      - - 8518.4
+        - 1.853
+      - - 8520.0
+        - 1.831
+      - - 8521.6
+        - 1.802
+      - - 8523.2
+        - 1.78
+      - - 8524.8
+        - 1.789
+      - - 8526.4
+        - 1.804
+      - - 8528.0
+        - 1.784
+      - - 8529.6
+        - 1.786
+      - - 8531.2
+        - 1.755
+      - - 8532.8
+        - 1.785
+      - - 8534.4
+        - 1.802
+      - - 8536.0
+        - 1.793
+      - - 8537.6
+        - 1.779
+      - - 8539.2
+        - 1.793
+      - - 8540.8
+        - 1.798
+      - - 8542.4
+        - 1.822
+      - - 8544.0
+        - 1.979
+      - - 8545.6
+        - 2.149
+      - - 8547.2
+        - 2.101
+      - - 8548.8
+        - 1.961
+      - - 8550.4
+        - 1.813
+      - - 8552.0
+        - 1.757
+      - - 8553.6
+        - 1.77
+      - - 8555.2
+        - 1.781
+      - - 8556.8
+        - 1.81
+      - - 8558.4
+        - 1.823
+      - - 8560.0
+        - 1.815
+      - - 8561.6
+        - 1.796
+      - - 8563.2
+        - 1.782
+      - - 8564.8
+        - 1.825
+      - - 8566.4
+        - 1.824
+      - - 8568.0
+        - 1.799
+      - - 8569.6
+        - 1.779
+      - - 8571.2
+        - 1.778
+      - - 8572.8
+        - 1.777
+      - - 8574.4
+        - 1.787
+      - - 8576.0
+        - 1.779
+      - - 8577.6
+        - 1.802
+      - - 8579.2
+        - 1.79
+      - - 8580.8
+        - 1.807
+      - - 8582.4
+        - 1.797
+      - - 8584.0
+        - 1.799
+      - - 8585.6
+        - 1.797
+      - - 8587.2
+        - 1.799
+      - - 8588.8
+        - 1.776
+      - - 8590.4
+        - 1.766
+      - - 8592.0
+        - 1.801
+      - - 8593.6
+        - 1.817
+      - - 8595.2
+        - 1.787
+      - - 8596.8
+        - 1.771
+      - - 8598.4
+        - 1.786
+      - - 8600.0
+        - 1.826
+      - - 8601.6
+        - 1.816
+      - - 8603.2
+        - 1.827
+      - - 8604.8
+        - 1.825
+      - - 8606.4
+        - 1.807
+      - - 8608.0
+        - 1.781
+      - - 8609.6
+        - 1.79
+      - - 8611.2
+        - 1.812
+      - - 8612.8
+        - 1.818
+      - - 8614.4
+        - 1.826
+      - - 8616.0
+        - 1.84
+      - - 8617.6
+        - 1.826
+      - - 8619.2
+        - 1.779
+      - - 8620.8
+        - 1.719
+      - - 8622.4
+        - 1.797
+      - - 8624.8
+        - 1.82
+      - - 8626.4
+        - 1.814
+      - - 8628.0
+        - 1.788
+      - - 8629.6
+        - 1.748
+      - - 8631.2
+        - 1.709
+      - - 8632.8
+        - 1.784
+      - - 8634.4
+        - 1.788
+      - - 8636.0
+        - 1.768
+      - - 8637.6
+        - 1.78
+      - - 8639.2
+        - 1.804
+      - - 8640.8
+        - 1.796
+      - - 8642.4
+        - 1.784
+      - - 8645.6
+        - 1.766
+      - - 8647.2
+        - 1.79
+      - - 8648.8
+        - 1.803
+      - - 8650.4
+        - 1.814
+      - - 8652.0
+        - 1.778
+      - - 8653.6
+        - 1.775
+      - - 8655.2
+        - 1.771
+      - - 8656.8
+        - 1.776
+      - - 8658.4
+        - 1.743
+      - - 8660.0
+        - 1.742
+      - - 8661.6
+        - 1.815
+      - - 8663.2
+        - 1.948
+      - - 8664.8
+        - 2.036
+      - - 8666.4
+        - 2.09
+      - - 8668.0
+        - 1.977
+      - - 8669.6
+        - 1.837
+      - - 8671.2
+        - 1.772
+      - - 8672.8
+        - 1.757
+      - - 8674.4
+        - 1.792
+      - - 8676.0
+        - 1.785
+      - - 8677.6
+        - 1.798
+      - - 8679.2
+        - 1.835
+      - - 8680.8
+        - 1.827
+      - - 8682.4
+        - 1.821
+      - - 8684.0
+        - 1.823
+      - - 8685.6
+        - 1.82
+      - - 8687.2
+        - 1.788
+      - - 8688.8
+        - 1.805
+      - - 8690.4
+        - 1.836
+      - - 8692.0
+        - 1.886
+      - - 8693.6
+        - 1.866
+      - - 8695.2
+        - 1.825
+      - - 8696.8
+        - 1.766
+      - - 8698.4
+        - 1.741
+      - - 8700.0
+        - 1.75
+      - - 8701.6
+        - 1.754
+      - - 8703.2
+        - 1.753
+      - - 8704.8
+        - 1.753
+    - label: WD J0825+7411, dark side (2021-10-23)
+      color: '#555555'
+      style: line
+      points:
+      - - 8452.8
+        - 1.428
+      - - 8454.4
+        - 1.419
+      - - 8456.0
+        - 1.407
+      - - 8457.6
+        - 1.336
+      - - 8459.2
+        - 1.414
+      - - 8460.8
+        - 1.423
+      - - 8462.4
+        - 1.42
+      - - 8464.0
+        - 1.411
+      - - 8465.6
+        - 1.463
+      - - 8467.2
+        - 1.447
+      - - 8468.8
+        - 1.448
+      - - 8470.4
+        - 1.475
+      - - 8472.0
+        - 1.394
+      - - 8473.6
+        - 1.389
+      - - 8475.2
+        - 1.407
+      - - 8476.8
+        - 1.425
+      - - 8478.4
+        - 1.423
+      - - 8480.0
+        - 1.391
+      - - 8481.6
+        - 1.394
+      - - 8483.2
+        - 1.388
+      - - 8484.8
+        - 1.341
+      - - 8486.4
+        - 1.371
+      - - 8488.0
+        - 1.425
+      - - 8489.6
+        - 1.427
+      - - 8491.2
+        - 1.38
+      - - 8492.8
+        - 1.365
+      - - 8494.4
+        - 1.339
+      - - 8496.0
+        - 1.353
+      - - 8497.6
+        - 1.406
+      - - 8499.2
+        - 1.42
+      - - 8500.8
+        - 1.42
+      - - 8502.4
+        - 1.473
+      - - 8504.0
+        - 1.48
+      - - 8505.6
+        - 1.305
+      - - 8507.2
+        - 1.328
+      - - 8508.8
+        - 1.335
+      - - 8510.4
+        - 1.341
+      - - 8512.0
+        - 1.334
+      - - 8513.6
+        - 1.36
+      - - 8515.2
+        - 1.433
+      - - 8516.8
+        - 1.449
+      - - 8518.4
+        - 1.411
+      - - 8520.0
+        - 1.389
+      - - 8521.6
+        - 1.406
+      - - 8523.2
+        - 1.416
+      - - 8524.8
+        - 1.42
+      - - 8526.4
+        - 1.401
+      - - 8528.0
+        - 1.341
+      - - 8529.6
+        - 1.352
+      - - 8531.2
+        - 1.341
+      - - 8532.8
+        - 1.375
+      - - 8534.4
+        - 1.405
+      - - 8536.0
+        - 1.411
+      - - 8537.6
+        - 1.391
+      - - 8539.2
+        - 1.339
+      - - 8540.8
+        - 1.372
+      - - 8542.4
+        - 1.345
+      - - 8544.0
+        - 1.397
+      - - 8545.6
+        - 1.523
+      - - 8547.2
+        - 1.555
+      - - 8548.8
+        - 1.555
+      - - 8550.4
+        - 1.454
+      - - 8563.2
+        - 1.436
+      - - 8564.8
+        - 1.441
+      - - 8566.4
+        - 1.417
+      - - 8568.0
+        - 1.427
+      - - 8569.6
+        - 1.38
+      - - 8571.2
+        - 1.356
+      - - 8572.8
+        - 1.378
+      - - 8574.4
+        - 1.398
+      - - 8576.0
+        - 1.389
+      - - 8577.6
+        - 1.383
+      - - 8579.2
+        - 1.421
+      - - 8580.8
+        - 1.467
+      - - 8582.4
+        - 1.431
+      - - 8584.0
+        - 1.389
+      - - 8585.6
+        - 1.384
+      - - 8587.2
+        - 1.364
+      - - 8588.8
+        - 1.399
+      - - 8590.4
+        - 1.381
+      - - 8592.0
+        - 1.411
+      - - 8593.6
+        - 1.393
+      - - 8595.2
+        - 1.385
+      - - 8596.8
+        - 1.394
+      - - 8598.4
+        - 1.413
+      - - 8600.0
+        - 1.381
+      - - 8601.6
+        - 1.401
+      - - 8603.2
+        - 1.383
+      - - 8604.8
+        - 1.413
+      - - 8606.4
+        - 1.434
+      - - 8608.0
+        - 1.391
+      - - 8609.6
+        - 1.399
+      - - 8611.2
+        - 1.398
+      - - 8612.8
+        - 1.423
+      - - 8614.4
+        - 1.38
+      - - 8616.0
+        - 1.375
+      - - 8617.6
+        - 1.362
+      - - 8619.2
+        - 1.341
+      - - 8620.8
+        - 1.37
+      - - 8622.4
+        - 1.389
+      - - 8624.0
+        - 1.385
+      - - 8625.6
+        - 1.353
+      - - 8627.2
+        - 1.386
+      - - 8628.8
+        - 1.453
+      - - 8630.4
+        - 1.454
+      - - 8632.0
+        - 1.372
+      - - 8633.6
+        - 1.317
+      - - 8635.2
+        - 1.341
+      - - 8636.8
+        - 1.428
+      - - 8638.4
+        - 1.458
+      - - 8640.0
+        - 1.446
+      - - 8641.6
+        - 1.353
+      - - 8643.2
+        - 1.372
+      - - 8644.8
+        - 1.406
+      - - 8646.4
+        - 1.413
+      - - 8648.0
+        - 1.442
+      - - 8649.6
+        - 1.428
+      - - 8651.2
+        - 1.447
+      - - 8652.8
+        - 1.51
+      - - 8654.4
+        - 1.491
+      - - 8656.0
+        - 1.471
+      - - 8657.6
+        - 1.42
+      - - 8659.2
+        - 1.383
+      - - 8660.8
+        - 1.424
+      - - 8662.4
+        - 1.398
+      - - 8664.0
+        - 1.408
+      - - 8665.6
+        - 1.509
+      - - 8667.2
+        - 1.572
+      - - 8668.8
+        - 1.466
+      - - 8670.4
+        - 1.413
+      - - 8672.0
+        - 1.46
+      - - 8673.6
+        - 1.457
+      - - 8675.2
+        - 1.358
+      - - 8676.8
+        - 1.364
+      - - 8678.4
+        - 1.353
+      - - 8680.0
+        - 1.365
+      - - 8681.6
+        - 1.37
+      - - 8683.2
+        - 1.412
+      - - 8684.8
+        - 1.454
+      - - 8686.4
+        - 1.477
+      - - 8688.0
+        - 1.463
+      - - 8689.6
+        - 1.366
+      - - 8691.2
+        - 1.355
+      - - 8692.8
+        - 1.394
+      - - 8694.4
+        - 1.414
+      - - 8696.0
+        - 1.404
+      - - 8697.6
+        - 1.407
+      - - 8699.2
+        - 1.364
+      - - 8700.8
+        - 1.306
+      - - 8702.4
+        - 1.286
+      - - 8704.0
+        - 1.357
+    - label: WD J0700+6054
+      color: '#7a5fc0'
+      style: line
+      points:
+      - - 8452.8
+        - 1.027
+      - - 8454.4
+        - 1.01
+      - - 8456.0
+        - 1.059
+      - - 8457.6
+        - 0.967
+      - - 8459.2
+        - 0.996
+      - - 8460.8
+        - 0.969
+      - - 8462.4
+        - 1.008
+      - - 8464.0
+        - 1.047
+      - - 8465.6
+        - 1.129
+      - - 8467.2
+        - 0.954
+      - - 8468.8
+        - 0.99
+      - - 8470.4
+        - 0.94
+      - - 8472.0
+        - 0.955
+      - - 8473.6
+        - 0.945
+      - - 8475.2
+        - 1.008
+      - - 8476.8
+        - 1.015
+      - - 8478.4
+        - 0.993
+      - - 8480.0
+        - 1.008
+      - - 8481.6
+        - 0.978
+      - - 8483.2
+        - 0.956
+      - - 8484.8
+        - 0.975
+      - - 8486.4
+        - 1.014
+      - - 8488.0
+        - 1.04
+      - - 8489.6
+        - 1.058
+      - - 8491.2
+        - 1.03
+      - - 8492.8
+        - 1.101
+      - - 8494.4
+        - 1.38
+      - - 8496.0
+        - 1.46
+      - - 8497.6
+        - 1.335
+      - - 8499.2
+        - 1.177
+      - - 8500.8
+        - 1.068
+      - - 8502.4
+        - 0.981
+      - - 8504.0
+        - 0.949
+      - - 8505.6
+        - 0.959
+      - - 8507.2
+        - 0.826
+      - - 8508.8
+        - 0.884
+      - - 8510.4
+        - 0.943
+      - - 8512.0
+        - 1.006
+      - - 8513.6
+        - 0.968
+      - - 8515.2
+        - 0.964
+      - - 8516.8
+        - 0.999
+      - - 8518.4
+        - 0.951
+      - - 8520.0
+        - 0.945
+      - - 8521.6
+        - 0.975
+      - - 8523.2
+        - 0.998
+      - - 8524.8
+        - 0.997
+      - - 8526.4
+        - 0.984
+      - - 8528.0
+        - 0.985
+      - - 8529.6
+        - 0.988
+      - - 8531.2
+        - 0.919
+      - - 8532.8
+        - 0.928
+      - - 8534.4
+        - 0.965
+      - - 8536.0
+        - 1.045
+      - - 8537.6
+        - 1.207
+      - - 8539.2
+        - 1.42
+      - - 8540.8
+        - 1.397
+      - - 8542.4
+        - 1.265
+      - - 8544.0
+        - 1.078
+      - - 8545.6
+        - 0.999
+      - - 8547.2
+        - 0.965
+      - - 8548.8
+        - 0.998
+      - - 8550.4
+        - 1.022
+      - - 8552.0
+        - 1.034
+      - - 8553.6
+        - 0.972
+      - - 8555.2
+        - 0.933
+      - - 8556.8
+        - 0.922
+      - - 8558.4
+        - 0.935
+      - - 8560.0
+        - 0.977
+      - - 8561.6
+        - 1.0
+      - - 8563.2
+        - 0.995
+      - - 8564.8
+        - 1.008
+      - - 8566.4
+        - 0.97
+      - - 8568.0
+        - 0.974
+      - - 8569.6
+        - 0.975
+      - - 8571.2
+        - 0.965
+      - - 8572.8
+        - 0.956
+      - - 8574.4
+        - 1.003
+      - - 8576.0
+        - 1.046
+      - - 8577.6
+        - 1.069
+      - - 8579.2
+        - 1.078
+      - - 8580.8
+        - 1.084
+      - - 8582.4
+        - 1.021
+      - - 8584.0
+        - 1.021
+      - - 8585.6
+        - 1.036
+      - - 8587.2
+        - 1.046
+      - - 8588.8
+        - 0.997
+      - - 8590.4
+        - 0.995
+      - - 8592.0
+        - 0.998
+      - - 8593.6
+        - 1.009
+      - - 8595.2
+        - 0.968
+      - - 8596.8
+        - 0.998
+      - - 8598.4
+        - 1.018
+      - - 8600.0
+        - 1.034
+      - - 8601.6
+        - 1.005
+      - - 8603.2
+        - 1.016
+      - - 8604.8
+        - 1.019
+      - - 8606.4
+        - 0.962
+      - - 8608.0
+        - 1.043
+      - - 8609.6
+        - 1.099
+      - - 8611.2
+        - 1.055
+      - - 8612.8
+        - 0.952
+      - - 8614.4
+        - 0.946
+      - - 8616.0
+        - 1.027
+      - - 8617.6
+        - 1.051
+      - - 8619.2
+        - 1.048
+      - - 8620.8
+        - 1.058
+      - - 8622.4
+        - 1.102
+      - - 8624.0
+        - 1.038
+      - - 8625.6
+        - 1.046
+      - - 8627.2
+        - 0.996
+      - - 8628.8
+        - 1.063
+      - - 8630.4
+        - 0.995
+      - - 8632.0
+        - 1.007
+      - - 8633.6
+        - 0.949
+      - - 8635.2
+        - 0.947
+      - - 8636.8
+        - 0.94
+      - - 8638.4
+        - 0.99
+      - - 8640.0
+        - 1.016
+      - - 8641.6
+        - 0.966
+      - - 8643.2
+        - 0.971
+      - - 8644.8
+        - 0.977
+      - - 8646.4
+        - 0.923
+      - - 8648.0
+        - 0.886
+      - - 8649.6
+        - 0.941
+      - - 8651.2
+        - 0.919
+      - - 8652.8
+        - 0.962
+      - - 8654.4
+        - 0.948
+      - - 8656.0
+        - 0.961
+      - - 8657.6
+        - 1.097
+      - - 8659.2
+        - 1.299
+      - - 8660.8
+        - 1.406
+      - - 8662.4
+        - 1.343
+      - - 8664.0
+        - 1.253
+      - - 8665.6
+        - 1.043
+      - - 8667.2
+        - 0.986
+      - - 8668.8
+        - 0.985
+      - - 8670.4
+        - 1.045
+      - - 8672.0
+        - 1.001
+      - - 8673.6
+        - 1.003
+      - - 8675.2
+        - 0.981
+      - - 8676.8
+        - 1.0
+      - - 8678.4
+        - 1.055
+      - - 8680.0
+        - 1.061
+      - - 8681.6
+        - 1.02
+      - - 8683.2
+        - 1.003
+      - - 8684.8
+        - 1.013
+      - - 8686.4
+        - 1.029
+      - - 8688.0
+        - 1.022
+      - - 8689.6
+        - 0.981
+      - - 8691.2
+        - 0.976
+      - - 8692.8
+        - 0.982
+      - - 8694.4
+        - 0.976
+      - - 8696.0
+        - 0.96
+      - - 8697.6
+        - 0.961
+      - - 8699.2
+        - 1.008
+      - - 8700.8
+        - 1.0
+      - - 8702.4
+        - 0.97
+      - - 8704.0
+        - 1.027
+reproduce:
+  command: python3 findings/code/two-white-dwarfs-irradiated-companions-hendrik/analyze.py
+  files:
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/analyze.py
+    label: Period, phases and line strengths (needs numpy)
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/spectra.csv
+    label: DESI spectra around the Ca II triplet
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/ztf_J0825.csv
+    label: ZTF points of WD J0825+7411
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/catalog.csv
+    label: Machine-readable list of both stars
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/pipeline/desi_lines.py
+    label: Measures the lines in the public DESI files
+  - path: findings/code/two-white-dwarfs-irradiated-companions-hendrik/README.md
+    label: What each file contains
+  repo: null
+  data_inputs: DESI DR1 co-added spectra, ZTF light curves (IRSA).
+credit:
+  observed_by: DESI, ZTF and Gaia teams
+  measured_by: Hendrik (@Ginandstocks) with Claude, from public archival data
+  found_by: Hendrik (@Ginandstocks) with Claude
+data:
+  survey: DESI; ZTF; Gaia
+  release: DESI DR1; ZTF public light curves; Gaia DR3
+  usage_rules: public archive data; derived measurements and small cutouts only
+known_check:
+  date: '2026-12-26'
+  sources:
+  - Skydex main and pull requests
+  - AAVSO VSX
+  - OpenAlex by Gaia number
+  - DESI white dwarf papers
+  - web search
+  result: No entry found for either star. SIMBAD could not be reached.
+reported_to: not yet
+---
+
+## Plain-language summary
+A white dwarf is the hot core left behind by a burnt-out star. These two each have a small, cool companion that circles them within hours. The side facing the white dwarf gets so hot that calcium and hydrogen glow there. In one of the pairs this shows directly: the glow is strong when the hot side faces us and weak when it is turned away.
+
+## Evidence
+- **Same star, two spectra.** DESI observed WD J0825+7411 twice, five days apart. The ZTF period puts the strong lines at phase 0.88 and the weak ones at 0.67, where 0 is maximum light.
+- **Colour of the variation.** The light changes almost three times more in r than in g, as expected for a cool heated surface.
+- **Motion.** In WD J0700+6054 calcium and H-alpha move together by about 160 km/s across four exposures in 40 minutes.
+
+## Measured
+Equivalent width of the Ca II lines in emission (Angstrom):
+
+| Spectrum | 8498 | 8542 | 8662 |
+|---|---|---|---|
+| WD J0825+7411, 2021-10-23 | +0.15 ± 0.23 | -0.90 ± 0.58 | +0.02 ± 0.25 |
+| WD J0825+7411, 2021-10-28 | +1.14 ± 0.17 | +1.16 ± 0.14 | +1.26 ± 0.16 |
+| WD J0700+6054, 4 exposures added | +2.29 ± 0.25 | +1.81 ± 0.16 | +1.41 ± 0.33 |
+
+## Inferred
+- **Close binaries.** The companion probably passed through the outer layers of the dying star and survived.
+- **Cool companions.** They are late red dwarfs or brown dwarfs. Their masses are not measured.
+
+## Limits
+- The period of WD J0825+7411 is the strongest peak. The daily aliases at 2.63 and 2.16 hours are weaker, not excluded.
+- The bright-time spectrum of WD J0825+7411 has a detector artefact near 8556 Angstrom that spoils the 8542 line. The plot leaves it out.
+- WD J0700+6054 has no measured period, only a range of about 2 to 11 hours.
+
+## Confidence
+Judgment calls, not computed probabilities.
+- **The emission is real and comes from a heated companion:** very high.
+- **The 2.3687 hour period:** high.
+
+## Open questions
+- **A few hours of spectra** would give velocities and masses.
+- **Infrared spectra** would tell a red dwarf from a brown dwarf.
+
+## Reproduce
+- `python3 findings/code/two-white-dwarfs-irradiated-companions-hendrik/analyze.py` prints the period, the phases and the line strengths.
+
+## Corrections
+- None yet.
