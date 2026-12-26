@@ -420,7 +420,7 @@ known_check:
   date: '2026-12-26'
   sources:
   - Skydex main
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - arXiv 2612.07689, 2404.02201, 2407.04827, 2407.05214, 2509.15133
   - web search and texts of recent papers
   result: 'No published period found for the five. Four more stars from the same search were dropped because their variability is already published: WD J1808+4622 (VSX, MGAB-V3414), WD J1838-4113 (Zenodo 24818757), WD J1150-0636 and WD J0727+1011 (arXiv 2404.02201). WD J1701+3308 is known as a magnetic white dwarf (Kepler 2019), WD J0632-2914 is in VSX as variable without a period. Several stars appear on Skydex only as comparison stars. SIMBAD could not be reached.'
