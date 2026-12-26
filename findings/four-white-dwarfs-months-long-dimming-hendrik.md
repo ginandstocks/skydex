@@ -1235,7 +1235,7 @@ known_check:
   sources:
   - Skydex main (Gaia ids, names, positions) and pull requests
   - C. Vander Galien, Zenodo 10.5281/zenodo.24878053
-  - AAVSO VSX
+  - AAVSO VSX (mirror copy, not up to date)
   - web search by name and Gaia id
   result: 'J0127-2436, J1655+2533 and J1808+3855: no earlier report of a dimming found. J1910+0120 is in the candidate table of Vander Galien (rank 143), rejected there as a possible blend. SIMBAD could not be reached.'
 reported_to: not yet
