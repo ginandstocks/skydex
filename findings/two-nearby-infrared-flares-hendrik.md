@@ -1,9 +1,9 @@
 ---
-id: three-nearby-infrared-flares-hendrik
-name: Three nearby galaxy nuclei with large infrared flares, one of them at 60 Mpc
-batch_count: 3
-short_description: CGCG 539-025, WISEA J174315.21-681609.5 and CGCG 533-016 rose 5 to 7 times at 4.6 micron, likely torn stars
-claim: Three quiet nuclei in nearby galaxies flared in NEOWISE data. CGCG 539-025 (z = 0.0144, about 60 Mpc) rose 7.1 times at 4.6 micron from mid 2016 to early 2018 and faded for six years. WISEA J174315.21-681609.5 (z = 0.0408) rose 6.9 times in 2021 and 2022 and fades smoothly. In both, the extra light cooled steadily, as expected for a dust echo of a tidal disruption event. CGCG 533-016 (z = 0.050) rose in two steps to 5.2 times by late 2023, which could also be an awakening nucleus.
+id: two-nearby-infrared-flares-hendrik
+name: Two nearby galaxy nuclei with large infrared flares, 7 and 5 times brighter at 4.6 micron
+batch_count: 2
+short_description: WISEA J174315.21-681609.5 fades like the dust echo of a torn star, CGCG 533-016 rose in two steps
+claim: Two quiet nuclei in nearby galaxies flared in NEOWISE data. WISEA J174315.21-681609.5 (z = 0.0408) rose 6.9 times at 4.6 micron in 2021 and 2022 and fades smoothly since. Its extra light cooled steadily, as expected for the dust echo of a tidal disruption event. CGCG 533-016 (z = 0.050) rose in two steps, in 2018 and 2021, to 5.2 times by late 2023. That could also be a black hole that is waking up.
 claim_type: new candidates
 status: candidate
 kind: tidal-disruption-event-flare
@@ -16,28 +16,22 @@ discoverer: Hendrik (@Ginandstocks)
 discovered_date: '2026-12-26'
 viewer: data-plot
 images:
-  cutout: findings/assets/three-nearby-infrared-flares-hendrik/field.webp
+  cutout: findings/assets/two-nearby-infrared-flares-hendrik/field.webp
   cutouts:
-  - src: findings/assets/three-nearby-infrared-flares-hendrik/field.webp
-    label: CGCG 539-025 in Pan-STARRS, 80 arcsec wide, north up, east left
-  - src: findings/assets/three-nearby-infrared-flares-hendrik/field.webp
+  - src: findings/assets/two-nearby-infrared-flares-hendrik/field.webp
     label: WISEA J174315.21-681609.5 in the Digitized Sky Survey, 80 arcsec wide, north up, east left
-  cutout_label: CGCG 539-025 in Pan-STARRS, 80 arcsec wide, north up, east left
+  cutout_label: WISEA J174315.21-681609.5 in the Digitized Sky Survey, 80 arcsec wide, north up, east left
   crosshair: true
   fov_arcsec: 80
   survey: auto
 coords:
-  ra_deg: 36.7215
-  dec_deg: 41.6903
-  epoch_mjd: 58137.0
+  ra_deg: 265.8133
+  dec_deg: -68.2693
+  epoch_mjd: 59656.0
 identifiers:
-- CGCG 539-025
 - WISEA J174315.21-681609.5
 - CGCG 533-016
 summary_rows:
-- label: CGCG 539-025 (36.7215 +41.6903)
-  value: 5.0 to 35.6 mJy at 4.6 micron
-  dim: peak January 2018, 8.2 mJy in January 2024
 - label: WISEA J174315.21-681609.5 (265.8133 -68.2693)
   value: 2.44 to 16.9 mJy at 4.6 micron
   dim: peak March 2022, 8.35 mJy in March 2024
@@ -45,8 +39,8 @@ summary_rows:
   value: 1.59 to 8.31 mJy at 4.6 micron
   dim: steps in 2018 and 2021, highest value December 2023
 - label: Quiet scatter before
-  value: 1 to 2%
-  dim: 6 to 15 epochs per galaxy
+  value: 1.7%
+  dim: 15 and 8 epochs
 viewer_data:
   export_pill: NEOWISE light curves at 4.6 micron
   plot:
@@ -100,52 +94,6 @@ viewer_data:
         - 4.311
       - - 2024.21
         - 3.422
-    - label: CGCG 539-025
-      color: '#c8432b'
-      style: points
-      points:
-      - - 2014.09
-        - 1.011
-      - - 2014.61
-        - 1.033
-      - - 2015.09
-        - 1.003
-      - - 2015.61
-        - 0.983
-      - - 2016.07
-        - 0.973
-      - - 2016.61
-        - 0.997
-      - - 2017.06
-        - 3.334
-      - - 2017.61
-        - 6.285
-      - - 2018.05
-        - 7.099
-      - - 2018.61
-        - 6.63
-      - - 2019.04
-        - 6.349
-      - - 2019.61
-        - 5.942
-      - - 2020.04
-        - 4.706
-      - - 2020.61
-        - 3.172
-      - - 2021.04
-        - 2.913
-      - - 2021.61
-        - 2.859
-      - - 2022.05
-        - 2.646
-      - - 2022.61
-        - 2.181
-      - - 2023.04
-        - 2.026
-      - - 2023.61
-        - 1.781
-      - - 2024.04
-        - 1.633
     - label: CGCG 533-016
       color: '#3f8f5a'
       style: points
@@ -195,15 +143,15 @@ viewer_data:
       - - 2024.52
         - 4.189
 reproduce:
-  command: python3 findings/code/three-nearby-infrared-flares-hendrik/analyze.py
+  command: python3 findings/code/two-nearby-infrared-flares-hendrik/analyze.py
   files:
-  - path: findings/code/three-nearby-infrared-flares-hendrik/analyze.py
+  - path: findings/code/two-nearby-infrared-flares-hendrik/analyze.py
     label: Flare factors and temperatures (standard library only)
-  - path: findings/code/three-nearby-infrared-flares-hendrik/neowise.csv
+  - path: findings/code/two-nearby-infrared-flares-hendrik/neowise.csv
     label: NEOWISE epochs
-  - path: findings/code/three-nearby-infrared-flares-hendrik/spherex.csv
+  - path: findings/code/two-nearby-infrared-flares-hendrik/spherex.csv
     label: SPHEREx visits
-  - path: findings/code/three-nearby-infrared-flares-hendrik/README.md
+  - path: findings/code/two-nearby-infrared-flares-hendrik/README.md
     label: What each file contains
   repo: null
   data_inputs: NEOWISE single exposure catalog and SPHEREx cutouts from IRSA.
@@ -225,28 +173,29 @@ known_check:
   - Milliquas
   - OpenAlex
   - ZTF via ALeRCE
-  result: None of the three flares is listed. TNS and SIMBAD could not be queried.
+  - HEASARC observation logs of Swift, XMM-Newton, Chandra and NuSTAR
+  result: Neither flare is listed, and no satellite of the HEASARC archives was pointed at the galaxies. SIMBAD lists CGCG 533-016 as a normal galaxy. TNS could not be queried.
 reported_to: not yet
 ---
 
 ## Plain-language summary
-For years the centers of these galaxies did not change in infrared light. Then they became five to seven times brighter within months. A likely cause is a star that came too close to the central black hole and was torn apart. The flash heats dust around the black hole, and we see that dust glow and cool. CGCG 539-025 is only about 200 million light-years away. Few such events are known that close.
+For years the centers of these galaxies did not change in infrared light. Then they became five to seven times brighter within months. A likely cause is a star that came too close to the central black hole and was torn apart. The flash heats dust around the black hole, and we see that dust glow and cool.
 
 ## Evidence
-- **Quiet before.** 6 to 15 epochs per galaxy agree within about 2% in both bands.
-- **Smooth flares.** CGCG 539-025 and WISEA J174315.21-681609.5 show a fast rise, one peak and a long decline in both bands.
-- **Cooling.** Their extra light turns redder with time. The color temperature fell from about 1170 to 650 K and from about 960 to 710 K.
+- **Quiet before.** 15 and 8 epochs before the flares agree within about 2%.
+- **Smooth flare.** WISEA J174315.21-681609.5 shows a fast rise, one peak and a steady decline in both bands.
+- **Cooling.** Its extra light turns redder with time. The color temperature fell from about 960 to 710 K.
 - **Nuclear position.** For WISEA J174315.21-681609.5, the added light in unWISE images lies within 0.3 arcsec of the nucleus.
-- **Too bright for an ordinary supernova.** CGCG 539-025 reached about 1e43 erg/s in the two WISE bands and stayed bright for years.
+- **Still elevated.** SPHEREx measured twice the quiet level near 4.6 micron in 2025 and early 2026.
 
 ## Limits
-- We know of no spectrum of any nucleus from the time of the flare. A sudden start of ordinary activity remains possible, most of all for CGCG 533-016.
+- We know of no spectrum of either nucleus from the time of the flare. A sudden start of ordinary activity remains possible, most of all for CGCG 533-016.
 - NEOWISE and SPHEREx use different apertures, so their values are only roughly comparable for these extended galaxies.
 - The full list of transients (TNS) could not be queried.
 
 ## Confidence
 - **The flares are real:** very high.
-- **Dust echo of a torn star:** likely for the first two, possible for CGCG 533-016.
+- **Dust echo of a torn star:** likely for WISEA J174315.21-681609.5, possible for CGCG 533-016.
 
 ## What would help
-Optical spectra with a search for iron coronal lines, and archival X-ray and optical data from 2016 to 2018 for CGCG 539-025.
+Optical spectra with a search for iron coronal lines, and an X-ray observation of both nuclei.

@@ -11,7 +11,7 @@ def temp(r, z):
         else: b = m
     return a
 med = lambda v: sorted(v)[len(v) // 2]
-for g, end, z in (("J1743", 2021.4, 0.0408), ("CGCG539", 2016.9, 0.0144), ("CGCG533", 2017.9, 0.050)):
+for g, end, z in (("J1743", 2021.4, 0.0408), ("CGCG533", 2017.9, 0.050)):
     R = [{k: float(v) for k, v in x.items() if k != "galaxy"} for x in A if x["galaxy"] == g]
     Q = [x for x in R if x["year"] < end]; q1, q2 = med([x["w1_mjy"] for x in Q]), med([x["w2_mjy"] for x in Q])
     sd = (sum((x["w2_mjy"] - q2) ** 2 for x in Q) / len(Q)) ** .5 / q2
