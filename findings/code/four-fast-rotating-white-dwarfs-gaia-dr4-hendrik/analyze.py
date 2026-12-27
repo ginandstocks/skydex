@@ -14,7 +14,7 @@ def search(t, f, e):
     z = power(t, y, w, 10., df, n); i = z.argmax(); p = 10 + i * df; o = z.copy(); o[abs(10 + np.arange(n) * df - p) < .05] = 0
     return 1440 / p, z[i], o.max()
 rng = np.random.default_rng(1)
-for s in ("J0211-3459", "J0457+0513"):
+for s in ("J0211-3459", "J0846-4547", "J1442+3519", "J2359-3516"):
     t, f, e = (np.array([float(r[k]) for r in R if r["star"] == s]) for k in ("g_obs_time", "rel_flux", "err"))
     P, a, b = search(t, f, e); j = rng.permutation(len(t)); c = search(t, f[j], e[j])[1]; x = 2 * np.pi * (t - t.min()) * 1440 / P
     k = np.linalg.lstsq(np.stack([np.ones(len(t)), np.cos(x), np.sin(x)], 1) / e[:, None], f / e, rcond=None)[0]
