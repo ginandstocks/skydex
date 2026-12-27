@@ -2,7 +2,7 @@
 id: stars-dimmed-autumn-2026-hendrik
 name: Five faint stars that lost much of their light in autumn 2026, four of them almost all of it
 short_description: Four stars fell to a few percent of their light in autumn 2026, two are still gone, a fifth lost about 40 percent
-claim: Five faint stars dimmed strongly in ZTF in 2026. ZTF26abwwiij and ZTF26achvxin were nearly constant in Gaia and ZTF for about ten years, fell to a few percent of their light in i for weeks and have been recovering since mid December. ZTF19aadcmzt and ZTF26aacpopv have been at about 5 to 20 percent for weeks to months and were still faint at the last measurement. ZTF26aaurart, constant for eleven years, has stayed at about 60 percent with irregular changes since August at the latest. Dust passing in front of the stars is the likely cause.
+claim: Five faint stars dimmed strongly in ZTF in 2026. ZTF26abwwiij and ZTF26achvxin were nearly constant in Gaia and ZTF for about ten years, fell to a few percent of their light in i for weeks and have been recovering since mid December. ZTF19aadcmzt and ZTF26aacpopv have been at about 5 to 20 percent for weeks to months and were still faint at the last measurement. ZTF26aaurart, constant for eleven years, has stayed at about 60 percent since early September at the latest. Dust passing in front of the stars is the likely cause.
 claim_type: new discovery
 status: candidate
 kind: dimming-star
@@ -373,7 +373,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Two of these stars shone almost evenly for about ten years. In autumn 2026 both nearly disappeared for weeks, and since mid December they have been coming back quickly. Two more have lost most of their light for months and were still faint at the last look. A fifth star, steady for eleven years, has been stuck at about 60 percent of its light since August at the latest. Most likely clouds of dust are passing in front of the stars.
+Two of these stars shone almost evenly for about ten years. In autumn 2026 both nearly disappeared for weeks, and since mid December they have been coming back quickly. Two more have lost most of their light for months and were still faint at the last look. A fifth star, steady for eleven years, has been stuck at about 60 percent of its light since early September at the latest. Most likely clouds of dust are passing in front of the stars.
 
 ## Evidence
 - **Many nights.** Each star has 27 to 52 ZTF alerts, all exactly at its position.
