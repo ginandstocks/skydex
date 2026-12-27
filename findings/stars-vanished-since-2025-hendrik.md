@@ -1,8 +1,8 @@
 ---
 id: stars-vanished-since-2025-hendrik
-name: Three faint stars that shone for years and have been gone since 2025 or 2026
-short_description: Three stars seen by Gaia and ZTF for years are no longer visible through December 2026, probably behind dust
-claim: Three faint stars recorded for years by Gaia and ZTF are no longer visible. ZTF25abkvfvv was last seen in March 2025 and is missing in r and i from January to December 2026. ZTF26aahbzxa was last seen in November 2020 and is missing in i from February to December 2026. ZTF25aakxfon faded from autumn 2024 on and has been missing in r since winter 2025/26. No bright outburst was seen in the available data. Dust in front of the stars is the likely cause.
+name: Four faint stars that shone for years and have been gone since 2024, 2025 or 2026
+short_description: Four stars seen by Gaia and ZTF for years are no longer visible through December 2026, probably behind dust
+claim: Four faint stars recorded for years by Gaia and ZTF are no longer visible. ZTF25abkvfvv was last seen in March 2025 and is missing in r and i from January to December 2026. ZTF26aahbzxa was last seen in November 2020 and is missing in i from February to December 2026. ZTF25aakxfon faded from autumn 2024 on and has been missing in r since winter 2025/26. ZTF24aaoefml, at high galactic latitude, faded in spring 2024 and is missing in r up to the last alert in March 2026. No bright outburst was seen in the available data. Dust in front of the stars is the likely cause.
 claim_type: new discovery
 status: candidate
 kind: vanished-star
@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: Hendrik (@Ginandstocks)
 discovered_date: '2026-12-27'
-batch_count: 3
+batch_count: 4
 viewer: data-plot
 images:
   cutout: findings/assets/stars-vanished-since-2025-hendrik/ztf25abkvfvv_after.webp
@@ -31,6 +31,10 @@ images:
     label: ZTF25aakxfon, ZTF r reference image
   - src: findings/assets/stars-vanished-since-2025-hendrik/ztf25aakxfon_after.webp
     label: ZTF25aakxfon, ZTF r stack, autumn 2026
+  - src: findings/assets/stars-vanished-since-2025-hendrik/ztf24aaoefml_before.webp
+    label: ZTF24aaoefml, ZTF r reference image
+  - src: findings/assets/stars-vanished-since-2025-hendrik/ztf24aaoefml_after.webp
+    label: ZTF24aaoefml, ZTF r stack, 2024 to 2026
   cutout_label: ZTF25abkvfvv, ZTF i stack, autumn 2026
   crosshair: false
   survey: auto
@@ -45,6 +49,8 @@ identifiers:
 - Gaia DR3 3441019839260432640
 - ZTF25aakxfon
 - Gaia DR3 3403572058059975296
+- ZTF24aaoefml
+- Gaia DR3 4542117241974631040
 summary_rows:
 - label: ZTF25abkvfvv
   value: 93.1983 +27.8104, r 20.25, last seen March 2025
@@ -55,6 +61,9 @@ summary_rows:
 - label: ZTF25aakxfon
   value: 86.0691 +22.9913, r 20.25, fading since autumn 2024
   dim: missing since winter 2025/26
+- label: ZTF24aaoefml
+  value: 261.7254 +13.3383, r 20.4, last seen spring 2024
+  dim: missing up to the last alert in March 2026
 viewer_data:
   export_pill: ZTF
   plot:
@@ -996,6 +1005,436 @@ viewer_data:
         - 0.067
       - - 2026.959
         - 0.069
+    - label: ZTF24aaoefml r
+      color: '#7a5c8e'
+      style: points
+      points:
+      - - 2018.218
+        - 1.05
+      - - 2018.349
+        - 1.021
+      - - 2018.365
+        - 1.065
+      - - 2018.423
+        - 0.864
+      - - 2018.439
+        - 0.904
+      - - 2018.455
+        - 1.038
+      - - 2018.472
+        - 0.988
+      - - 2018.505
+        - 1.171
+      - - 2018.526
+        - 0.988
+      - - 2018.556
+        - 1.21
+      - - 2018.586
+        - 0.922
+      - - 2018.6
+        - 0.928
+      - - 2018.614
+        - 0.883
+      - - 2018.62
+        - 1.012
+      - - 2018.628
+        - 1.144
+      - - 2018.641
+        - 1.093
+      - - 2018.658
+        - 1.12
+      - - 2018.666
+        - 0.903
+      - - 2018.671
+        - 0.916
+      - - 2018.682
+        - 0.882
+      - - 2018.69
+        - 1.016
+      - - 2018.696
+        - 0.896
+      - - 2018.726
+        - 1.218
+      - - 2019.023
+        - 0.999
+      - - 2019.028
+        - 0.962
+      - - 2019.105
+        - 0.885
+      - - 2019.154
+        - 0.964
+      - - 2019.209
+        - 1.021
+      - - 2019.244
+        - 1.337
+      - - 2019.263
+        - 0.864
+      - - 2019.274
+        - 0.844
+      - - 2019.28
+        - 0.954
+      - - 2019.31
+        - 1.035
+      - - 2019.315
+        - 1.092
+      - - 2019.34
+        - 1.044
+      - - 2019.362
+        - 0.937
+      - - 2019.405
+        - 1.107
+      - - 2019.414
+        - 0.989
+      - - 2019.43
+        - 0.945
+      - - 2019.446
+        - 0.926
+      - - 2019.507
+        - 1.04
+      - - 2019.534
+        - 1.4
+      - - 2019.542
+        - 1.003
+      - - 2019.55
+        - 0.907
+      - - 2019.564
+        - 1.008
+      - - 2019.569
+        - 1.104
+      - - 2019.575
+        - 0.884
+      - - 2019.581
+        - 1.234
+      - - 2019.591
+        - 0.917
+      - - 2019.624
+        - 0.796
+      - - 2019.69
+        - 1.099
+      - - 2019.859
+        - 1.344
+      - - 2020.017
+        - 1.218
+      - - 2020.101
+        - 0.909
+      - - 2020.162
+        - 0.904
+      - - 2020.175
+        - 1.112
+      - - 2020.181
+        - 0.863
+      - - 2020.252
+        - 0.99
+      - - 2020.285
+        - 0.835
+      - - 2020.29
+        - 0.939
+      - - 2020.315
+        - 0.886
+      - - 2020.323
+        - 1.04
+      - - 2020.331
+        - 0.876
+      - - 2020.369
+        - 0.906
+      - - 2020.391
+        - 0.859
+      - - 2020.407
+        - 1.022
+      - - 2020.459
+        - 0.887
+      - - 2020.468
+        - 0.971
+      - - 2020.484
+        - 1.134
+      - - 2020.542
+        - 0.791
+      - - 2020.558
+        - 1.038
+      - - 2020.585
+        - 1.104
+      - - 2020.604
+        - 1.08
+      - - 2020.612
+        - 1.045
+      - - 2020.624
+        - 0.959
+      - - 2020.634
+        - 1.116
+      - - 2020.651
+        - 1.01
+      - - 2020.673
+        - 0.884
+      - - 2020.681
+        - 1.163
+      - - 2020.714
+        - 0.988
+      - - 2020.752
+        - 1.503
+      - - 2020.793
+        - 0.972
+      - - 2020.823
+        - 1.764
+      - - 2020.883
+        - 1.251
+      - - 2021.035
+        - 0.99
+      - - 2021.043
+        - 1.052
+      - - 2021.049
+        - 1.086
+      - - 2021.103
+        - 0.903
+      - - 2021.21
+        - 1.027
+      - - 2021.254
+        - 0.933
+      - - 2021.265
+        - 0.906
+      - - 2021.279
+        - 0.913
+      - - 2021.295
+        - 0.913
+      - - 2021.311
+        - 1.114
+      - - 2021.333
+        - 0.911
+      - - 2021.352
+        - 1.089
+      - - 2021.38
+        - 0.834
+      - - 2021.401
+        - 0.984
+      - - 2021.415
+        - 0.686
+      - - 2021.426
+        - 1.038
+      - - 2021.448
+        - 0.947
+      - - 2021.464
+        - 0.888
+      - - 2021.492
+        - 0.975
+      - - 2021.505
+        - 0.971
+      - - 2021.516
+        - 0.9
+      - - 2021.53
+        - 1.009
+      - - 2021.576
+        - 0.972
+      - - 2021.601
+        - 0.851
+      - - 2021.606
+        - 1.161
+      - - 2021.626
+        - 1.732
+      - - 2021.667
+        - 1.002
+      - - 2021.678
+        - 1.125
+      - - 2021.688
+        - 0.912
+      - - 2021.699
+        - 0.746
+      - - 2021.71
+        - 1.222
+      - - 2021.735
+        - 1.228
+      - - 2021.749
+        - 1.278
+      - - 2021.814
+        - 0.901
+      - - 2021.841
+        - 1.098
+      - - 2021.852
+        - 1.143
+      - - 2022.056
+        - 1.297
+      - - 2022.133
+        - 1.22
+      - - 2022.168
+        - 0.841
+      - - 2022.261
+        - 1.225
+      - - 2022.272
+        - 0.866
+      - - 2022.31
+        - 1.014
+      - - 2022.335
+        - 1.047
+      - - 2022.357
+        - 0.841
+      - - 2022.362
+        - 1.006
+      - - 2022.379
+        - 1.083
+      - - 2022.392
+        - 0.927
+      - - 2022.404
+        - 0.81
+      - - 2022.436
+        - 0.989
+      - - 2022.461
+        - 0.791
+      - - 2022.469
+        - 0.943
+      - - 2022.48
+        - 0.865
+      - - 2022.494
+        - 0.995
+      - - 2022.505
+        - 0.828
+      - - 2022.535
+        - 1.08
+      - - 2022.559
+        - 1.113
+      - - 2022.576
+        - 1.052
+      - - 2022.595
+        - 0.886
+      - - 2022.625
+        - 0.84
+      - - 2022.647
+        - 1.029
+      - - 2022.658
+        - 1.136
+      - - 2022.671
+        - 1.034
+      - - 2022.729
+        - 1.019
+      - - 2022.748
+        - 0.925
+      - - 2022.813
+        - 0.977
+      - - 2022.849
+        - 1.045
+      - - 2023.209
+        - 0.904
+      - - 2023.274
+        - 0.881
+      - - 2023.291
+        - 0.948
+      - - 2023.304
+        - 1.12
+      - - 2023.31
+        - 0.842
+      - - 2023.321
+        - 0.958
+      - - 2023.326
+        - 1.041
+      - - 2023.367
+        - 0.824
+      - - 2023.378
+        - 0.906
+      - - 2023.386
+        - 1.037
+      - - 2023.395
+        - 0.99
+      - - 2023.405
+        - 1.065
+      - - 2023.427
+        - 1.189
+      - - 2023.449
+        - 1.074
+      - - 2023.471
+        - 0.714
+      - - 2023.482
+        - 1.072
+      - - 2023.515
+        - 1.023
+      - - 2023.526
+        - 1.16
+      - - 2023.545
+        - 1.135
+      - - 2023.556
+        - 1.042
+      - - 2023.567
+        - 1.008
+      - - 2023.597
+        - 0.895
+      - - 2023.616
+        - 0.823
+      - - 2023.649
+        - 0.999
+      - - 2023.692
+        - 0.844
+      - - 2023.709
+        - 0.942
+      - - 2023.731
+        - 0.868
+      - - 2023.761
+        - 0.866
+      - - 2023.783
+        - 1.016
+      - - 2023.805
+        - 0.945
+      - - 2023.837
+        - 1.161
+      - - 2023.843
+        - 1.114
+      - - 2023.848
+        - 1.023
+      - - 2024.159
+        - 0.719
+      - - 2024.268
+        - 0.694
+      - - 2024.345
+        - 0.232
+      - - 2024.369
+        - 0.242
+      - - 2024.375
+        - 0.089
+      - - 2024.484
+        - 0.261
+      - - 2024.517
+        - 0.267
+      - - 2024.563
+        - -0.021
+      - - 2025.333
+        - 0.246
+      - - 2025.385
+        - 0.086
+      - - 2025.391
+        - 0.037
+      - - 2025.396
+        - 0.313
+      - - 2025.402
+        - 0.074
+      - - 2025.478
+        - 0.154
+      - - 2025.478
+        - 0.037
+      - - 2025.494
+        - 0.074
+      - - 2025.5
+        - 0.123
+      - - 2025.516
+        - 0.002
+      - - 2025.538
+        - -0.056
+      - - 2025.552
+        - 0.114
+      - - 2025.557
+        - -0.047
+      - - 2025.576
+        - 0.113
+      - - 2025.62
+        - 0.26
+      - - 2025.636
+        - -0.046
+      - - 2025.642
+        - -0.016
+      - - 2026.155
+        - 0.092
+      - - 2026.193
+        - 0.274
+      - - 2026.209
+        - 0.225
+      - - 2026.212
+        - 0.311
+      - - 2026.218
+        - 0.162
 reproduce:
   command: python3 findings/code/stars-vanished-since-2025-hendrik/analyze.py
   files:
@@ -1030,20 +1469,21 @@ known_check:
   - Gaia alerts
   - OpenAlex
   - Zenodo
-  result: No earlier report found for any of the three. SIMBAD could not be queried.
+  result: No earlier report found for any of the four. SIMBAD could not be queried.
 reported_to: not yet
 ---
 ## Plain-language summary
-Three faint stars that shone for years are no longer visible. None of them has come back by the last measurement in December 2026.
+Four faint stars that shone for years are no longer visible. None of them had come back at the last measurement (December 2026 for the first three, March 2026 for the fourth).
 
 | Star | RA, Dec (deg) | Normal light | Last seen | Missing |
 |---|---|---|---|---|
 | ZTF25abkvfvv | 93.1983 +27.8104 | r 20.25, i 19.31 | March 2025, at about 70 percent in r | January to December 2026 in r and i |
 | ZTF26aahbzxa | 84.7370 +26.2786 | i 19.23 | November 2020 | February to December 2026 in i |
 | ZTF25aakxfon | 86.0691 +22.9913 | r 20.25 | fading since autumn 2024 | since winter 2025/26 in r |
+| ZTF24aaoefml | 261.7254 +13.3383 | r 20.4 | fading in spring 2024 | mid 2024 to March 2026 in r |
 
 ## Evidence
-Gaia DR4 epoch photometry (2014 to 2019) and the ZTF data release show no comparable drop before. The alerts give the light that is missing compared with the reference image. In 2026 it equals the full light of the star. As a check we stacked the ZTF image cutouts and measured them ourselves. In autumn 2026 the light left is 2 +- 6 percent for ZTF25abkvfvv and -6 +- 4 percent for ZTF26aahbzxa. ZTF25aakxfon has a brighter neighbor about 4 arcsec away. A fit of both stars leaves no measurable light at its position, while the neighbor keeps its brightness within about 10 percent.
+Gaia DR4 epoch photometry (2014 to 2019) and the ZTF data release show no comparable drop before. The alerts give the light that is missing compared with the reference image. For the first three it equals the full light of the star in 2026. As a check we stacked the ZTF image cutouts and measured them ourselves. In autumn 2026 the light left is 2 +- 6 percent for ZTF25abkvfvv and -6 +- 4 percent for ZTF26aahbzxa. ZTF25aakxfon has a brighter neighbor about 4 arcsec away. A fit of both stars leaves no measurable light at its position, while the neighbor keeps its brightness within about 10 percent. For ZTF24aaoefml six cutouts from 2024 to 2026 leave -6 +- 11 percent. The ZTF data release has no detection of it after spring 2024, while a neighbor of the same brightness (r 20.3) was still detected about 200 times in 2024 and 2025.
 
 Output of the script:
 - ZTF25abkvfvv: Gaia G 20.37, scatter 0.135 mag, faintest 20.77, 43 points
@@ -1063,15 +1503,19 @@ Output of the script:
 - ZTF25aakxfon: 2026 in r, 39 alerts, median light -0.06, last on MJD 61391.3
 - ZTF25aakxfon: ZTF i on 20 nights, 2020.8 to 2020.9, median light before mid 2024 1.01
 - ZTF25aakxfon: 2026 in i, 25 alerts, median light -0.14, last on MJD 61372.4
+- ZTF24aaoefml: Gaia G 20.17, scatter 0.031 mag, faintest 20.38, 98 points
+- ZTF24aaoefml: ZTF r on 370 nights, 2018.2 to 2024.3, median light before mid 2024 0.98
+- ZTF24aaoefml: 2026 in r, 5 alerts, median light 0.23, last on MJD 61120.5
+- ZTF24aaoefml: own stack 2024 to 2026 in r, 6 images, light -0.06 ± 0.11
 
 ## What it could be
-Dust in front of the stars is the most likely cause. All three lie near the galactic plane in directions with young stars. Stars that ended without a bright outburst would look the same in these data, so an infrared image is the key test: a dust-covered star should still be there.
+Dust in front of the stars is the most likely cause. The first three lie near the galactic plane in directions with young stars. ZTF24aaoefml does not (galactic latitude +25, red color, BP-RP 2.1), so dust is harder to explain there. Stars that ended without a bright outburst would look the same in these data, so an infrared image is the key test: a dust-covered star should still be there.
 
 ## Limits
 There are no spectra. The distances are poorly known. For ZTF26aahbzxa there are no public measurements between November 2020 and February 2026, and the loss is seen in one band only. SIMBAD could not be queried.
 
 ## Confidence
-- **The stars are no longer visible:** very high for all three.
+- **The stars are no longer visible:** very high for the first three, high for ZTF24aaoefml, which has fewer images.
 - **Dust in front of the stars:** likely, not proven.
 
 ## What would help now
