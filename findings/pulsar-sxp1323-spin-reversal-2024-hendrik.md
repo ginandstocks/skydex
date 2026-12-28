@@ -2,7 +2,7 @@
 id: pulsar-sxp1323-spin-reversal-2024-hendrik
 name: X-ray pulsar SXP1323 reversed from spin-up to spin-down by October 2024
 short_description: Fast spin-up of a neutron star in the Small Magellanic Cloud has ended
-claim: The X-ray pulsar SXP1323 in the Small Magellanic Cloud is known for its very fast spin-up. Its period fell from 1356 s in April 2005 to 925 to 929 s in October 2023. In October 2024 it was 974.3 +- 1.0 s with XMM-Newton and 973.3 +- 1.2 s with NuSTAR, about 47 s longer than a year before. The torque on the neutron star must have reversed in between. We found no earlier report of this reversal.
+claim: The X-ray pulsar SXP1323 in the Small Magellanic Cloud is known for its very fast spin-up. Its period fell from 1356 s in April 2005 to 925 to 929 s in October 2023. In October 2024 it was 974.3 +- 1.0 s with XMM-Newton and 973.3 +- 1.2 s with NuSTAR, about 47 s longer than a year before. Chandra data from May 2024 give 943 +- 6 s, in between. The torque on the neutron star must have reversed around the turn of the year 2023/2024. We found no earlier report of this reversal.
 claim_type: archival candidate
 status: candidate
 kind: other-candidate
@@ -21,7 +21,7 @@ images:
     label: Rotation period from 2005 to 2024
   - src: findings/assets/pulsar-sxp1323-spin-reversal-2024-hendrik/star.webp
     label: Position in the SkyMapper survey, 60 arcsec wide
-  cutout_label: XMM-Newton, NuSTAR
+  cutout_label: XMM-Newton, NuSTAR, Chandra
   crosshair: false
   survey: auto
 coords:
@@ -51,7 +51,7 @@ summary_rows:
   value: 973.3 +- 1.2 s
   dim: NuSTAR 91001352002
 viewer_data:
-  export_pill: XMM-Newton, NuSTAR
+  export_pill: XMM-Newton, NuSTAR, Chandra
   plot:
     mode: scatter
     x_label: Year
@@ -113,6 +113,11 @@ viewer_data:
       points:
       - - 2024.82
         - 973.3
+    - label: Chandra
+      color: '#b05a4a'
+      points:
+      - - 2024.39
+        - 943.5
 reproduce:
   command: python3 findings/code/pulsar-sxp1323-spin-reversal-2024-hendrik/analyze.py
   files:
@@ -120,16 +125,18 @@ reproduce:
     label: Period search
   - path: findings/code/pulsar-sxp1323-spin-reversal-2024-hendrik/counts.csv
     label: Photon counts in steps of 20 s
+  - path: findings/code/pulsar-sxp1323-spin-reversal-2024-hendrik/counts_chandra.csv
+    label: The same for Chandra, May 2024
   - path: findings/code/pulsar-sxp1323-spin-reversal-2024-hendrik/README.md
     label: File contents
   repo: null
-  data_inputs: 'Public event lists: 0135722501, 0135722701, 0412980201, 0412980301, 0412980501, 0412982201, 0412982501, 0412982401, 0791580701, 0412983201, 0412983301, 0412983401, 0412983501, 0810880101, 0810880201, 0810880501, 0810880601, 0810880701, 0810880801, 0810880901, 0810881001, 0810881501, 0810881401, 0810881701, 91001352002.'
+  data_inputs: 'Public event lists: 0135722501, 0135722701, 0412980201, 0412980301, 0412980501, 0412982201, 0412982501, 0412982401, 0791580701, 0412983201, 0412983301, 0412983401, 0412983501, 0810880101, 0810880201, 0810880501, 0810880601, 0810880701, 0810880801, 0810880901, 0810881001, 0810881501, 0810881401, 0810881701, 91001352002, 28432, 28433, 28434.'
 credit:
-  observed_by: XMM-Newton (ESA), NuSTAR (NASA)
+  observed_by: XMM-Newton (ESA), NuSTAR and Chandra (NASA)
   measured_by: Hendrik (@Ginandstocks) with Claude, from public event lists
   found_by: Hendrik (@Ginandstocks) with Claude
 data:
-  survey: XMM-Newton and NuSTAR
+  survey: XMM-Newton, NuSTAR and Chandra
   release: public archive event lists
   usage_rules: public data; derived measurements only
 known_check:
@@ -149,6 +156,7 @@ SXP1323 is a neutron star that circles a hot, massive star. Gas from the star fa
 - **Long, steady trend before.** Clear detections from 2005 to 2023 follow one downward line.
 - **Clear jump up.** In October 2023 two observations gave 929 and 925 s. In October 2024 all three XMM-Newton cameras gave 971 to 979 s.
 - **Two telescopes.** NuSTAR observed one day later. Both of its telescopes gave 973 to 974 s independently.
+- **A step in between.** Three Chandra observations from May 2024 are too short to measure the period well one by one. Together they give 943 s. In 300 simulated data sets without a signal, none reached this strength.
 - **Not the orbit.** Motion in the 26-day orbit changes the period by less than one second.
 
 Output of the script:
@@ -177,10 +185,11 @@ Output of the script:
 - 2023-10-26 0810881401: 925.6 +- 1.9 s, power 110, 3231 photons
 - 2024-10-26 0810881701: 974.3 +- 1.0 s, power 267, 9917 photons
 - 2024-10-27 91001352002: 973.5 +- 1.2 s, power 68, 1078 photons
+- May 2024, three Chandra observations together: 944 s, range 938 to 950 s, power 49
 
 ## Limits
-- The exact time of the reversal between October 2023 and October 2024 is not known.
-- Both measurements after the reversal were made within two days.
+- The exact time of the reversal is not known. It lies between October 2023 and May 2024.
+- The two best measurements after the reversal were made within two days.
 - In October 2025 the source was too faint for a secure period.
 - XMM-Newton observed the field again in October 2026. These data are not public yet.
 - Observations with weak pulsations are left out. This explains most of the gap between 2008 and 2014.
