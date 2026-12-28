@@ -1,0 +1,2 @@
+counts.csv: photons within 20 arcsec of each nucleus in public XMM-Newton event lists. Soft is 0.2 to 1 keV, hard is 1 to 8 keV. The background was taken from a ring of 40 to 90 arcsec and scaled to the same area. seconds is the time with data. Only cameras available in both observations are listed.
+analyze.py: plain Python, prints the comparison. Cameras that did not cover the source in one of the observations are left out. Vignetting is not corrected.
