@@ -138,7 +138,7 @@ known_check:
   - Skydex main and pull requests, by position and name
   - OpenAlex full text, by names
   - arXiv
-  result: The pulsar and its spin-up until 2020 are known (arXiv 2107.05589). No report of a reversal found. SIMBAD and Astronomer's Telegram could not be checked.
+  result: The pulsar and its spin-up until 2020 are known (arXiv 2108.11517 and 2107.05589). No report of a reversal found. SIMBAD and Astronomer's Telegram could not be checked.
 reported_to: not yet
 ---
 
