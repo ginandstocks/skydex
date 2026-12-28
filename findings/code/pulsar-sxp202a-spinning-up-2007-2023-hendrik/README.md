@@ -1,0 +1,2 @@
+photons.csv: one line per observation, arrival times in whole seconds since the first photon. XMM-Newton: 0.5 to 10 keV within 20 arcsec, all cameras. NuSTAR (40901003002): 3 to 20 keV within 45 arcsec, both telescopes. Background photons are included. Times are not corrected to the barycentre, which changes the period by at most 0.02 s.
+analyze.py: needs numpy, prints the period of each observation.
