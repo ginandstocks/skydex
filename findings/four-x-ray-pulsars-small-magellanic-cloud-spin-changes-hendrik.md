@@ -147,7 +147,7 @@ known_check:
   - Skydex main and pull requests, by position and name
   - OpenAlex full text, by names
   - arXiv
-  result: All four pulsars are known. No report of the latest periods found. SIMBAD and Astronomer's Telegram could not be checked.
+  result: All four pulsars are known. The spin-up of SXP755 until 2017 is known (arXiv 1802.08205). No report of the latest periods found. SIMBAD and Astronomer's Telegram could not be checked.
 reported_to: not yet
 ---
 
@@ -157,7 +157,7 @@ These neutron stars circle hot, massive stars and pull in their gas. The gas can
 ## The four pulsars
 - **SXP202A.** Eleven observations follow one downward trend. It lost 0.28 s per year until March 2020 and 0.75 s per year after that.
 - **SXP172.** Its period fell by 0.17 s per year before 2009 and by 0.22 s per year after that.
-- **SXP755.** One turn became about 26 s shorter between 2007 and 2021. Between 2000 and 2007 the change was within the errors.
+- **SXP755.** One turn became about 26 s shorter between 2007 and 2021. A paper from 2018 already reported a steady spin-up of 1.1 s per year (arXiv 1802.08205). Our value lies about 5 s below that trend.
 - **SXP280.** Nine XMM-Newton observations show it slowing down from 2005 to 2016. Two Chandra observations from August and October 2025 show a shorter period again.
 
 ## Evidence
