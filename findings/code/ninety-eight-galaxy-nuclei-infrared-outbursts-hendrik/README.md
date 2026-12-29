@@ -1,0 +1,1 @@
+measurements.csv: half-year medians of single NEOWISE exposures (corrected with nearby stars) and medians of single SPHEREx exposures between 4.1 and 5.0 micrometers. Both are ratios to the quiet NEOWISE W2 level (before 2021, for J1402+3922 before the 2015 outburst).\nanalyze.py: prints the numbers used in the entry.\n
