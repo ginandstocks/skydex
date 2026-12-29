@@ -1,0 +1,6 @@
+J0240-7153: G 21.50 -> 19.18 (8.5 times), M = -21.5 at z = 0.27; 4.6 micrometres 9.11 +/- 0.13 times, 415 days after the brightest Gaia visit
+J0521-3017: G 19.72 -> 17.68 (6.5 times), M = -20.0 at z = 0.076; 4.6 micrometres 5.67 +/- 0.03 times, 198 days after the brightest Gaia visit
+J0647-4807: G 19.18 -> 17.09 (6.9 times), M = -21.5 at z = 0.11; 4.6 micrometres 2.08 +/- 0.01 times, 356 days after the brightest Gaia visit
+J2058-3806: G 19.33 -> 17.48 (5.5 times), M = -21.9 at z = 0.16; 4.6 micrometres 3.92 +/- 0.03 times, 41 days after the brightest Gaia visit
+J2156+2204: G 20.36 -> 18.54 (5.3 times), M = -24.2 at z = 0.59; 4.6 micrometres 2.71 +/- 0.17 times, 338 days after the brightest Gaia visit
+J1046+2240: G 19.73 -> 18.34 (3.6 times), M = -24.0 at z = 0.524; 4.6 micrometres 1.59 +/- 0.05 times, 147 days after the brightest Gaia visit
