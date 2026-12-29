@@ -1,0 +1,2 @@
+counts.csv: one line per observation, photons in steps of 10 seconds since the first photon. XMM-Newton: 0.5 to 10 keV (SXP202A) or 1 to 10 keV (others) within 20 arcsec, all cameras added. NuSTAR (40901003002): 3 to 20 keV within 45 arcsec, both telescopes added. Chandra: 0.5 to 7 keV within 8 arcsec. Background photons are included. Times are not corrected to the barycentre, which changes the periods by at most 0.1 s.
+analyze.py: needs numpy, prints the period of each observation. Errors are statistical only.
